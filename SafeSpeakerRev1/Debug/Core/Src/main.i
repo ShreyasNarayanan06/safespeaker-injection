@@ -1,5 +1,5 @@
 # 0 "../Core/Src/main.c"
-# 1 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Debug//"
+# 1 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Debug//"
 # 0 "<built-in>"
 #define __STDC__ 1
 # 0 "<built-in>"
@@ -32642,8 +32642,8 @@ void Error_Handler(void);
 
 
 
-# 1 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h" 1
-# 280 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h" 1
+# 280 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 #define _ARM_MATH_H 
 
 
@@ -32656,10 +32656,10 @@ void Error_Handler(void);
 #pragma GCC diagnostic ignored "-Wsign-conversion"
 #pragma GCC diagnostic ignored "-Wconversion"
 #pragma GCC diagnostic ignored "-Wunused-parameter"
-# 310 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 310 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 # 1 "../Drivers/CMSIS/Include/cmsis_compiler.h" 1
-# 311 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h" 2
-# 321 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 311 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h" 2
+# 321 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 # 1 "/Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.macosaarch64_1.0.0.202602081740/tools/arm-none-eabi/include/string.h" 1 3
 
 
@@ -33984,7 +33984,7 @@ char *strsignal (int __signo);
 # 190 "/Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.macosaarch64_1.0.0.202602081740/tools/arm-none-eabi/include/string.h" 2 3
 
 
-# 322 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h" 2
+# 322 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h" 2
 # 1 "/Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.macosaarch64_1.0.0.202602081740/tools/arm-none-eabi/include/math.h" 1 3
 
 
@@ -34408,7 +34408,7 @@ extern int *__signgam (void);
 
 
 
-# 323 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h" 2
+# 323 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h" 2
 # 1 "/Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.macosaarch64_1.0.0.202602081740/tools/lib/gcc/arm-none-eabi/14.3.1/include/float.h" 1 3 4
 # 29 "/Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.macosaarch64_1.0.0.202602081740/tools/lib/gcc/arm-none-eabi/14.3.1/include/float.h" 3 4
 #define _FLOAT_H___ 
@@ -34541,12 +34541,12 @@ extern int *__signgam (void);
 #define FLT_TRUE_MIN __FLT_DENORM_MIN__
 #define DBL_TRUE_MIN __DBL_DENORM_MIN__
 #define LDBL_TRUE_MIN __LDBL_DENORM_MIN__
-# 324 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h" 2
+# 324 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h" 2
 
 
 
 #define ARM_MATH_DSP 1
-# 345 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 345 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 #define DELTA_Q31 (0x100)
 #define DELTA_Q15 0x5
 #define INDEX_MASK 0x0000003F
@@ -34578,7 +34578,7 @@ extern int *__signgam (void);
 
 
   
-# 375 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 375 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
  typedef enum
   {
     ARM_MATH_SUCCESS = 0,
@@ -34619,14 +34619,14 @@ extern int *__signgam (void);
 
 
   typedef double float64_t;
-# 426 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 426 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 #define __SIMD32_TYPE int32_t
-# 441 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 441 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 #define __SIMD32(addr) (*(__SIMD32_TYPE **) & (addr))
 #define __SIMD32_CONST(addr) ( (__SIMD32_TYPE * ) (addr))
 #define _SIMD32_OFFSET(addr) (*(__SIMD32_TYPE * ) (addr))
 #define __SIMD64(addr) (*( int64_t **) & (addr))
-# 454 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 454 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 __attribute__((always_inline)) static inline q31_t read_q15x2 (
   q15_t * pQ15)
 {
@@ -34748,9 +34748,9 @@ __attribute__((always_inline)) static inline void write_q7x4_ia (
   memcpy (*pQ7, &val, 4);
   *pQ7 += 4;
 }
-# 655 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 655 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 #define __PACKq7(v0,v1,v2,v3) ( (((int32_t)(v0) << 0) & (int32_t)0x000000FF) | (((int32_t)(v1) << 8) & (int32_t)0x0000FF00) | (((int32_t)(v2) << 16) & (int32_t)0x00FF0000) | (((int32_t)(v3) << 24) & (int32_t)0xFF000000) )
-# 670 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 670 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline q31_t clip_q63_to_q31(
   q63_t x)
   {
@@ -34899,7 +34899,7 @@ __attribute__((always_inline)) static inline void write_q7x4_ia (
 
     return (signBits + 1);
   }
-# 1197 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1197 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   typedef struct
   {
           uint16_t numTaps;
@@ -34936,64 +34936,64 @@ __attribute__((always_inline)) static inline void write_q7x4_ia (
           float32_t *pState;
     const float32_t *pCoeffs;
   } arm_fir_instance_f32;
-# 1241 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1241 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_q7(
   const arm_fir_instance_q7 * S,
   const q7_t * pSrc,
         q7_t * pDst,
         uint32_t blockSize);
-# 1255 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1255 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_init_q7(
         arm_fir_instance_q7 * S,
         uint16_t numTaps,
   const q7_t * pCoeffs,
         q7_t * pState,
         uint32_t blockSize);
-# 1269 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1269 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_q15(
   const arm_fir_instance_q15 * S,
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 1282 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1282 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_fast_q15(
   const arm_fir_instance_q15 * S,
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 1299 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1299 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_fir_init_q15(
         arm_fir_instance_q15 * S,
         uint16_t numTaps,
   const q15_t * pCoeffs,
         q15_t * pState,
         uint32_t blockSize);
-# 1313 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1313 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_q31(
   const arm_fir_instance_q31 * S,
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 1326 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1326 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_fast_q31(
   const arm_fir_instance_q31 * S,
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 1340 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1340 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_init_q31(
         arm_fir_instance_q31 * S,
         uint16_t numTaps,
   const q31_t * pCoeffs,
         q31_t * pState,
         uint32_t blockSize);
-# 1354 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1354 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_f32(
   const arm_fir_instance_f32 * S,
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 1368 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1368 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_init_f32(
         arm_fir_instance_f32 * S,
         uint16_t numTaps,
@@ -35032,51 +35032,51 @@ __attribute__((always_inline)) static inline void write_q7x4_ia (
           float32_t *pState;
     const float32_t *pCoeffs;
   } arm_biquad_casd_df1_inst_f32;
-# 1414 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1414 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df1_q15(
   const arm_biquad_casd_df1_inst_q15 * S,
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 1428 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1428 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df1_init_q15(
         arm_biquad_casd_df1_inst_q15 * S,
         uint8_t numStages,
   const q15_t * pCoeffs,
         q15_t * pState,
         int8_t postShift);
-# 1442 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1442 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df1_fast_q15(
   const arm_biquad_casd_df1_inst_q15 * S,
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 1455 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1455 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df1_q31(
   const arm_biquad_casd_df1_inst_q31 * S,
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 1468 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1468 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df1_fast_q31(
   const arm_biquad_casd_df1_inst_q31 * S,
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 1482 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1482 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df1_init_q31(
         arm_biquad_casd_df1_inst_q31 * S,
         uint8_t numStages,
   const q31_t * pCoeffs,
         q31_t * pState,
         int8_t postShift);
-# 1496 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1496 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df1_f32(
   const arm_biquad_casd_df1_inst_f32 * S,
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 1509 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1509 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df1_init_f32(
         arm_biquad_casd_df1_inst_f32 * S,
         uint8_t numStages,
@@ -35123,121 +35123,121 @@ __attribute__((always_inline)) static inline void write_q7x4_ia (
     uint16_t numCols;
     q31_t *pData;
   } arm_matrix_instance_q31;
-# 1564 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1564 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_add_f32(
   const arm_matrix_instance_f32 * pSrcA,
   const arm_matrix_instance_f32 * pSrcB,
         arm_matrix_instance_f32 * pDst);
-# 1577 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1577 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_add_q15(
   const arm_matrix_instance_q15 * pSrcA,
   const arm_matrix_instance_q15 * pSrcB,
         arm_matrix_instance_q15 * pDst);
-# 1590 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1590 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_add_q31(
   const arm_matrix_instance_q31 * pSrcA,
   const arm_matrix_instance_q31 * pSrcB,
         arm_matrix_instance_q31 * pDst);
-# 1603 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1603 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_cmplx_mult_f32(
   const arm_matrix_instance_f32 * pSrcA,
   const arm_matrix_instance_f32 * pSrcB,
         arm_matrix_instance_f32 * pDst);
-# 1616 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1616 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_cmplx_mult_q15(
   const arm_matrix_instance_q15 * pSrcA,
   const arm_matrix_instance_q15 * pSrcB,
         arm_matrix_instance_q15 * pDst,
         q15_t * pScratch);
-# 1630 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1630 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_cmplx_mult_q31(
   const arm_matrix_instance_q31 * pSrcA,
   const arm_matrix_instance_q31 * pSrcB,
         arm_matrix_instance_q31 * pDst);
-# 1642 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1642 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_trans_f32(
   const arm_matrix_instance_f32 * pSrc,
         arm_matrix_instance_f32 * pDst);
-# 1653 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1653 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_trans_q15(
   const arm_matrix_instance_q15 * pSrc,
         arm_matrix_instance_q15 * pDst);
-# 1664 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1664 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_trans_q31(
   const arm_matrix_instance_q31 * pSrc,
         arm_matrix_instance_q31 * pDst);
-# 1676 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1676 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_mult_f32(
   const arm_matrix_instance_f32 * pSrcA,
   const arm_matrix_instance_f32 * pSrcB,
         arm_matrix_instance_f32 * pDst);
-# 1690 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1690 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_mult_q15(
   const arm_matrix_instance_q15 * pSrcA,
   const arm_matrix_instance_q15 * pSrcB,
         arm_matrix_instance_q15 * pDst,
         q15_t * pState);
-# 1705 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1705 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_mult_fast_q15(
   const arm_matrix_instance_q15 * pSrcA,
   const arm_matrix_instance_q15 * pSrcB,
         arm_matrix_instance_q15 * pDst,
         q15_t * pState);
-# 1719 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1719 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_mult_q31(
   const arm_matrix_instance_q31 * pSrcA,
   const arm_matrix_instance_q31 * pSrcB,
         arm_matrix_instance_q31 * pDst);
-# 1732 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1732 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_mult_fast_q31(
   const arm_matrix_instance_q31 * pSrcA,
   const arm_matrix_instance_q31 * pSrcB,
         arm_matrix_instance_q31 * pDst);
-# 1745 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1745 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_sub_f32(
   const arm_matrix_instance_f32 * pSrcA,
   const arm_matrix_instance_f32 * pSrcB,
         arm_matrix_instance_f32 * pDst);
-# 1758 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1758 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_sub_q15(
   const arm_matrix_instance_q15 * pSrcA,
   const arm_matrix_instance_q15 * pSrcB,
         arm_matrix_instance_q15 * pDst);
-# 1771 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1771 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_sub_q31(
   const arm_matrix_instance_q31 * pSrcA,
   const arm_matrix_instance_q31 * pSrcB,
         arm_matrix_instance_q31 * pDst);
-# 1784 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1784 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_scale_f32(
   const arm_matrix_instance_f32 * pSrc,
         float32_t scale,
         arm_matrix_instance_f32 * pDst);
-# 1798 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1798 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_scale_q15(
   const arm_matrix_instance_q15 * pSrc,
         q15_t scaleFract,
         int32_t shift,
         arm_matrix_instance_q15 * pDst);
-# 1813 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1813 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_mat_scale_q31(
   const arm_matrix_instance_q31 * pSrc,
         q31_t scaleFract,
         int32_t shift,
         arm_matrix_instance_q31 * pDst);
-# 1826 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1826 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 void arm_mat_init_q31(
         arm_matrix_instance_q31 * S,
         uint16_t nRows,
         uint16_t nColumns,
         q31_t * pData);
-# 1839 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1839 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 void arm_mat_init_q15(
         arm_matrix_instance_q15 * S,
         uint16_t nRows,
         uint16_t nColumns,
         q15_t * pData);
-# 1852 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1852 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 void arm_mat_init_f32(
         arm_matrix_instance_f32 * S,
         uint16_t nRows,
@@ -35290,7 +35290,7 @@ void arm_mat_init_f32(
           float32_t Ki;
           float32_t Kd;
   } arm_pid_instance_f32;
-# 1912 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 1912 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_pid_init_f32(
         arm_pid_instance_f32 * S,
         int32_t resetStateFlag);
@@ -35391,25 +35391,25 @@ void arm_mat_init_f32(
           uint16_t numCols;
           q7_t *pData;
   } arm_bilinear_interp_instance_q7;
-# 2021 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2021 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_mult_q7(
   const q7_t * pSrcA,
   const q7_t * pSrcB,
         q7_t * pDst,
         uint32_t blockSize);
-# 2035 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2035 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_mult_q15(
   const q15_t * pSrcA,
   const q15_t * pSrcB,
         q15_t * pDst,
         uint32_t blockSize);
-# 2049 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2049 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_mult_q31(
   const q31_t * pSrcA,
   const q31_t * pSrcB,
         q31_t * pDst,
         uint32_t blockSize);
-# 2063 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2063 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_mult_f32(
   const float32_t * pSrcA,
   const float32_t * pSrcB,
@@ -35753,7 +35753,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
           arm_rfft_instance_f32 *pRfft;
           arm_cfft_radix4_instance_f32 *pCfft;
   } arm_dct4_instance_f32;
-# 2418 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2418 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_dct4_init_f32(
         arm_dct4_instance_f32 * S,
         arm_rfft_instance_f32 * S_RFFT,
@@ -35761,7 +35761,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         uint16_t N,
         uint16_t Nby2,
         float32_t normalize);
-# 2433 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2433 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_dct4_f32(
   const arm_dct4_instance_f32 * S,
         float32_t * pState,
@@ -35781,7 +35781,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
           arm_rfft_instance_q31 *pRfft;
           arm_cfft_radix4_instance_q31 *pCfft;
   } arm_dct4_instance_q31;
-# 2464 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2464 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_dct4_init_q31(
         arm_dct4_instance_q31 * S,
         arm_rfft_instance_q31 * S_RFFT,
@@ -35789,7 +35789,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         uint16_t N,
         uint16_t Nby2,
         q31_t normalize);
-# 2479 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2479 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_dct4_q31(
   const arm_dct4_instance_q31 * S,
         q31_t * pState,
@@ -35809,7 +35809,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
           arm_rfft_instance_q15 *pRfft;
           arm_cfft_radix4_instance_q15 *pCfft;
   } arm_dct4_instance_q15;
-# 2510 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2510 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_dct4_init_q15(
         arm_dct4_instance_q15 * S,
         arm_rfft_instance_q15 * S_RFFT,
@@ -35817,240 +35817,240 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         uint16_t N,
         uint16_t Nby2,
         q15_t normalize);
-# 2525 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2525 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_dct4_q15(
   const arm_dct4_instance_q15 * S,
         q15_t * pState,
         q15_t * pInlineBuffer);
-# 2538 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2538 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_add_f32(
   const float32_t * pSrcA,
   const float32_t * pSrcB,
         float32_t * pDst,
         uint32_t blockSize);
-# 2552 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2552 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_add_q7(
   const q7_t * pSrcA,
   const q7_t * pSrcB,
         q7_t * pDst,
         uint32_t blockSize);
-# 2566 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2566 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_add_q15(
   const q15_t * pSrcA,
   const q15_t * pSrcB,
         q15_t * pDst,
         uint32_t blockSize);
-# 2580 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2580 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_add_q31(
   const q31_t * pSrcA,
   const q31_t * pSrcB,
         q31_t * pDst,
         uint32_t blockSize);
-# 2594 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2594 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_sub_f32(
   const float32_t * pSrcA,
   const float32_t * pSrcB,
         float32_t * pDst,
         uint32_t blockSize);
-# 2608 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2608 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_sub_q7(
   const q7_t * pSrcA,
   const q7_t * pSrcB,
         q7_t * pDst,
         uint32_t blockSize);
-# 2622 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2622 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_sub_q15(
   const q15_t * pSrcA,
   const q15_t * pSrcB,
         q15_t * pDst,
         uint32_t blockSize);
-# 2636 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2636 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_sub_q31(
   const q31_t * pSrcA,
   const q31_t * pSrcB,
         q31_t * pDst,
         uint32_t blockSize);
-# 2650 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2650 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_scale_f32(
   const float32_t * pSrc,
         float32_t scale,
         float32_t * pDst,
         uint32_t blockSize);
-# 2665 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2665 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_scale_q7(
   const q7_t * pSrc,
         q7_t scaleFract,
         int8_t shift,
         q7_t * pDst,
         uint32_t blockSize);
-# 2681 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2681 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_scale_q15(
   const q15_t * pSrc,
         q15_t scaleFract,
         int8_t shift,
         q15_t * pDst,
         uint32_t blockSize);
-# 2697 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2697 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_scale_q31(
   const q31_t * pSrc,
         q31_t scaleFract,
         int8_t shift,
         q31_t * pDst,
         uint32_t blockSize);
-# 2711 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2711 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_abs_q7(
   const q7_t * pSrc,
         q7_t * pDst,
         uint32_t blockSize);
-# 2723 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2723 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_abs_f32(
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 2735 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2735 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_abs_q15(
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 2747 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2747 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_abs_q31(
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 2760 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2760 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_dot_prod_f32(
   const float32_t * pSrcA,
   const float32_t * pSrcB,
         uint32_t blockSize,
         float32_t * result);
-# 2774 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2774 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_dot_prod_q7(
   const q7_t * pSrcA,
   const q7_t * pSrcB,
         uint32_t blockSize,
         q31_t * result);
-# 2788 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2788 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_dot_prod_q15(
   const q15_t * pSrcA,
   const q15_t * pSrcB,
         uint32_t blockSize,
         q63_t * result);
-# 2802 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2802 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_dot_prod_q31(
   const q31_t * pSrcA,
   const q31_t * pSrcB,
         uint32_t blockSize,
         q63_t * result);
-# 2816 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2816 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_shift_q7(
   const q7_t * pSrc,
         int8_t shiftBits,
         q7_t * pDst,
         uint32_t blockSize);
-# 2830 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2830 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_shift_q15(
   const q15_t * pSrc,
         int8_t shiftBits,
         q15_t * pDst,
         uint32_t blockSize);
-# 2844 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2844 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_shift_q31(
   const q31_t * pSrc,
         int8_t shiftBits,
         q31_t * pDst,
         uint32_t blockSize);
-# 2858 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2858 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_offset_f32(
   const float32_t * pSrc,
         float32_t offset,
         float32_t * pDst,
         uint32_t blockSize);
-# 2872 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2872 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_offset_q7(
   const q7_t * pSrc,
         q7_t offset,
         q7_t * pDst,
         uint32_t blockSize);
-# 2886 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2886 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_offset_q15(
   const q15_t * pSrc,
         q15_t offset,
         q15_t * pDst,
         uint32_t blockSize);
-# 2900 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2900 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_offset_q31(
   const q31_t * pSrc,
         q31_t offset,
         q31_t * pDst,
         uint32_t blockSize);
-# 2913 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2913 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_negate_f32(
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 2925 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2925 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_negate_q7(
   const q7_t * pSrc,
         q7_t * pDst,
         uint32_t blockSize);
-# 2937 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2937 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_negate_q15(
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 2949 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2949 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_negate_q31(
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 2961 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2961 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_copy_f32(
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 2973 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2973 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_copy_q7(
   const q7_t * pSrc,
         q7_t * pDst,
         uint32_t blockSize);
-# 2985 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2985 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_copy_q15(
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 2997 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 2997 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_copy_q31(
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 3009 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3009 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fill_f32(
         float32_t value,
         float32_t * pDst,
         uint32_t blockSize);
-# 3021 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3021 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fill_q7(
         q7_t value,
         q7_t * pDst,
         uint32_t blockSize);
-# 3033 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3033 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fill_q15(
         q15_t value,
         q15_t * pDst,
         uint32_t blockSize);
-# 3045 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3045 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fill_q31(
         q31_t value,
         q31_t * pDst,
         uint32_t blockSize);
-# 3059 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3059 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_conv_f32(
   const float32_t * pSrcA,
         uint32_t srcALen,
   const float32_t * pSrcB,
         uint32_t srcBLen,
         float32_t * pDst);
-# 3077 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3077 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_conv_opt_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
@@ -36059,21 +36059,21 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         q15_t * pDst,
         q15_t * pScratch1,
         q15_t * pScratch2);
-# 3095 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3095 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_conv_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
   const q15_t * pSrcB,
         uint32_t srcBLen,
         q15_t * pDst);
-# 3111 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3111 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_conv_fast_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
   const q15_t * pSrcB,
         uint32_t srcBLen,
         q15_t * pDst);
-# 3129 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3129 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_conv_fast_opt_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
@@ -36082,21 +36082,21 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         q15_t * pDst,
         q15_t * pScratch1,
         q15_t * pScratch2);
-# 3147 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3147 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_conv_q31(
   const q31_t * pSrcA,
         uint32_t srcALen,
   const q31_t * pSrcB,
         uint32_t srcBLen,
         q31_t * pDst);
-# 3163 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3163 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_conv_fast_q31(
   const q31_t * pSrcA,
         uint32_t srcALen,
   const q31_t * pSrcB,
         uint32_t srcBLen,
         q31_t * pDst);
-# 3181 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3181 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_conv_opt_q7(
   const q7_t * pSrcA,
         uint32_t srcALen,
@@ -36105,14 +36105,14 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         q7_t * pDst,
         q15_t * pScratch1,
         q15_t * pScratch2);
-# 3199 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3199 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_conv_q7(
   const q7_t * pSrcA,
         uint32_t srcALen,
   const q7_t * pSrcB,
         uint32_t srcBLen,
         q7_t * pDst);
-# 3218 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3218 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_conv_partial_f32(
   const float32_t * pSrcA,
         uint32_t srcALen,
@@ -36121,7 +36121,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         float32_t * pDst,
         uint32_t firstIndex,
         uint32_t numPoints);
-# 3241 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3241 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_conv_partial_opt_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
@@ -36132,7 +36132,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         uint32_t numPoints,
         q15_t * pScratch1,
         q15_t * pScratch2);
-# 3264 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3264 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_conv_partial_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
@@ -36141,7 +36141,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         q15_t * pDst,
         uint32_t firstIndex,
         uint32_t numPoints);
-# 3285 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3285 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_conv_partial_fast_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
@@ -36150,7 +36150,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         q15_t * pDst,
         uint32_t firstIndex,
         uint32_t numPoints);
-# 3308 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3308 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_conv_partial_fast_opt_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
@@ -36161,7 +36161,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         uint32_t numPoints,
         q15_t * pScratch1,
         q15_t * pScratch2);
-# 3331 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3331 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_conv_partial_q31(
   const q31_t * pSrcA,
         uint32_t srcALen,
@@ -36170,7 +36170,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         q31_t * pDst,
         uint32_t firstIndex,
         uint32_t numPoints);
-# 3352 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3352 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_conv_partial_fast_q31(
   const q31_t * pSrcA,
         uint32_t srcALen,
@@ -36179,7 +36179,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         q31_t * pDst,
         uint32_t firstIndex,
         uint32_t numPoints);
-# 3375 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3375 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_conv_partial_opt_q7(
   const q7_t * pSrcA,
         uint32_t srcALen,
@@ -36190,7 +36190,7 @@ arm_status arm_rfft_4096_fast_init_f32 ( arm_rfft_fast_instance_f32 * S );
         uint32_t numPoints,
         q15_t * pScratch1,
         q15_t * pScratch2);
-# 3398 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3398 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_conv_partial_q7(
   const q7_t * pSrcA,
         uint32_t srcALen,
@@ -36233,13 +36233,13 @@ typedef struct
     const float32_t *pCoeffs;
           float32_t *pState;
   } arm_fir_decimate_instance_f32;
-# 3449 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3449 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 void arm_fir_decimate_f32(
   const arm_fir_decimate_instance_f32 * S,
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 3468 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3468 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_fir_decimate_init_f32(
         arm_fir_decimate_instance_f32 * S,
         uint16_t numTaps,
@@ -36247,19 +36247,19 @@ arm_status arm_fir_decimate_init_f32(
   const float32_t * pCoeffs,
         float32_t * pState,
         uint32_t blockSize);
-# 3484 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3484 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_decimate_q15(
   const arm_fir_decimate_instance_q15 * S,
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 3498 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3498 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_decimate_fast_q15(
   const arm_fir_decimate_instance_q15 * S,
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 3516 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3516 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_fir_decimate_init_q15(
         arm_fir_decimate_instance_q15 * S,
         uint16_t numTaps,
@@ -36267,19 +36267,19 @@ arm_status arm_fir_decimate_init_f32(
   const q15_t * pCoeffs,
         q15_t * pState,
         uint32_t blockSize);
-# 3532 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3532 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_decimate_q31(
   const arm_fir_decimate_instance_q31 * S,
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 3545 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3545 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_decimate_fast_q31(
   const arm_fir_decimate_instance_q31 * S,
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 3563 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3563 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_fir_decimate_init_q31(
         arm_fir_decimate_instance_q31 * S,
         uint16_t numTaps,
@@ -36321,13 +36321,13 @@ arm_status arm_fir_decimate_init_f32(
   const float32_t *pCoeffs;
         float32_t *pState;
   } arm_fir_interpolate_instance_f32;
-# 3613 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3613 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_interpolate_q15(
   const arm_fir_interpolate_instance_q15 * S,
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 3631 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3631 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_fir_interpolate_init_q15(
         arm_fir_interpolate_instance_q15 * S,
         uint8_t L,
@@ -36335,13 +36335,13 @@ arm_status arm_fir_decimate_init_f32(
   const q15_t * pCoeffs,
         q15_t * pState,
         uint32_t blockSize);
-# 3647 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3647 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_interpolate_q31(
   const arm_fir_interpolate_instance_q31 * S,
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 3665 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3665 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_fir_interpolate_init_q31(
         arm_fir_interpolate_instance_q31 * S,
         uint8_t L,
@@ -36349,13 +36349,13 @@ arm_status arm_fir_decimate_init_f32(
   const q31_t * pCoeffs,
         q31_t * pState,
         uint32_t blockSize);
-# 3681 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3681 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_interpolate_f32(
   const arm_fir_interpolate_instance_f32 * S,
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 3699 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3699 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_fir_interpolate_init_f32(
         arm_fir_interpolate_instance_f32 * S,
         uint8_t L,
@@ -36375,13 +36375,13 @@ arm_status arm_fir_decimate_init_f32(
     const q31_t *pCoeffs;
           uint8_t postShift;
   } arm_biquad_cas_df1_32x64_ins_q31;
-# 3726 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3726 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cas_df1_32x64_q31(
   const arm_biquad_cas_df1_32x64_ins_q31 * S,
         q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 3740 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3740 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cas_df1_32x64_init_q31(
         arm_biquad_cas_df1_32x64_ins_q31 * S,
         uint8_t numStages,
@@ -36419,37 +36419,37 @@ arm_status arm_fir_decimate_init_f32(
           float64_t *pState;
           float64_t *pCoeffs;
   } arm_biquad_cascade_df2T_instance_f64;
-# 3786 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3786 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df2T_f32(
   const arm_biquad_cascade_df2T_instance_f32 * S,
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 3800 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3800 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_stereo_df2T_f32(
   const arm_biquad_cascade_stereo_df2T_instance_f32 * S,
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 3814 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3814 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df2T_f64(
   const arm_biquad_cascade_df2T_instance_f64 * S,
         float64_t * pSrc,
         float64_t * pDst,
         uint32_t blockSize);
-# 3834 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3834 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df2T_init_f32(
         arm_biquad_cascade_df2T_instance_f32 * S,
         uint8_t numStages,
   const float32_t * pCoeffs,
         float32_t * pState);
-# 3848 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3848 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_stereo_df2T_init_f32(
         arm_biquad_cascade_stereo_df2T_instance_f32 * S,
         uint8_t numStages,
   const float32_t * pCoeffs,
         float32_t * pState);
-# 3862 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3862 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_biquad_cascade_df2T_init_f64(
         arm_biquad_cascade_df2T_instance_f64 * S,
         uint8_t numStages,
@@ -36486,37 +36486,37 @@ arm_status arm_fir_decimate_init_f32(
           float32_t *pState;
     const float32_t *pCoeffs;
   } arm_fir_lattice_instance_f32;
-# 3907 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3907 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_lattice_init_q15(
         arm_fir_lattice_instance_q15 * S,
         uint16_t numStages,
   const q15_t * pCoeffs,
         q15_t * pState);
-# 3921 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3921 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_lattice_q15(
   const arm_fir_lattice_instance_q15 * S,
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 3935 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3935 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_lattice_init_q31(
         arm_fir_lattice_instance_q31 * S,
         uint16_t numStages,
   const q31_t * pCoeffs,
         q31_t * pState);
-# 3949 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3949 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_lattice_q31(
   const arm_fir_lattice_instance_q31 * S,
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 3963 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3963 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_lattice_init_f32(
         arm_fir_lattice_instance_f32 * S,
         uint16_t numStages,
   const float32_t * pCoeffs,
         float32_t * pState);
-# 3977 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 3977 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_lattice_f32(
   const arm_fir_lattice_instance_f32 * S,
   const float32_t * pSrc,
@@ -36556,13 +36556,13 @@ arm_status arm_fir_decimate_init_f32(
           float32_t *pkCoeffs;
           float32_t *pvCoeffs;
   } arm_iir_lattice_instance_f32;
-# 4025 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4025 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_iir_lattice_f32(
   const arm_iir_lattice_instance_f32 * S,
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 4041 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4041 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_iir_lattice_init_f32(
         arm_iir_lattice_instance_f32 * S,
         uint16_t numStages,
@@ -36570,13 +36570,13 @@ arm_status arm_fir_decimate_init_f32(
         float32_t * pvCoeffs,
         float32_t * pState,
         uint32_t blockSize);
-# 4057 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4057 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_iir_lattice_q31(
   const arm_iir_lattice_instance_q31 * S,
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 4073 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4073 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_iir_lattice_init_q31(
         arm_iir_lattice_instance_q31 * S,
         uint16_t numStages,
@@ -36584,13 +36584,13 @@ arm_status arm_fir_decimate_init_f32(
         q31_t * pvCoeffs,
         q31_t * pState,
         uint32_t blockSize);
-# 4089 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4089 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_iir_lattice_q15(
   const arm_iir_lattice_instance_q15 * S,
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 4105 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4105 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_iir_lattice_init_q15(
         arm_iir_lattice_instance_q15 * S,
         uint16_t numStages,
@@ -36610,7 +36610,7 @@ arm_status arm_fir_decimate_init_f32(
           float32_t *pCoeffs;
           float32_t mu;
   } arm_lms_instance_f32;
-# 4135 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4135 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_f32(
   const arm_lms_instance_f32 * S,
   const float32_t * pSrc,
@@ -36618,7 +36618,7 @@ arm_status arm_fir_decimate_init_f32(
         float32_t * pOut,
         float32_t * pErr,
         uint32_t blockSize);
-# 4153 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4153 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_init_f32(
         arm_lms_instance_f32 * S,
         uint16_t numTaps,
@@ -36639,7 +36639,7 @@ arm_status arm_fir_decimate_init_f32(
           q15_t mu;
           uint32_t postShift;
   } arm_lms_instance_q15;
-# 4185 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4185 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_init_q15(
         arm_lms_instance_q15 * S,
         uint16_t numTaps,
@@ -36648,7 +36648,7 @@ arm_status arm_fir_decimate_init_f32(
         q15_t mu,
         uint32_t blockSize,
         uint32_t postShift);
-# 4204 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4204 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_q15(
   const arm_lms_instance_q15 * S,
   const q15_t * pSrc,
@@ -36669,7 +36669,7 @@ arm_status arm_fir_decimate_init_f32(
           q31_t mu;
           uint32_t postShift;
   } arm_lms_instance_q31;
-# 4235 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4235 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_q31(
   const arm_lms_instance_q31 * S,
   const q31_t * pSrc,
@@ -36677,7 +36677,7 @@ arm_status arm_fir_decimate_init_f32(
         q31_t * pOut,
         q31_t * pErr,
         uint32_t blockSize);
-# 4254 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4254 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_init_q31(
         arm_lms_instance_q31 * S,
         uint16_t numTaps,
@@ -36700,7 +36700,7 @@ arm_status arm_fir_decimate_init_f32(
           float32_t energy;
           float32_t x0;
   } arm_lms_norm_instance_f32;
-# 4287 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4287 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_norm_f32(
         arm_lms_norm_instance_f32 * S,
   const float32_t * pSrc,
@@ -36708,7 +36708,7 @@ arm_status arm_fir_decimate_init_f32(
         float32_t * pOut,
         float32_t * pErr,
         uint32_t blockSize);
-# 4305 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4305 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_norm_init_f32(
         arm_lms_norm_instance_f32 * S,
         uint16_t numTaps,
@@ -36732,7 +36732,7 @@ arm_status arm_fir_decimate_init_f32(
           q31_t energy;
           q31_t x0;
   } arm_lms_norm_instance_q31;
-# 4339 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4339 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_norm_q31(
         arm_lms_norm_instance_q31 * S,
   const q31_t * pSrc,
@@ -36740,7 +36740,7 @@ arm_status arm_fir_decimate_init_f32(
         q31_t * pOut,
         q31_t * pErr,
         uint32_t blockSize);
-# 4358 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4358 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_norm_init_q31(
         arm_lms_norm_instance_q31 * S,
         uint16_t numTaps,
@@ -36765,7 +36765,7 @@ arm_status arm_fir_decimate_init_f32(
           q15_t energy;
           q15_t x0;
   } arm_lms_norm_instance_q15;
-# 4393 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4393 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_norm_q15(
         arm_lms_norm_instance_q15 * S,
   const q15_t * pSrc,
@@ -36773,7 +36773,7 @@ arm_status arm_fir_decimate_init_f32(
         q15_t * pOut,
         q15_t * pErr,
         uint32_t blockSize);
-# 4412 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4412 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_lms_norm_init_q15(
         arm_lms_norm_instance_q15 * S,
         uint16_t numTaps,
@@ -36782,14 +36782,14 @@ arm_status arm_fir_decimate_init_f32(
         q15_t mu,
         uint32_t blockSize,
         uint8_t postShift);
-# 4430 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4430 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_correlate_f32(
   const float32_t * pSrcA,
         uint32_t srcALen,
   const float32_t * pSrcB,
         uint32_t srcBLen,
         float32_t * pDst);
-# 4447 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4447 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 void arm_correlate_opt_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
@@ -36797,21 +36797,21 @@ void arm_correlate_opt_q15(
         uint32_t srcBLen,
         q15_t * pDst,
         q15_t * pScratch);
-# 4464 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4464 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_correlate_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
   const q15_t * pSrcB,
         uint32_t srcBLen,
         q15_t * pDst);
-# 4481 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4481 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 void arm_correlate_fast_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
   const q15_t * pSrcB,
         uint32_t srcBLen,
         q15_t * pDst);
-# 4498 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4498 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 void arm_correlate_fast_opt_q15(
   const q15_t * pSrcA,
         uint32_t srcALen,
@@ -36819,21 +36819,21 @@ void arm_correlate_fast_opt_q15(
         uint32_t srcBLen,
         q15_t * pDst,
         q15_t * pScratch);
-# 4515 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4515 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_correlate_q31(
   const q31_t * pSrcA,
         uint32_t srcALen,
   const q31_t * pSrcB,
         uint32_t srcBLen,
         q31_t * pDst);
-# 4531 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4531 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 void arm_correlate_fast_q31(
   const q31_t * pSrcA,
         uint32_t srcALen,
   const q31_t * pSrcB,
         uint32_t srcBLen,
         q31_t * pDst);
-# 4549 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4549 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_correlate_opt_q7(
   const q7_t * pSrcA,
         uint32_t srcALen,
@@ -36842,7 +36842,7 @@ void arm_correlate_fast_q31(
         q7_t * pDst,
         q15_t * pScratch1,
         q15_t * pScratch2);
-# 4567 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4567 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_correlate_q7(
   const q7_t * pSrcA,
         uint32_t srcALen,
@@ -36902,14 +36902,14 @@ void arm_correlate_fast_q31(
           uint16_t maxDelay;
           int32_t *pTapDelay;
   } arm_fir_sparse_instance_q7;
-# 4636 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4636 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_sparse_f32(
         arm_fir_sparse_instance_f32 * S,
   const float32_t * pSrc,
         float32_t * pDst,
         float32_t * pScratchIn,
         uint32_t blockSize);
-# 4654 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4654 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_sparse_init_f32(
         arm_fir_sparse_instance_f32 * S,
         uint16_t numTaps,
@@ -36918,14 +36918,14 @@ void arm_correlate_fast_q31(
         int32_t * pTapDelay,
         uint16_t maxDelay,
         uint32_t blockSize);
-# 4672 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4672 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_sparse_q31(
         arm_fir_sparse_instance_q31 * S,
   const q31_t * pSrc,
         q31_t * pDst,
         q31_t * pScratchIn,
         uint32_t blockSize);
-# 4690 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4690 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_sparse_init_q31(
         arm_fir_sparse_instance_q31 * S,
         uint16_t numTaps,
@@ -36934,7 +36934,7 @@ void arm_correlate_fast_q31(
         int32_t * pTapDelay,
         uint16_t maxDelay,
         uint32_t blockSize);
-# 4709 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4709 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_sparse_q15(
         arm_fir_sparse_instance_q15 * S,
   const q15_t * pSrc,
@@ -36942,7 +36942,7 @@ void arm_correlate_fast_q31(
         q15_t * pScratchIn,
         q31_t * pScratchOut,
         uint32_t blockSize);
-# 4728 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4728 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_sparse_init_q15(
         arm_fir_sparse_instance_q15 * S,
         uint16_t numTaps,
@@ -36951,7 +36951,7 @@ void arm_correlate_fast_q31(
         int32_t * pTapDelay,
         uint16_t maxDelay,
         uint32_t blockSize);
-# 4747 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4747 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_sparse_q7(
         arm_fir_sparse_instance_q7 * S,
   const q7_t * pSrc,
@@ -36959,7 +36959,7 @@ void arm_correlate_fast_q31(
         q7_t * pScratchIn,
         q31_t * pScratchOut,
         uint32_t blockSize);
-# 4766 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4766 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_fir_sparse_init_q7(
         arm_fir_sparse_instance_q7 * S,
         uint16_t numTaps,
@@ -36968,17 +36968,17 @@ void arm_correlate_fast_q31(
         int32_t * pTapDelay,
         uint16_t maxDelay,
         uint32_t blockSize);
-# 4782 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4782 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_sin_cos_f32(
         float32_t theta,
         float32_t * pSinVal,
         float32_t * pCosVal);
-# 4794 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4794 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_sin_cos_q31(
         q31_t theta,
         q31_t * pSinVal,
         q31_t * pCosVal);
-# 4806 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4806 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_conj_f32(
   const float32_t * pSrc,
         float32_t * pDst,
@@ -36994,27 +36994,27 @@ void arm_correlate_fast_q31(
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t numSamples);
-# 4829 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4829 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_conj_q15(
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t numSamples);
-# 4841 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4841 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mag_squared_f32(
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t numSamples);
-# 4853 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4853 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mag_squared_q31(
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t numSamples);
-# 4865 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4865 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mag_squared_q15(
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t numSamples);
-# 4944 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4944 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline float32_t arm_pid_f32(
   arm_pid_instance_f32 * S,
   float32_t in)
@@ -37034,7 +37034,7 @@ void arm_correlate_fast_q31(
     return (out);
 
   }
-# 4977 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 4977 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 __attribute__((always_inline)) static inline q31_t arm_pid_q31(
   arm_pid_instance_q31 * S,
   q31_t in)
@@ -37065,7 +37065,7 @@ __attribute__((always_inline)) static inline q31_t arm_pid_q31(
 
     return (out);
   }
-# 5023 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5023 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 __attribute__((always_inline)) static inline q15_t arm_pid_q15(
   arm_pid_instance_q15 * S,
   q15_t in)
@@ -37081,7 +37081,7 @@ __attribute__((always_inline)) static inline q15_t arm_pid_q15(
 
 
     acc = (q63_t)__SMLALD((uint32_t)S->A1, (uint32_t)read_q15x2 (S->state), (uint64_t)acc);
-# 5048 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5048 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
     acc += (q31_t) S->state[2] << 15;
 
 
@@ -37095,15 +37095,15 @@ __attribute__((always_inline)) static inline q15_t arm_pid_q15(
 
     return (out);
   }
-# 5074 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5074 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_mat_inverse_f32(
   const arm_matrix_instance_f32 * src,
   arm_matrix_instance_f32 * dst);
-# 5086 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5086 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   arm_status arm_mat_inverse_f64(
   const arm_matrix_instance_f64 * src,
   arm_matrix_instance_f64 * dst);
-# 5132 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5132 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline void arm_clarke_f32(
   float32_t Ia,
   float32_t Ib,
@@ -37116,7 +37116,7 @@ __attribute__((always_inline)) static inline q15_t arm_pid_q15(
 
     *pIbeta = ((float32_t) 0.57735026919 * Ia + (float32_t) 1.15470053838 * Ib);
   }
-# 5159 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5159 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 __attribute__((always_inline)) static inline void arm_clarke_q31(
   q31_t Ia,
   q31_t Ib,
@@ -37137,7 +37137,7 @@ __attribute__((always_inline)) static inline void arm_clarke_q31(
 
     *pIbeta = __QADD(product1, product2);
   }
-# 5218 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5218 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline void arm_inv_clarke_f32(
   float32_t Ialpha,
   float32_t Ibeta,
@@ -37150,7 +37150,7 @@ __attribute__((always_inline)) static inline void arm_clarke_q31(
 
     *pIb = -0.5f * Ialpha + 0.8660254039f * Ibeta;
   }
-# 5245 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5245 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 __attribute__((always_inline)) static inline void arm_inv_clarke_q31(
   q31_t Ialpha,
   q31_t Ibeta,
@@ -37171,7 +37171,7 @@ __attribute__((always_inline)) static inline void arm_inv_clarke_q31(
 
     *pIb = __QSUB(product2, product1);
   }
-# 5318 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5318 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline void arm_park_f32(
   float32_t Ialpha,
   float32_t Ibeta,
@@ -37186,7 +37186,7 @@ __attribute__((always_inline)) static inline void arm_inv_clarke_q31(
 
     *pIq = -Ialpha * sinVal + Ibeta * cosVal;
   }
-# 5349 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5349 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 __attribute__((always_inline)) static inline void arm_park_q31(
   q31_t Ialpha,
   q31_t Ibeta,
@@ -37217,7 +37217,7 @@ __attribute__((always_inline)) static inline void arm_park_q31(
 
     *pIq = __QSUB(product4, product3);
   }
-# 5421 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5421 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline void arm_inv_park_f32(
   float32_t Id,
   float32_t Iq,
@@ -37232,7 +37232,7 @@ __attribute__((always_inline)) static inline void arm_park_q31(
 
     *pIbeta = Id * sinVal + Iq * cosVal;
   }
-# 5452 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5452 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 __attribute__((always_inline)) static inline void arm_inv_park_q31(
   q31_t Id,
   q31_t Iq,
@@ -37263,7 +37263,7 @@ __attribute__((always_inline)) static inline void arm_inv_park_q31(
 
     *pIbeta = __QADD(product4, product3);
   }
-# 5536 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5536 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline float32_t arm_linear_interp_f32(
   arm_linear_interp_instance_f32 * S,
   float32_t x)
@@ -37306,7 +37306,7 @@ __attribute__((always_inline)) static inline void arm_inv_park_q31(
 
     return (y);
   }
-# 5593 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5593 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline q31_t arm_linear_interp_q31(
   q31_t * pYData,
   q31_t x,
@@ -37350,7 +37350,7 @@ __attribute__((always_inline)) static inline void arm_inv_park_q31(
       return (y << 1U);
     }
   }
-# 5651 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5651 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline q15_t arm_linear_interp_q15(
   q15_t * pYData,
   q31_t x,
@@ -37394,7 +37394,7 @@ __attribute__((always_inline)) static inline void arm_inv_park_q31(
       return (q15_t) (y >> 20);
     }
   }
-# 5708 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5708 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline q7_t arm_linear_interp_q7(
   q7_t * pYData,
   q31_t x,
@@ -37438,7 +37438,7 @@ __attribute__((always_inline)) static inline void arm_inv_park_q31(
       return (q7_t) (y >> 20);
      }
   }
-# 5761 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5761 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   float32_t arm_sin_f32(
   float32_t x);
 
@@ -37486,14 +37486,14 @@ __attribute__((always_inline)) static inline void arm_inv_park_q31(
 
   q15_t arm_cos_q15(
   q15_t x);
-# 5849 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5849 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 __attribute__((always_inline)) static inline arm_status arm_sqrt_f32(
   float32_t in,
   float32_t * pOut)
   {
     if (in >= 0.0f)
     {
-# 5870 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5870 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
       *pOut = sqrtf(in);
 
 
@@ -37505,15 +37505,15 @@ __attribute__((always_inline)) static inline arm_status arm_sqrt_f32(
       return (ARM_MATH_ARGUMENT_ERROR);
     }
   }
-# 5891 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5891 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_sqrt_q31(
   q31_t in,
   q31_t * pOut);
-# 5904 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5904 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 arm_status arm_sqrt_q15(
   q15_t in,
   q15_t * pOut);
-# 5916 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5916 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_vsqrt_f32(
   float32_t * pIn,
   float32_t * pOut,
@@ -37528,7 +37528,7 @@ arm_status arm_sqrt_q15(
   q15_t * pIn,
   q15_t * pOut,
   uint16_t len);
-# 5939 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 5939 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline void arm_circularWrite_f32(
   int32_t * circBuffer,
   int32_t L,
@@ -37827,272 +37827,272 @@ arm_status arm_sqrt_q15(
 
     *readOffset = rOffset;
   }
-# 6245 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6245 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_power_q31(
   const q31_t * pSrc,
         uint32_t blockSize,
         q63_t * pResult);
-# 6257 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6257 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_power_f32(
   const float32_t * pSrc,
         uint32_t blockSize,
         float32_t * pResult);
-# 6269 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6269 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_power_q15(
   const q15_t * pSrc,
         uint32_t blockSize,
         q63_t * pResult);
-# 6281 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6281 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_power_q7(
   const q7_t * pSrc,
         uint32_t blockSize,
         q31_t * pResult);
-# 6293 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6293 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_mean_q7(
   const q7_t * pSrc,
         uint32_t blockSize,
         q7_t * pResult);
-# 6305 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6305 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_mean_q15(
   const q15_t * pSrc,
         uint32_t blockSize,
         q15_t * pResult);
-# 6317 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6317 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_mean_q31(
   const q31_t * pSrc,
         uint32_t blockSize,
         q31_t * pResult);
-# 6329 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6329 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_mean_f32(
   const float32_t * pSrc,
         uint32_t blockSize,
         float32_t * pResult);
-# 6341 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6341 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_var_f32(
   const float32_t * pSrc,
         uint32_t blockSize,
         float32_t * pResult);
-# 6353 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6353 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_var_q31(
   const q31_t * pSrc,
         uint32_t blockSize,
         q31_t * pResult);
-# 6365 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6365 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_var_q15(
   const q15_t * pSrc,
         uint32_t blockSize,
         q15_t * pResult);
-# 6377 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6377 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_rms_f32(
   const float32_t * pSrc,
         uint32_t blockSize,
         float32_t * pResult);
-# 6389 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6389 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_rms_q31(
   const q31_t * pSrc,
         uint32_t blockSize,
         q31_t * pResult);
-# 6401 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6401 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_rms_q15(
   const q15_t * pSrc,
         uint32_t blockSize,
         q15_t * pResult);
-# 6413 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6413 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_std_f32(
   const float32_t * pSrc,
         uint32_t blockSize,
         float32_t * pResult);
-# 6425 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6425 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_std_q31(
   const q31_t * pSrc,
         uint32_t blockSize,
         q31_t * pResult);
-# 6437 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6437 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_std_q15(
   const q15_t * pSrc,
         uint32_t blockSize,
         q15_t * pResult);
-# 6449 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6449 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mag_f32(
   const float32_t * pSrc,
         float32_t * pDst,
         uint32_t numSamples);
-# 6461 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6461 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mag_q31(
   const q31_t * pSrc,
         q31_t * pDst,
         uint32_t numSamples);
-# 6473 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6473 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mag_q15(
   const q15_t * pSrc,
         q15_t * pDst,
         uint32_t numSamples);
-# 6487 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6487 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_dot_prod_q15(
   const q15_t * pSrcA,
   const q15_t * pSrcB,
         uint32_t numSamples,
         q31_t * realResult,
         q31_t * imagResult);
-# 6503 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6503 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_dot_prod_q31(
   const q31_t * pSrcA,
   const q31_t * pSrcB,
         uint32_t numSamples,
         q63_t * realResult,
         q63_t * imagResult);
-# 6519 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6519 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_dot_prod_f32(
   const float32_t * pSrcA,
   const float32_t * pSrcB,
         uint32_t numSamples,
         float32_t * realResult,
         float32_t * imagResult);
-# 6534 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6534 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mult_real_q15(
   const q15_t * pSrcCmplx,
   const q15_t * pSrcReal,
         q15_t * pCmplxDst,
         uint32_t numSamples);
-# 6548 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6548 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mult_real_q31(
   const q31_t * pSrcCmplx,
   const q31_t * pSrcReal,
         q31_t * pCmplxDst,
         uint32_t numSamples);
-# 6562 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6562 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mult_real_f32(
   const float32_t * pSrcCmplx,
   const float32_t * pSrcReal,
         float32_t * pCmplxDst,
         uint32_t numSamples);
-# 6576 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6576 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_min_q7(
   const q7_t * pSrc,
         uint32_t blockSize,
         q7_t * result,
         uint32_t * index);
-# 6590 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6590 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_min_q15(
   const q15_t * pSrc,
         uint32_t blockSize,
         q15_t * pResult,
         uint32_t * pIndex);
-# 6604 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6604 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_min_q31(
   const q31_t * pSrc,
         uint32_t blockSize,
         q31_t * pResult,
         uint32_t * pIndex);
-# 6618 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6618 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_min_f32(
   const float32_t * pSrc,
         uint32_t blockSize,
         float32_t * pResult,
         uint32_t * pIndex);
-# 6632 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6632 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_max_q7(
   const q7_t * pSrc,
         uint32_t blockSize,
         q7_t * pResult,
         uint32_t * pIndex);
-# 6646 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6646 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_max_q15(
   const q15_t * pSrc,
         uint32_t blockSize,
         q15_t * pResult,
         uint32_t * pIndex);
-# 6660 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6660 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_max_q31(
   const q31_t * pSrc,
         uint32_t blockSize,
         q31_t * pResult,
         uint32_t * pIndex);
-# 6674 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6674 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_max_f32(
   const float32_t * pSrc,
         uint32_t blockSize,
         float32_t * pResult,
         uint32_t * pIndex);
-# 6688 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6688 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mult_cmplx_q15(
   const q15_t * pSrcA,
   const q15_t * pSrcB,
         q15_t * pDst,
         uint32_t numSamples);
-# 6702 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6702 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mult_cmplx_q31(
   const q31_t * pSrcA,
   const q31_t * pSrcB,
         q31_t * pDst,
         uint32_t numSamples);
-# 6716 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6716 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_cmplx_mult_cmplx_f32(
   const float32_t * pSrcA,
   const float32_t * pSrcB,
         float32_t * pDst,
         uint32_t numSamples);
-# 6729 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6729 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_float_to_q31(
   const float32_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 6741 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6741 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_float_to_q15(
   const float32_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 6753 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6753 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_float_to_q7(
   const float32_t * pSrc,
         q7_t * pDst,
         uint32_t blockSize);
-# 6765 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6765 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_q31_to_float(
   const q31_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 6777 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6777 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_q31_to_q15(
   const q31_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 6789 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6789 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_q31_to_q7(
   const q31_t * pSrc,
         q7_t * pDst,
         uint32_t blockSize);
-# 6801 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6801 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_q15_to_float(
   const q15_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 6813 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6813 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_q15_to_q31(
   const q15_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 6825 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6825 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_q15_to_q7(
   const q15_t * pSrc,
         q7_t * pDst,
         uint32_t blockSize);
-# 6837 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6837 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_q7_to_float(
   const q7_t * pSrc,
         float32_t * pDst,
         uint32_t blockSize);
-# 6849 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6849 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_q7_to_q31(
   const q7_t * pSrc,
         q31_t * pDst,
         uint32_t blockSize);
-# 6861 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6861 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   void arm_q7_to_q15(
   const q7_t * pSrc,
         q15_t * pDst,
         uint32_t blockSize);
-# 6936 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 6936 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline float32_t arm_bilinear_interp_f32(
   const arm_bilinear_interp_instance_f32 * S,
   float32_t X,
@@ -38149,7 +38149,7 @@ arm_status arm_sqrt_q15(
 
     return (out);
   }
-# 7001 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 7001 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline q31_t arm_bilinear_interp_q31(
   arm_bilinear_interp_instance_q31 * S,
   q31_t X,
@@ -38215,7 +38215,7 @@ arm_status arm_sqrt_q15(
 
     return ((q31_t)(acc << 2));
   }
-# 7075 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 7075 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline q15_t arm_bilinear_interp_q15(
   arm_bilinear_interp_instance_q15 * S,
   q31_t X,
@@ -38285,7 +38285,7 @@ arm_status arm_sqrt_q15(
 
     return ((q15_t)(acc >> 36));
   }
-# 7153 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 7153 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
   __attribute__((always_inline)) static inline q7_t arm_bilinear_interp_q7(
   arm_bilinear_interp_instance_q7 * S,
   q31_t X,
@@ -38379,13 +38379,13 @@ arm_status arm_sqrt_q15(
 
 
 #define mult_32x32_keep32(a,x,y) a = (q31_t) (((q63_t) x * y ) >> 32)
-# 7280 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 7280 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 #define LOW_OPTIMIZATION_ENTER __attribute__(( optimize("-O1") ))
 
 #define LOW_OPTIMIZATION_EXIT 
 #define IAR_ONLY_LOW_OPTIMIZATION_ENTER 
 #define IAR_ONLY_LOW_OPTIMIZATION_EXIT 
-# 7340 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+# 7340 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 #pragma GCC diagnostic pop
 # 25 "../Core/Src/main.c" 2
 # 34 "../Core/Src/main.c"
@@ -38393,7 +38393,7 @@ arm_status arm_sqrt_q15(
 #define HALF_CHUNK_SIZE 256
 #define BUFFER_SIZE 512
 #define HALF_BUFFER_SIZE 256
-#define NUM_FILTER_BANDS 7
+#define NUM_FILTER_BANDS 6
 #define NUM_FILTER_STAGES 4
 # 48 "../Core/Src/main.c"
 ADC_HandleTypeDef hadc1;
@@ -38410,85 +38410,62 @@ uint16_t dac_buffer[512 * 2];
 uint16_t* process_ptr_adc;
 uint16_t* process_ptr_dac;
 
-int16_t shift_buffers[7][512];
-float shift_rptrs[7];
-uint16_t shift_wptrs[7];
-int16_t shift_outputs[7][512];
+int16_t shift_buffers[6][512];
+float shift_rptrs[6];
+uint16_t shift_wptrs[6];
+int16_t shift_outputs[6][512];
+float band_shifts[6] = {1.17f, 0.14f, 1.39f, 1.83f, 1.23f, 1.48f};
 
 
-arm_biquad_casd_df1_inst_q31 filters[7];
+arm_biquad_casd_df1_inst_q31 filters[6];
 
 const q31_t f1_coeffs[5 * 4] = {
-  7655, -15331, 7665, 967691129, -437551780,
-  536870912, 1073808640, 536937732, 1018440549, -491669314,
-  536870912, 1073675008, 536804100, 1056416433, -519729836,
-  536870912, -1073741822, 536870913, 1068355265, -531615226,
+    55621591, 111243181, 55621591, -345990361, -103498455,
+    536870912, -1073741824, 536870912, 376379114, -111889294,
+    536870912, 1073741824, 536870912, -622083648, -355867385,
+    536870912, -1073741824, 536870912, 652158634, -362003899,
 };
 q31_t f1_state[4 * 4];
 
 const q31_t f2_coeffs[5 * 4] = {
-  87420, 174840, 87420, 905506163, -393703775,
-  536870912, -1073741837, 536870922, 952240879, -463512156,
-  536870912, 1073741817, 536870910, 996520004, -465389640,
-  536870912, -1073741811, 536870902, 1050319354, -516794710,
+    149261631, -298523263, 149261631, 577417475, -169358009,
+    536870912, 1073741824, 536870912, -719716256, -249811803,
+    536870912, -1073741824, 536870912, 764106760, -368392574,
+    536870912, 1073741824, 536870912, -881989873, -413767544,
 };
 q31_t f2_state[4 * 4];
 
 const q31_t f3_coeffs[5 * 4] = {
-  2375855, -4751711, 2375855, 612267809, -255302804,
-  536870912, 1073808640, 536937732, 813765713, -345618347,
-  536870912, 1073675008, 536804100, 587412604, -388461035,
-  536870912, -1073741822, 536870913, 965286580, -474335903,
+    137934147, 275868294, 137934147, -446825103, -111078954,
+    536870912, 1073741824, 536870912, -627422603, -327549288,
+    536870912, -1073741824, 536870912, 842418471, -334553707,
+    536870912, -1073741824, 536870912, 962009380, -453715128,
 };
 q31_t f3_state[4 * 4];
 
 const q31_t f4_coeffs[5 * 4] = {
-  10114873, -20229746, 10114873, 14516340, -190907277,
-  536870912, 1073808640, 536937732, 333141537, -215908454,
-  536870912, 1073675008, 536804100, -206310997, -375910839,
-  536870912, -1073741822, 536870913, 583134774, -403356022,
+    7108718, -14217437, 7108718, 129547972, -227466667,
+    536870912, 1073741824, 536870912, -155916632, -228917182,
+    536870912, -1073741824, 536870912, 350687926, -398577772,
+    536870912, 1073741824, 536870912, -379391352, -400229886,
 };
 q31_t f4_state[4 * 4];
 
 const q31_t f5_coeffs[5 * 4] = {
-  1034804, -2069608, 1034804, -706537177, -307190950,
-  536870912, -1073741822, 536870913, -853120632, -375710706,
-  536870912, 1073808640, 536937732, -706673829, -416515826,
-  536870912, 1073675008, 536804100, -980198668, -483533564,
+    100968967, 201937935, 100968967, -489832258, -133708013,
+    536870912, -1073741824, 536870912, 564443187, -166870059,
+    536870912, 1073741824, 536870912, -712444287, -360586885,
+    536870912, -1073741824, 536870912, 780051656, -380763794,
 };
 q31_t f5_state[4 * 4];
 
 const q31_t f6_coeffs[5 * 4] = {
-  1034804, -2069608, 1034804, -706537177, -307190950,
-  536870912, -1073741822, 536870913, -853120632, -375710706,
-  536870912, 1073808640, 536937732, -706673829, -416515826,
-  536870912, 1073675008, 536804100, -980198668, -483533564,
+    109279800, -218559599, 109279800, 394982354, -95384521,
+    536870912, 1073741824, 536870912, -742940797, -265610239,
+    536870912, -1073741824, 536870912, 596383577, -326982787,
+    536870912, 1073741824, 536870912, -906773238, -427055826,
 };
 q31_t f6_state[4 * 4];
-
-const q31_t f7_coeffs[5 * 4] = {
-  1034804, -2069608, 1034804, -706537177, -307190950,
-  536870912, -1073741822, 536870913, -853120632, -375710706,
-  536870912, 1073808640, 536937732, -706673829, -416515826,
-  536870912, 1073675008, 536804100, -980198668, -483533564,
-};
-q31_t f7_state[4 * 4];
-
-const q31_t f8_coeffs[5 * 4] = {
-  1034804, -2069608, 1034804, -706537177, -307190950,
-  536870912, -1073741822, 536870913, -853120632, -375710706,
-  536870912, 1073808640, 536937732, -706673829, -416515826,
-  536870912, 1073675008, 536804100, -980198668, -483533564,
-};
-q31_t f8_state[4 * 4];
-
-const q31_t f9_coeffs[5 * 4] = {
-  1034804, -2069608, 1034804, -706537177, -307190950,
-  536870912, -1073741822, 536870913, -853120632, -375710706,
-  536870912, 1073808640, 536937732, -706673829, -416515826,
-  536870912, 1073675008, 536804100, -980198668, -483533564,
-};
-q31_t f9_state[4 * 4];
 
 
 
@@ -38499,12 +38476,12 @@ static void MX_ADC1_Init(void);
 static void MX_TIM6_Init(void);
 static void MX_DAC1_Init(void);
 
-void shift_audio(int32_t* chunk, float shift, int16_t buf[7][512], float* rptr, uint16_t* wptr, int16_t output[7][512], uint8_t mod_index);
+void shift_audio(int32_t* chunk, float shift, int16_t buf[6][512], float* rptr, uint16_t* wptr, int16_t output[6][512], uint8_t mod_index);
 void processAudio();
-# 164 "../Core/Src/main.c"
+# 141 "../Core/Src/main.c"
 int main(void)
 {
-# 174 "../Core/Src/main.c"
+# 151 "../Core/Src/main.c"
   HAL_Init();
 
 
@@ -38526,7 +38503,7 @@ int main(void)
   MX_DAC1_Init();
 
 
-  for (uint8_t i = 0; i < 7; i++) {
+  for (uint8_t i = 0; i < 6; i++) {
     shift_rptrs[i] = 0.0;
     shift_wptrs[i] = 0;
   }
@@ -38542,7 +38519,7 @@ int main(void)
   arm_biquad_cascade_df1_init_q31(&filters[3], 4, f4_coeffs, f4_state, 2);
   arm_biquad_cascade_df1_init_q31(&filters[4], 4, f5_coeffs, f5_state, 2);
   arm_biquad_cascade_df1_init_q31(&filters[5], 4, f6_coeffs, f6_state, 2);
-  arm_biquad_cascade_df1_init_q31(&filters[6], 4, f7_coeffs, f7_state, 2);
+
 
 
 
@@ -38838,7 +38815,7 @@ static void MX_GPIO_Init(void)
 }
 
 
-void shift_audio(int32_t* chunk, float shift, int16_t buf[7][512], float* rptr, uint16_t* wptr, int16_t output[7][512], uint8_t mod_index)
+void shift_audio(int32_t* chunk, float shift, int16_t buf[6][512], float* rptr, uint16_t* wptr, int16_t output[6][512], uint8_t mod_index)
 {
 
  float temp_rptr = rptr[mod_index];
@@ -38901,30 +38878,24 @@ void processAudio()
 
   q31_t input_audio_chunk_mono[512];
 
-
   for (uint16_t i = 0; i < 512; i++) {
       int16_t centered_sample = (int16_t)process_ptr_adc[i] - 2048;
       input_audio_chunk_mono[i] = (q31_t)(centered_sample << 16);
   }
 
-
-  for (uint8_t i = 0; i < 7; i++) {
+  for (uint8_t i = 0; i < 6; i++) {
       q31_t temp_filter_output[512];
       arm_biquad_cascade_df1_q31(&filters[i], input_audio_chunk_mono, temp_filter_output, 512);
-      shift_audio((int32_t*)&temp_filter_output[0], 1.5, shift_buffers, shift_rptrs, shift_wptrs, shift_outputs, i);
+      shift_audio((int32_t*)&temp_filter_output[0], band_shifts[i], shift_buffers, shift_rptrs, shift_wptrs, shift_outputs, i);
   }
-
 
   for (uint16_t i = 0; i < 512; i++) {
       int32_t mixed_sample = 0;
-      for (uint8_t j = 0; j < 7; j++) {
+      for (uint8_t j = 0; j < 6; j++) {
           mixed_sample += shift_outputs[j][i];
       }
 
-
-
-      mixed_sample = mixed_sample ;
-
+      mixed_sample = mixed_sample / 6;
 
       mixed_sample += 2048;
       if (mixed_sample > 4095) mixed_sample = 4095;
@@ -38935,7 +38906,7 @@ void processAudio()
 
   HAL_GPIO_WritePin(((GPIO_TypeDef *) (((0x40000000UL) + 0x08000000UL) + 0x0400UL)), ((uint16_t)0x0080), GPIO_PIN_RESET);
 }
-# 635 "../Core/Src/main.c"
+# 606 "../Core/Src/main.c"
 void HAL_ADC_ConvHalfCpltCallback(ADC_HandleTypeDef* hadc) {
     process_ptr_adc = &adc_buffer[0];
     process_ptr_dac = &dac_buffer[0];

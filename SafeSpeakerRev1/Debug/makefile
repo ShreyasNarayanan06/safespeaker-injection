@@ -60,8 +60,8 @@ all: main-build
 main-build: SafeSpeakerRev1.elf secondary-outputs
 
 # Tool invocations
-SafeSpeakerRev1.elf SafeSpeakerRev1.map: $(OBJS) $(USER_OBJS) /Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/STM32G431KBTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "SafeSpeakerRev1.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/STM32G431KBTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="SafeSpeakerRev1.map" -Wl,--gc-sections -static -L"/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Lib/GCC" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+SafeSpeakerRev1.elf SafeSpeakerRev1.map: $(OBJS) $(USER_OBJS) /Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/STM32G431KBTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "SafeSpeakerRev1.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/STM32G431KBTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="SafeSpeakerRev1.map" -Wl,--gc-sections -static -L"/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Lib/GCC" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

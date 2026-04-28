@@ -1,0 +1,32 @@
+data_dir: data
+results_dir: wav # output example ./data/IEMOCAP_mcadams/wav
+
+pipeline: safespeaker
+anon_suffix: !ref _<pipeline>6
+
+datasets:
+  - name: libri_dev
+    data: libri_dev
+    enrolls: [_enrolls]
+    trials: [_trials_f, _trials_m]
+  - name: libri_test
+    data: libri_test
+    enrolls: [_enrolls]
+    trials: [_trials_f, _trials_m]
+  - name: vctk_test
+    data: vctk_test
+    enrolls: [_enrolls]
+    trials: [_trials_f_all, _trials_m_all]
+
+modules:
+  anon_suffix: !ref <anon_suffix>
+  individual: [1.17, 0.14, 1.39, 1.83, 1.23, 1.48, 1886, 6012, 1423, 7039, 606, 6089, 2959, 5123, 1386, 6366, 2029, 7133]
+  sample_rate: 16000
+  buffer_size: 512
+  chunk_size: 512
+  num_shifts: 6
+  # anon_level_spk: [IEMOCAP_test, IEMOCAP_dev, libri_dev, libri_test]
+  # anon_level_utt: [libri_dev, libri_test]
+  anon_level_utt: [libri_test, vctk_test, libri_dev]
+  nj: 16
+  # ignore_multiprocessing: true

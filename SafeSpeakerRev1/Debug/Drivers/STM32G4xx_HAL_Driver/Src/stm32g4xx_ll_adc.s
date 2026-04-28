@@ -1478,8 +1478,9 @@
 	.ascii	"__UINT_FAST8_TYPE__ unsigned int\000"
 .LASF218:
 	.ascii	"__FLT64_MAX_EXP__ 1024\000"
-.LASF325:
-	.ascii	"__ULLACCUM_EPSILON__ 0x1P-32ULLK\000"
+.LASF465:
+	.ascii	"/Users/naray/Desktop/isc/safespeaker/safespeaker-in"
+	.ascii	"jection/SafeSpeakerRev1/Debug\000"
 .LASF422:
 	.ascii	"__thumb2__ 1\000"
 .LASF234:
@@ -1585,8 +1586,6 @@
 	.ascii	"xity\000"
 .LASF181:
 	.ascii	"__LDBL_DIG__ 15\000"
-.LASF17:
-	.ascii	"__SIZEOF_LONG__ 4\000"
 .LASF204:
 	.ascii	"__FLT32_MAX__ 3.4028234663852886e+38F32\000"
 .LASF317:
@@ -1914,8 +1913,8 @@
 	.ascii	"__UINT16_MAX__ 0xffff\000"
 .LASF459:
 	.ascii	"DEBUG 1\000"
-.LASF407:
-	.ascii	"__ARM_FEATURE_LDREX\000"
+.LASF301:
+	.ascii	"__UACCUM_FBIT__ 16\000"
 .LASF1:
 	.ascii	"__STDC_VERSION__ 201112L\000"
 .LASF94:
@@ -2006,8 +2005,8 @@
 	.ascii	"__ARM_FEATURE_COPROC 15\000"
 .LASF0:
 	.ascii	"__STDC__ 1\000"
-.LASF301:
-	.ascii	"__UACCUM_FBIT__ 16\000"
+.LASF17:
+	.ascii	"__SIZEOF_LONG__ 4\000"
 .LASF168:
 	.ascii	"__DBL_MAX_EXP__ 1024\000"
 .LASF14:
@@ -2391,11 +2390,12 @@
 	.ascii	"__LDBL_HAS_DENORM__ 1\000"
 .LASF120:
 	.ascii	"__UINT_LEAST16_MAX__ 0xffff\000"
+.LASF407:
+	.ascii	"__ARM_FEATURE_LDREX\000"
 .LASF189:
 	.ascii	"__LDBL_NORM_MAX__ 1.7976931348623157e+308L\000"
-.LASF465:
-	.ascii	"/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/Mi"
-	.ascii	"croControllerCode/SafeSpeakerRev1/Debug\000"
+.LASF325:
+	.ascii	"__ULLACCUM_EPSILON__ 0x1P-32ULLK\000"
 .LASF291:
 	.ascii	"__USACCUM_FBIT__ 8\000"
 .LASF159:

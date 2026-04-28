@@ -59604,8 +59604,8 @@ HAL_TIM_Base_MspDeInit:
 .LASF13106:
 	.ascii	"__TIM16_IS_CLK_ENABLED __HAL_RCC_TIM16_IS_CLK_ENABL"
 	.ascii	"ED\000"
-.LASF9069:
-	.ascii	"SYSCFG_EXTICR1_EXTI3_PE (0x00004000U)\000"
+.LASF2613:
+	.ascii	"CRS_ISR_SYNCERR_Msk (0x1UL << CRS_ISR_SYNCERR_Pos)\000"
 .LASF6105:
 	.ascii	"OPAMP_CSR_USERTRIM OPAMP_CSR_USERTRIM_Msk\000"
 .LASF11248:
@@ -67293,9 +67293,8 @@ HAL_TIM_Base_MspDeInit:
 	.ascii	"FDCAN_TOCC_TOP FDCAN_TOCC_TOP_Msk\000"
 .LASF597:
 	.ascii	"__INT16 \"h\"\000"
-.LASF17587:
-	.ascii	"/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/Mi"
-	.ascii	"croControllerCode/SafeSpeakerRev1/Debug\000"
+.LASF9069:
+	.ascii	"SYSCFG_EXTICR1_EXTI3_PE (0x00004000U)\000"
 .LASF4614:
 	.ascii	"FLASH_CR_PNB FLASH_CR_PNB_Msk\000"
 .LASF13521:
@@ -69782,6 +69781,9 @@ HAL_TIM_Base_MspDeInit:
 	.ascii	"RTCEN)\000"
 .LASF11836:
 	.ascii	"TIM_DMABase_DIER TIM_DMABASE_DIER\000"
+.LASF17587:
+	.ascii	"/Users/naray/Desktop/isc/safespeaker/safespeaker-in"
+	.ascii	"jection/SafeSpeakerRev1/Debug\000"
 .LASF2166:
 	.ascii	"ADC_OFR2_OFFSETPOS ADC_OFR2_OFFSETPOS_Msk\000"
 .LASF875:
@@ -95906,8 +95908,6 @@ HAL_TIM_Base_MspDeInit:
 	.ascii	"GPIO_AFRH_AFSEL8_3 (0x8UL << GPIO_AFRH_AFSEL8_Pos)\000"
 .LASF17223:
 	.ascii	"EXTI1_IRQn\000"
-.LASF2613:
-	.ascii	"CRS_ISR_SYNCERR_Msk (0x1UL << CRS_ISR_SYNCERR_Pos)\000"
 .LASF7006:
 	.ascii	"RCC_CFGR_HPRE_DIV512 (0x000000F0U)\000"
 .LASF1587:

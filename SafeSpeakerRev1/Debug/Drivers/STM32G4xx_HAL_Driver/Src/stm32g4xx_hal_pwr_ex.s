@@ -60027,8 +60027,8 @@ HAL_PWREx_DisableUCPDDeadBattery:
 .LASF13105:
 	.ascii	"__TIM16_IS_CLK_ENABLED __HAL_RCC_TIM16_IS_CLK_ENABL"
 	.ascii	"ED\000"
-.LASF9068:
-	.ascii	"SYSCFG_EXTICR1_EXTI3_PE (0x00004000U)\000"
+.LASF2612:
+	.ascii	"CRS_ISR_SYNCERR_Msk (0x1UL << CRS_ISR_SYNCERR_Pos)\000"
 .LASF6104:
 	.ascii	"OPAMP_CSR_USERTRIM OPAMP_CSR_USERTRIM_Msk\000"
 .LASF11247:
@@ -67598,9 +67598,8 @@ HAL_PWREx_DisableUCPDDeadBattery:
 	.ascii	"FDCAN_TOCC_TOP FDCAN_TOCC_TOP_Msk\000"
 .LASF596:
 	.ascii	"__INT16 \"h\"\000"
-.LASF17312:
-	.ascii	"/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/Mi"
-	.ascii	"croControllerCode/SafeSpeakerRev1/Debug\000"
+.LASF9068:
+	.ascii	"SYSCFG_EXTICR1_EXTI3_PE (0x00004000U)\000"
 .LASF4613:
 	.ascii	"FLASH_CR_PNB FLASH_CR_PNB_Msk\000"
 .LASF13520:
@@ -70053,6 +70052,9 @@ HAL_PWREx_DisableUCPDDeadBattery:
 	.ascii	"RTCEN)\000"
 .LASF11835:
 	.ascii	"TIM_DMABase_DIER TIM_DMABASE_DIER\000"
+.LASF17312:
+	.ascii	"/Users/naray/Desktop/isc/safespeaker/safespeaker-in"
+	.ascii	"jection/SafeSpeakerRev1/Debug\000"
 .LASF9053:
 	.ascii	"SYSCFG_EXTICR1_EXTI1_PD (0x00000030U)\000"
 .LASF2165:
@@ -71276,9 +71278,6 @@ HAL_PWREx_DisableUCPDDeadBattery:
 	.ascii	"PWR_PDCRG_PG9_Pos (9U)\000"
 .LASF2611:
 	.ascii	"CRS_ISR_SYNCERR_Pos (8U)\000"
-.LASF7165:
-	.ascii	"RCC_CICR_HSERDYC_Msk (0x1UL << RCC_CICR_HSERDYC_Pos"
-	.ascii	")\000"
 .LASF1491:
 	.ascii	"GPIOG_BASE (AHB2PERIPH_BASE + 0x1800UL)\000"
 .LASF7181:
@@ -85236,9 +85235,9 @@ HAL_PWREx_DisableUCPDDeadBattery:
 	.ascii	"os)\000"
 .LASF4292:
 	.ascii	"FDCAN_IE_RF0NE_Pos (0U)\000"
-.LASF12031:
-	.ascii	"HAL_PWR_Vddio2Monitor_IRQHandler HAL_PWREx_Vddio2Mo"
-	.ascii	"nitor_IRQHandler\000"
+.LASF7165:
+	.ascii	"RCC_CICR_HSERDYC_Msk (0x1UL << RCC_CICR_HSERDYC_Pos"
+	.ascii	")\000"
 .LASF3144:
 	.ascii	"DMA_CCR_TEIE_Pos (3U)\000"
 .LASF15378:
@@ -88836,6 +88835,9 @@ HAL_PWREx_DisableUCPDDeadBattery:
 	.ascii	" RTC_EXTI_LINE_WAKEUPTIMER_EVENT) ? __HAL_RTC_WAKEU"
 	.ascii	"PTIMER_EXTI_GENERATE_SWIT() : __HAL_RTC_TAMPER_TIME"
 	.ascii	"STAMP_EXTI_GENERATE_SWIT()))\000"
+.LASF12031:
+	.ascii	"HAL_PWR_Vddio2Monitor_IRQHandler HAL_PWREx_Vddio2Mo"
+	.ascii	"nitor_IRQHandler\000"
 .LASF17128:
 	.ascii	"SYSCFG_FASTMODEPLUS_PB6 SYSCFG_CFGR1_I2C_PB6_FMP\000"
 .LASF11656:
@@ -95879,8 +95881,6 @@ HAL_PWREx_DisableUCPDDeadBattery:
 	.ascii	" (1UL)) && ((NUMBER) <= (8UL)))\000"
 .LASF5692:
 	.ascii	"GPIO_AFRH_AFSEL8_3 (0x8UL << GPIO_AFRH_AFSEL8_Pos)\000"
-.LASF2612:
-	.ascii	"CRS_ISR_SYNCERR_Msk (0x1UL << CRS_ISR_SYNCERR_Pos)\000"
 .LASF7005:
 	.ascii	"RCC_CFGR_HPRE_DIV512 (0x000000F0U)\000"
 .LASF1586:

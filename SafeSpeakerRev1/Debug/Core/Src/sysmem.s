@@ -4114,8 +4114,6 @@ _sbrk:
 	.ascii	"__LDBL_MANT_DIG__ 53\000"
 .LASF1011:
 	.ascii	"INT_FAST16_MIN (-__INT_FAST16_MAX__ - 1)\000"
-.LASF412:
-	.ascii	"__ARM_SIZEOF_MINIMAL_ENUM 1\000"
 .LASF119:
 	.ascii	"__UINT8_C(c) c\000"
 .LASF44:
@@ -4223,8 +4221,8 @@ _sbrk:
 	.ascii	"EBADMSG 77\000"
 .LASF633:
 	.ascii	"__CC_SUPPORTS___INLINE 1\000"
-.LASF167:
-	.ascii	"__DBL_MIN_10_EXP__ (-307)\000"
+.LASF113:
+	.ascii	"__INT32_C(c) c ## L\000"
 .LASF340:
 	.ascii	"__USQ_FBIT__ 32\000"
 .LASF27:
@@ -4342,8 +4340,6 @@ _sbrk:
 	.ascii	"___int_least16_t_defined 1\000"
 .LASF89:
 	.ascii	"__SIZE_WIDTH__ 32\000"
-.LASF700:
-	.ascii	"_Nullable \000"
 .LASF59:
 	.ascii	"__INT_FAST8_TYPE__ int\000"
 .LASF530:
@@ -4390,8 +4386,8 @@ _sbrk:
 	.ascii	"__UINT_FAST32_MAX__ 0xffffffffU\000"
 .LASF151:
 	.ascii	"__FLT_MAX_EXP__ 128\000"
-.LASF17:
-	.ascii	"__SIZEOF_LONG__ 4\000"
+.LASF700:
+	.ascii	"_Nullable \000"
 .LASF769:
 	.ascii	"_REENT_EMERGENCY_SIZE 25\000"
 .LASF1006:
@@ -4420,9 +4416,8 @@ _sbrk:
 	.ascii	"ECONNREFUSED 111\000"
 .LASF462:
 	.ascii	"STM32G431xx 1\000"
-.LASF1067:
-	.ascii	"/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/Mi"
-	.ascii	"croControllerCode/SafeSpeakerRev1/Debug\000"
+.LASF798:
+	.ascii	"_REENT_RAND48_SEED(ptr) ((ptr)->_r48->_seed)\000"
 .LASF509:
 	.ascii	"__LARGEFILE_VISIBLE 0\000"
 .LASF861:
@@ -4485,8 +4480,8 @@ _sbrk:
 	.ascii	"__errno\000"
 .LASF219:
 	.ascii	"__FLT64_MAX_10_EXP__ 308\000"
-.LASF869:
-	.ascii	"EPIPE 32\000"
+.LASF17:
+	.ascii	"__SIZEOF_LONG__ 4\000"
 .LASF463:
 	.ascii	"__ERRNO_H__ \000"
 .LASF611:
@@ -4546,8 +4541,6 @@ _sbrk:
 .LASF780:
 	.ascii	"assert(__e) ((__e) ? (void)0 : __assert_func (__FIL"
 	.ascii	"E__, __LINE__, __ASSERT_FUNC, #__e))\000"
-.LASF894:
-	.ascii	"EPROTOTYPE 107\000"
 .LASF422:
 	.ascii	"__thumb2__ 1\000"
 .LASF639:
@@ -4558,6 +4551,8 @@ _sbrk:
 	.ascii	"EISDIR 21\000"
 .LASF739:
 	.ascii	"_CLOCK_T_ unsigned long\000"
+.LASF353:
+	.ascii	"__TA_IBIT__ 64\000"
 .LASF696:
 	.ascii	"__DECONST(type,var) ((type)(__uintptr_t)(const void"
 	.ascii	" *)(var))\000"
@@ -4624,8 +4619,8 @@ _sbrk:
 	.ascii	"UINT_FAST32_MAX (__UINT_FAST32_MAX__)\000"
 .LASF252:
 	.ascii	"__USFRACT_IBIT__ 0\000"
-.LASF113:
-	.ascii	"__INT32_C(c) c ## L\000"
+.LASF894:
+	.ascii	"EPROTOTYPE 107\000"
 .LASF773:
 	.ascii	"_REENT_INIT_RESERVED_1 \000"
 .LASF647:
@@ -4695,6 +4690,8 @@ _sbrk:
 	.ascii	"__FAST16 \000"
 .LASF668:
 	.ascii	"__returns_twice __attribute__((__returns_twice__))\000"
+.LASF325:
+	.ascii	"__ULLACCUM_EPSILON__ 0x1P-32ULLK\000"
 .LASF716:
 	.ascii	"__requires_shared(...) __lock_annotate(shared_locks"
 	.ascii	"_required(__VA_ARGS__))\000"
@@ -4728,8 +4725,8 @@ _sbrk:
 	.ascii	"__XSTRING(x) __STRING(x)\000"
 .LASF610:
 	.ascii	"__attribute_pure__ \000"
-.LASF35:
-	.ascii	"__PTRDIFF_TYPE__ int\000"
+.LASF869:
+	.ascii	"EPIPE 32\000"
 .LASF424:
 	.ascii	"__ARM_ARCH_ISA_THUMB\000"
 .LASF624:
@@ -5086,8 +5083,6 @@ _sbrk:
 	.ascii	"__UFRACT_EPSILON__ 0x1P-16UR\000"
 .LASF76:
 	.ascii	"__WCHAR_MIN__ 0U\000"
-.LASF798:
-	.ascii	"_REENT_RAND48_SEED(ptr) ((ptr)->_r48->_seed)\000"
 .LASF337:
 	.ascii	"__UQQ_IBIT__ 0\000"
 .LASF469:
@@ -5419,8 +5414,8 @@ _sbrk:
 	.ascii	"__malloc_like __attribute__((__malloc__))\000"
 .LASF1041:
 	.ascii	"UINTMAX_C(x) __UINTMAX_C(x)\000"
-.LASF642:
-	.ascii	"__STRING(x) #x\000"
+.LASF412:
+	.ascii	"__ARM_SIZEOF_MINIMAL_ENUM 1\000"
 .LASF515:
 	.ascii	"_POINTER_INT long\000"
 .LASF238:
@@ -5453,8 +5448,9 @@ _sbrk:
 	.ascii	"_GCC_PTRDIFF_T \000"
 .LASF629:
 	.ascii	"__GNUCLIKE_BUILTIN_NEXT_ARG 1\000"
-.LASF353:
-	.ascii	"__TA_IBIT__ 64\000"
+.LASF709:
+	.ascii	"__locks_shared(...) __lock_annotate(shared_lock_fun"
+	.ascii	"ction(__VA_ARGS__))\000"
 .LASF917:
 	.ascii	"ENOTSUP 134\000"
 .LASF783:
@@ -5477,6 +5473,8 @@ _sbrk:
 	.ascii	"long double\000"
 .LASF704:
 	.ascii	"__arg_type_tag(arg_kind,arg_idx,type_tag_idx) \000"
+.LASF642:
+	.ascii	"__STRING(x) #x\000"
 .LASF341:
 	.ascii	"__USQ_IBIT__ 0\000"
 .LASF930:
@@ -5515,6 +5513,8 @@ _sbrk:
 	.ascii	"__LEAST64 \"ll\"\000"
 .LASF1062:
 	.ascii	"stack_limit\000"
+.LASF573:
+	.ascii	"_WCHAR_T_DEFINED_ \000"
 .LASF602:
 	.ascii	"__EXP\000"
 .LASF597:
@@ -5574,8 +5574,8 @@ _sbrk:
 	.ascii	"__LDBL_IS_IEC_60559__ 1\000"
 .LASF1010:
 	.ascii	"UINT_FAST8_MAX (__UINT_FAST8_MAX__)\000"
-.LASF325:
-	.ascii	"__ULLACCUM_EPSILON__ 0x1P-32ULLK\000"
+.LASF35:
+	.ascii	"__PTRDIFF_TYPE__ int\000"
 .LASF1056:
 	.ascii	"uint8_t\000"
 .LASF735:
@@ -5955,9 +5955,9 @@ _sbrk:
 	.ascii	"__ARM_FEATURE_UNALIGNED 1\000"
 .LASF0:
 	.ascii	"__STDC__ 1\000"
-.LASF709:
-	.ascii	"__locks_shared(...) __lock_annotate(shared_lock_fun"
-	.ascii	"ction(__VA_ARGS__))\000"
+.LASF1067:
+	.ascii	"/Users/naray/Desktop/isc/safespeaker/safespeaker-in"
+	.ascii	"jection/SafeSpeakerRev1/Debug\000"
 .LASF885:
 	.ascii	"ENOSYS 88\000"
 .LASF650:
@@ -6193,8 +6193,8 @@ _sbrk:
 	.ascii	"__HQ_IBIT__ 0\000"
 .LASF652:
 	.ascii	"__packed __attribute__((__packed__))\000"
-.LASF573:
-	.ascii	"_WCHAR_T_DEFINED_ \000"
+.LASF167:
+	.ascii	"__DBL_MIN_10_EXP__ (-307)\000"
 .LASF902:
 	.ascii	"ETIMEDOUT 116\000"
 .LASF1008:

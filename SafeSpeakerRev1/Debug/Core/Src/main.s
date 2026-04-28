@@ -84,63 +84,75 @@ process_ptr_dac:
 	.section	.bss.shift_buffers,"aw",%nobits
 	.align	2
 	.type	shift_buffers, %object
-	.size	shift_buffers, 7168
+	.size	shift_buffers, 6144
 shift_buffers:
-	.space	7168
+	.space	6144
 	.global	shift_rptrs
 	.section	.bss.shift_rptrs,"aw",%nobits
 	.align	2
 	.type	shift_rptrs, %object
-	.size	shift_rptrs, 28
+	.size	shift_rptrs, 24
 shift_rptrs:
-	.space	28
+	.space	24
 	.global	shift_wptrs
 	.section	.bss.shift_wptrs,"aw",%nobits
 	.align	2
 	.type	shift_wptrs, %object
-	.size	shift_wptrs, 14
+	.size	shift_wptrs, 12
 shift_wptrs:
-	.space	14
+	.space	12
 	.global	shift_outputs
 	.section	.bss.shift_outputs,"aw",%nobits
 	.align	2
 	.type	shift_outputs, %object
-	.size	shift_outputs, 7168
+	.size	shift_outputs, 6144
 shift_outputs:
-	.space	7168
+	.space	6144
+	.global	band_shifts
+	.section	.data.band_shifts,"aw"
+	.align	2
+	.type	band_shifts, %object
+	.size	band_shifts, 24
+band_shifts:
+	.word	1066779279
+	.word	1041194025
+	.word	1068624773
+	.word	1072315761
+	.word	1067282596
+	.word	1069379748
 	.global	filters
 	.section	.bss.filters,"aw",%nobits
 	.align	2
 	.type	filters, %object
-	.size	filters, 112
+	.size	filters, 96
 filters:
-	.space	112
+	.space	96
 	.global	f1_coeffs
 	.section	.rodata.f1_coeffs,"a"
 	.align	2
 	.type	f1_coeffs, %object
 	.size	f1_coeffs, 80
 f1_coeffs:
-	.word	7655
-	.word	-15331
-	.word	7665
-	.word	967691129
-	.word	-437551780
+	.word	55621591
+	.word	111243181
+	.word	55621591
+	.word	-345990361
+	.word	-103498455
 	.word	536870912
-	.word	1073808640
-	.word	536937732
-	.word	1018440549
-	.word	-491669314
+	.word	-1073741824
 	.word	536870912
-	.word	1073675008
-	.word	536804100
-	.word	1056416433
-	.word	-519729836
+	.word	376379114
+	.word	-111889294
 	.word	536870912
-	.word	-1073741822
-	.word	536870913
-	.word	1068355265
-	.word	-531615226
+	.word	1073741824
+	.word	536870912
+	.word	-622083648
+	.word	-355867385
+	.word	536870912
+	.word	-1073741824
+	.word	536870912
+	.word	652158634
+	.word	-362003899
 	.global	f1_state
 	.section	.bss.f1_state,"aw",%nobits
 	.align	2
@@ -154,26 +166,26 @@ f1_state:
 	.type	f2_coeffs, %object
 	.size	f2_coeffs, 80
 f2_coeffs:
-	.word	87420
-	.word	174840
-	.word	87420
-	.word	905506163
-	.word	-393703775
+	.word	149261631
+	.word	-298523263
+	.word	149261631
+	.word	577417475
+	.word	-169358009
 	.word	536870912
-	.word	-1073741837
-	.word	536870922
-	.word	952240879
-	.word	-463512156
+	.word	1073741824
 	.word	536870912
-	.word	1073741817
-	.word	536870910
-	.word	996520004
-	.word	-465389640
+	.word	-719716256
+	.word	-249811803
 	.word	536870912
-	.word	-1073741811
-	.word	536870902
-	.word	1050319354
-	.word	-516794710
+	.word	-1073741824
+	.word	536870912
+	.word	764106760
+	.word	-368392574
+	.word	536870912
+	.word	1073741824
+	.word	536870912
+	.word	-881989873
+	.word	-413767544
 	.global	f2_state
 	.section	.bss.f2_state,"aw",%nobits
 	.align	2
@@ -187,26 +199,26 @@ f2_state:
 	.type	f3_coeffs, %object
 	.size	f3_coeffs, 80
 f3_coeffs:
-	.word	2375855
-	.word	-4751711
-	.word	2375855
-	.word	612267809
-	.word	-255302804
+	.word	137934147
+	.word	275868294
+	.word	137934147
+	.word	-446825103
+	.word	-111078954
 	.word	536870912
-	.word	1073808640
-	.word	536937732
-	.word	813765713
-	.word	-345618347
+	.word	1073741824
 	.word	536870912
-	.word	1073675008
-	.word	536804100
-	.word	587412604
-	.word	-388461035
+	.word	-627422603
+	.word	-327549288
 	.word	536870912
-	.word	-1073741822
-	.word	536870913
-	.word	965286580
-	.word	-474335903
+	.word	-1073741824
+	.word	536870912
+	.word	842418471
+	.word	-334553707
+	.word	536870912
+	.word	-1073741824
+	.word	536870912
+	.word	962009380
+	.word	-453715128
 	.global	f3_state
 	.section	.bss.f3_state,"aw",%nobits
 	.align	2
@@ -220,26 +232,26 @@ f3_state:
 	.type	f4_coeffs, %object
 	.size	f4_coeffs, 80
 f4_coeffs:
-	.word	10114873
-	.word	-20229746
-	.word	10114873
-	.word	14516340
-	.word	-190907277
+	.word	7108718
+	.word	-14217437
+	.word	7108718
+	.word	129547972
+	.word	-227466667
 	.word	536870912
-	.word	1073808640
-	.word	536937732
-	.word	333141537
-	.word	-215908454
+	.word	1073741824
 	.word	536870912
-	.word	1073675008
-	.word	536804100
-	.word	-206310997
-	.word	-375910839
+	.word	-155916632
+	.word	-228917182
 	.word	536870912
-	.word	-1073741822
-	.word	536870913
-	.word	583134774
-	.word	-403356022
+	.word	-1073741824
+	.word	536870912
+	.word	350687926
+	.word	-398577772
+	.word	536870912
+	.word	1073741824
+	.word	536870912
+	.word	-379391352
+	.word	-400229886
 	.global	f4_state
 	.section	.bss.f4_state,"aw",%nobits
 	.align	2
@@ -253,26 +265,26 @@ f4_state:
 	.type	f5_coeffs, %object
 	.size	f5_coeffs, 80
 f5_coeffs:
-	.word	1034804
-	.word	-2069608
-	.word	1034804
-	.word	-706537177
-	.word	-307190950
+	.word	100968967
+	.word	201937935
+	.word	100968967
+	.word	-489832258
+	.word	-133708013
 	.word	536870912
-	.word	-1073741822
-	.word	536870913
-	.word	-853120632
-	.word	-375710706
+	.word	-1073741824
 	.word	536870912
-	.word	1073808640
-	.word	536937732
-	.word	-706673829
-	.word	-416515826
+	.word	564443187
+	.word	-166870059
 	.word	536870912
-	.word	1073675008
-	.word	536804100
-	.word	-980198668
-	.word	-483533564
+	.word	1073741824
+	.word	536870912
+	.word	-712444287
+	.word	-360586885
+	.word	536870912
+	.word	-1073741824
+	.word	536870912
+	.word	780051656
+	.word	-380763794
 	.global	f5_state
 	.section	.bss.f5_state,"aw",%nobits
 	.align	2
@@ -286,131 +298,32 @@ f5_state:
 	.type	f6_coeffs, %object
 	.size	f6_coeffs, 80
 f6_coeffs:
-	.word	1034804
-	.word	-2069608
-	.word	1034804
-	.word	-706537177
-	.word	-307190950
+	.word	109279800
+	.word	-218559599
+	.word	109279800
+	.word	394982354
+	.word	-95384521
 	.word	536870912
-	.word	-1073741822
-	.word	536870913
-	.word	-853120632
-	.word	-375710706
+	.word	1073741824
 	.word	536870912
-	.word	1073808640
-	.word	536937732
-	.word	-706673829
-	.word	-416515826
+	.word	-742940797
+	.word	-265610239
 	.word	536870912
-	.word	1073675008
-	.word	536804100
-	.word	-980198668
-	.word	-483533564
+	.word	-1073741824
+	.word	536870912
+	.word	596383577
+	.word	-326982787
+	.word	536870912
+	.word	1073741824
+	.word	536870912
+	.word	-906773238
+	.word	-427055826
 	.global	f6_state
 	.section	.bss.f6_state,"aw",%nobits
 	.align	2
 	.type	f6_state, %object
 	.size	f6_state, 64
 f6_state:
-	.space	64
-	.global	f7_coeffs
-	.section	.rodata.f7_coeffs,"a"
-	.align	2
-	.type	f7_coeffs, %object
-	.size	f7_coeffs, 80
-f7_coeffs:
-	.word	1034804
-	.word	-2069608
-	.word	1034804
-	.word	-706537177
-	.word	-307190950
-	.word	536870912
-	.word	-1073741822
-	.word	536870913
-	.word	-853120632
-	.word	-375710706
-	.word	536870912
-	.word	1073808640
-	.word	536937732
-	.word	-706673829
-	.word	-416515826
-	.word	536870912
-	.word	1073675008
-	.word	536804100
-	.word	-980198668
-	.word	-483533564
-	.global	f7_state
-	.section	.bss.f7_state,"aw",%nobits
-	.align	2
-	.type	f7_state, %object
-	.size	f7_state, 64
-f7_state:
-	.space	64
-	.global	f8_coeffs
-	.section	.rodata.f8_coeffs,"a"
-	.align	2
-	.type	f8_coeffs, %object
-	.size	f8_coeffs, 80
-f8_coeffs:
-	.word	1034804
-	.word	-2069608
-	.word	1034804
-	.word	-706537177
-	.word	-307190950
-	.word	536870912
-	.word	-1073741822
-	.word	536870913
-	.word	-853120632
-	.word	-375710706
-	.word	536870912
-	.word	1073808640
-	.word	536937732
-	.word	-706673829
-	.word	-416515826
-	.word	536870912
-	.word	1073675008
-	.word	536804100
-	.word	-980198668
-	.word	-483533564
-	.global	f8_state
-	.section	.bss.f8_state,"aw",%nobits
-	.align	2
-	.type	f8_state, %object
-	.size	f8_state, 64
-f8_state:
-	.space	64
-	.global	f9_coeffs
-	.section	.rodata.f9_coeffs,"a"
-	.align	2
-	.type	f9_coeffs, %object
-	.size	f9_coeffs, 80
-f9_coeffs:
-	.word	1034804
-	.word	-2069608
-	.word	1034804
-	.word	-706537177
-	.word	-307190950
-	.word	536870912
-	.word	-1073741822
-	.word	536870913
-	.word	-853120632
-	.word	-375710706
-	.word	536870912
-	.word	1073808640
-	.word	536937732
-	.word	-706673829
-	.word	-416515826
-	.word	536870912
-	.word	1073675008
-	.word	536804100
-	.word	-980198668
-	.word	-483533564
-	.global	f9_state
-	.section	.bss.f9_state,"aw",%nobits
-	.align	2
-	.type	f9_state, %object
-	.size	f9_state, 64
-f9_state:
 	.space	64
 	.section	.text.main,"ax",%progbits
 	.align	1
@@ -421,7 +334,7 @@ f9_state:
 	.type	main, %function
 main:
 .LFB370:
-	.loc 1 165 1
+	.loc 1 142 1
 	.cfi_startproc
 	@ args = 0, pretend = 0, frame = 8
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -433,79 +346,79 @@ main:
 	.cfi_def_cfa_offset 24
 	add	r7, sp, #8
 	.cfi_def_cfa 7, 16
-	.loc 1 174 3
+	.loc 1 151 3
 	bl	HAL_Init
-	.loc 1 181 3
+	.loc 1 158 3
 	bl	SystemClock_Config
-	.loc 1 188 3
+	.loc 1 165 3
 	bl	MX_GPIO_Init
-	.loc 1 189 3
+	.loc 1 166 3
 	bl	MX_DMA_Init
-	.loc 1 190 3
+	.loc 1 167 3
 	bl	MX_ADC1_Init
-	.loc 1 191 3
+	.loc 1 168 3
 	bl	MX_TIM6_Init
-	.loc 1 192 3
+	.loc 1 169 3
 	bl	MX_DAC1_Init
 .LBB4:
-	.loc 1 195 16
+	.loc 1 172 16
 	movs	r3, #0
 	strb	r3, [r7, #7]
-	.loc 1 195 3
+	.loc 1 172 3
 	b	.L2
 .L3:
-	.loc 1 196 16
+	.loc 1 173 16
 	ldrb	r3, [r7, #7]	@ zero_extendqisi2
-	.loc 1 196 20
+	.loc 1 173 20
 	ldr	r2, .L7
 	lsls	r3, r3, #2
 	add	r3, r3, r2
 	mov	r2, #0
 	str	r2, [r3]	@ float
-	.loc 1 197 16
+	.loc 1 174 16
 	ldrb	r3, [r7, #7]	@ zero_extendqisi2
-	.loc 1 197 20
+	.loc 1 174 20
 	ldr	r2, .L7+4
 	movs	r1, #0
 	strh	r1, [r2, r3, lsl #1]	@ movhi
-	.loc 1 195 31 discriminator 3
+	.loc 1 172 31 discriminator 3
 	ldrb	r3, [r7, #7]	@ zero_extendqisi2
 	adds	r3, r3, #1
 	strb	r3, [r7, #7]
 .L2:
-	.loc 1 195 25 discriminator 1
+	.loc 1 172 25 discriminator 1
 	ldrb	r3, [r7, #7]	@ zero_extendqisi2
-	cmp	r3, #6
+	cmp	r3, #5
 	bls	.L3
 .LBE4:
 .LBB5:
-	.loc 1 200 17
+	.loc 1 177 17
 	movs	r3, #0
 	str	r3, [r7]
-	.loc 1 200 3
+	.loc 1 177 3
 	b	.L4
 .L5:
-	.loc 1 201 20
+	.loc 1 178 20
 	ldr	r2, .L7+8
 	ldr	r3, [r7]
 	mov	r1, #2048
 	strh	r1, [r2, r3, lsl #1]	@ movhi
-	.loc 1 202 20
+	.loc 1 179 20
 	ldr	r2, .L7+12
 	ldr	r3, [r7]
 	mov	r1, #2048
 	strh	r1, [r2, r3, lsl #1]	@ movhi
-	.loc 1 200 36 discriminator 3
+	.loc 1 177 36 discriminator 3
 	ldr	r3, [r7]
 	adds	r3, r3, #1
 	str	r3, [r7]
 .L4:
-	.loc 1 200 26 discriminator 1
+	.loc 1 177 26 discriminator 1
 	ldr	r3, [r7]
 	cmp	r3, #1024
 	bcc	.L5
 .LBE5:
-	.loc 1 205 3
+	.loc 1 182 3
 	movs	r3, #2
 	str	r3, [sp]
 	ldr	r3, .L7+16
@@ -513,7 +426,7 @@ main:
 	movs	r1, #4
 	ldr	r0, .L7+24
 	bl	arm_biquad_cascade_df1_init_q31
-	.loc 1 206 3
+	.loc 1 183 3
 	movs	r3, #2
 	str	r3, [sp]
 	ldr	r3, .L7+28
@@ -521,7 +434,7 @@ main:
 	movs	r1, #4
 	ldr	r0, .L7+36
 	bl	arm_biquad_cascade_df1_init_q31
-	.loc 1 207 3
+	.loc 1 184 3
 	movs	r3, #2
 	str	r3, [sp]
 	ldr	r3, .L7+40
@@ -529,7 +442,7 @@ main:
 	movs	r1, #4
 	ldr	r0, .L7+48
 	bl	arm_biquad_cascade_df1_init_q31
-	.loc 1 208 3
+	.loc 1 185 3
 	movs	r3, #2
 	str	r3, [sp]
 	ldr	r3, .L7+52
@@ -537,7 +450,7 @@ main:
 	movs	r1, #4
 	ldr	r0, .L7+60
 	bl	arm_biquad_cascade_df1_init_q31
-	.loc 1 209 3
+	.loc 1 186 3
 	movs	r3, #2
 	str	r3, [sp]
 	ldr	r3, .L7+64
@@ -545,7 +458,7 @@ main:
 	movs	r1, #4
 	ldr	r0, .L7+72
 	bl	arm_biquad_cascade_df1_init_q31
-	.loc 1 210 3
+	.loc 1 187 3
 	movs	r3, #2
 	str	r3, [sp]
 	ldr	r3, .L7+76
@@ -553,36 +466,28 @@ main:
 	movs	r1, #4
 	ldr	r0, .L7+84
 	bl	arm_biquad_cascade_df1_init_q31
-	.loc 1 211 3
-	movs	r3, #2
-	str	r3, [sp]
-	ldr	r3, .L7+88
-	ldr	r2, .L7+92
-	movs	r1, #4
-	ldr	r0, .L7+96
-	bl	arm_biquad_cascade_df1_init_q31
-	.loc 1 218 3
+	.loc 1 195 3
 	movs	r1, #127
-	ldr	r0, .L7+100
+	ldr	r0, .L7+88
 	bl	HAL_ADCEx_Calibration_Start
-	.loc 1 221 3
-	ldr	r0, .L7+104
+	.loc 1 198 3
+	ldr	r0, .L7+92
 	bl	HAL_TIM_Base_Start
-	.loc 1 222 5
+	.loc 1 199 5
 	movs	r3, #0
 	str	r3, [sp]
 	mov	r3, #1024
 	ldr	r2, .L7+12
 	movs	r1, #0
-	ldr	r0, .L7+108
+	ldr	r0, .L7+96
 	bl	HAL_DAC_Start_DMA
-	.loc 1 223 5
+	.loc 1 200 5
 	mov	r2, #1024
 	ldr	r1, .L7+8
-	ldr	r0, .L7+100
+	ldr	r0, .L7+88
 	bl	HAL_ADC_Start_DMA
 .L6:
-	.loc 1 231 9
+	.loc 1 208 9
 	nop
 	b	.L6
 .L8:
@@ -610,9 +515,6 @@ main:
 	.word	f6_state
 	.word	f6_coeffs
 	.word	filters+80
-	.word	f7_state
-	.word	f7_coeffs
-	.word	filters+96
 	.word	hadc1
 	.word	htim6
 	.word	hdac1
@@ -628,7 +530,7 @@ main:
 	.type	SystemClock_Config, %function
 SystemClock_Config:
 .LFB371:
-	.loc 1 245 1
+	.loc 1 222 1
 	.cfi_startproc
 	@ args = 0, pretend = 0, frame = 80
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -640,13 +542,13 @@ SystemClock_Config:
 	.cfi_def_cfa_offset 88
 	add	r7, sp, #0
 	.cfi_def_cfa_register 7
-	.loc 1 246 22
+	.loc 1 223 22
 	add	r3, r7, #24
 	movs	r2, #56
 	movs	r1, #0
 	mov	r0, r3
 	bl	memset
-	.loc 1 247 22
+	.loc 1 224 22
 	adds	r3, r7, #4
 	movs	r2, #0
 	str	r2, [r3]
@@ -654,78 +556,78 @@ SystemClock_Config:
 	str	r2, [r3, #8]
 	str	r2, [r3, #12]
 	str	r2, [r3, #16]
-	.loc 1 251 3
+	.loc 1 228 3
 	movs	r0, #0
 	bl	HAL_PWREx_ControlVoltageScaling
-	.loc 1 256 36
+	.loc 1 233 36
 	movs	r3, #2
 	str	r3, [r7, #24]
-	.loc 1 257 30
+	.loc 1 234 30
 	mov	r3, #256
 	str	r3, [r7, #36]
-	.loc 1 258 41
+	.loc 1 235 41
 	movs	r3, #64
 	str	r3, [r7, #40]
-	.loc 1 259 34
+	.loc 1 236 34
 	movs	r3, #2
 	str	r3, [r7, #52]
-	.loc 1 260 35
+	.loc 1 237 35
 	movs	r3, #2
 	str	r3, [r7, #56]
-	.loc 1 261 30
+	.loc 1 238 30
 	movs	r3, #4
 	str	r3, [r7, #60]
-	.loc 1 262 30
+	.loc 1 239 30
 	movs	r3, #85
 	str	r3, [r7, #64]
-	.loc 1 263 30
+	.loc 1 240 30
 	movs	r3, #2
 	str	r3, [r7, #68]
-	.loc 1 264 30
+	.loc 1 241 30
 	movs	r3, #2
 	str	r3, [r7, #72]
-	.loc 1 265 30
+	.loc 1 242 30
 	movs	r3, #2
 	str	r3, [r7, #76]
-	.loc 1 266 7
+	.loc 1 243 7
 	add	r3, r7, #24
 	mov	r0, r3
 	bl	HAL_RCC_OscConfig
 	mov	r3, r0
-	.loc 1 266 6 discriminator 1
+	.loc 1 243 6 discriminator 1
 	cmp	r3, #0
 	beq	.L10
-	.loc 1 268 5
+	.loc 1 245 5
 	bl	Error_Handler
 .L10:
-	.loc 1 273 31
+	.loc 1 250 31
 	movs	r3, #15
 	str	r3, [r7, #4]
-	.loc 1 275 34
+	.loc 1 252 34
 	movs	r3, #3
 	str	r3, [r7, #8]
-	.loc 1 276 35
+	.loc 1 253 35
 	movs	r3, #0
 	str	r3, [r7, #12]
-	.loc 1 277 36
+	.loc 1 254 36
 	movs	r3, #0
 	str	r3, [r7, #16]
-	.loc 1 278 36
+	.loc 1 255 36
 	movs	r3, #0
 	str	r3, [r7, #20]
-	.loc 1 280 7
+	.loc 1 257 7
 	adds	r3, r7, #4
 	movs	r1, #4
 	mov	r0, r3
 	bl	HAL_RCC_ClockConfig
 	mov	r3, r0
-	.loc 1 280 6 discriminator 1
+	.loc 1 257 6 discriminator 1
 	cmp	r3, #0
 	beq	.L12
-	.loc 1 282 5
+	.loc 1 259 5
 	bl	Error_Handler
 .L12:
-	.loc 1 284 1
+	.loc 1 261 1
 	nop
 	adds	r7, r7, #80
 	.cfi_def_cfa_offset 8
@@ -744,7 +646,7 @@ SystemClock_Config:
 	.type	MX_ADC1_Init, %function
 MX_ADC1_Init:
 .LFB372:
-	.loc 1 292 1
+	.loc 1 269 1
 	.cfi_startproc
 	@ args = 0, pretend = 0, frame = 48
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -756,138 +658,138 @@ MX_ADC1_Init:
 	.cfi_def_cfa_offset 56
 	add	r7, sp, #0
 	.cfi_def_cfa_register 7
-	.loc 1 298 24
+	.loc 1 275 24
 	add	r3, r7, #36
 	movs	r2, #0
 	str	r2, [r3]
 	str	r2, [r3, #4]
 	str	r2, [r3, #8]
-	.loc 1 299 26
+	.loc 1 276 26
 	adds	r3, r7, #4
 	movs	r2, #32
 	movs	r1, #0
 	mov	r0, r3
 	bl	memset
-	.loc 1 307 18
+	.loc 1 284 18
 	ldr	r3, .L18
 	mov	r2, #1342177280
 	str	r2, [r3]
-	.loc 1 308 29
+	.loc 1 285 29
 	ldr	r3, .L18
 	mov	r2, #196608
 	str	r2, [r3, #4]
-	.loc 1 309 25
+	.loc 1 286 25
 	ldr	r3, .L18
 	movs	r2, #0
 	str	r2, [r3, #8]
-	.loc 1 310 24
+	.loc 1 287 24
 	ldr	r3, .L18
 	movs	r2, #0
 	str	r2, [r3, #12]
-	.loc 1 311 31
+	.loc 1 288 31
 	ldr	r3, .L18
 	movs	r2, #0
 	str	r2, [r3, #16]
-	.loc 1 312 27
+	.loc 1 289 27
 	ldr	r3, .L18
 	movs	r2, #0
 	str	r2, [r3, #20]
-	.loc 1 313 27
+	.loc 1 290 27
 	ldr	r3, .L18
 	movs	r2, #4
 	str	r2, [r3, #24]
-	.loc 1 314 31
+	.loc 1 291 31
 	ldr	r3, .L18
 	movs	r2, #0
 	strb	r2, [r3, #28]
-	.loc 1 315 33
+	.loc 1 292 33
 	ldr	r3, .L18
 	movs	r2, #0
 	strb	r2, [r3, #29]
-	.loc 1 316 30
+	.loc 1 293 30
 	ldr	r3, .L18
 	movs	r2, #1
 	str	r2, [r3, #32]
-	.loc 1 317 36
+	.loc 1 294 36
 	ldr	r3, .L18
 	movs	r2, #0
 	strb	r2, [r3, #36]
-	.loc 1 318 31
+	.loc 1 295 31
 	ldr	r3, .L18
 	mov	r2, #1440
 	str	r2, [r3, #44]
-	.loc 1 319 35
+	.loc 1 296 35
 	ldr	r3, .L18
 	mov	r2, #1024
 	str	r2, [r3, #48]
-	.loc 1 320 36
+	.loc 1 297 36
 	ldr	r3, .L18
 	movs	r2, #1
 	strb	r2, [r3, #56]
-	.loc 1 321 22
+	.loc 1 298 22
 	ldr	r3, .L18
 	movs	r2, #0
 	str	r2, [r3, #60]
-	.loc 1 322 31
+	.loc 1 299 31
 	ldr	r3, .L18
 	movs	r2, #0
 	strb	r2, [r3, #64]
-	.loc 1 323 7
+	.loc 1 300 7
 	ldr	r0, .L18
 	bl	HAL_ADC_Init
 	mov	r3, r0
-	.loc 1 323 6 discriminator 1
+	.loc 1 300 6 discriminator 1
 	cmp	r3, #0
 	beq	.L14
-	.loc 1 325 5
+	.loc 1 302 5
 	bl	Error_Handler
 .L14:
-	.loc 1 330 18
+	.loc 1 307 18
 	movs	r3, #0
 	str	r3, [r7, #36]
-	.loc 1 331 7
+	.loc 1 308 7
 	add	r3, r7, #36
 	mov	r1, r3
 	ldr	r0, .L18
 	bl	HAL_ADCEx_MultiModeConfigChannel
 	mov	r3, r0
-	.loc 1 331 6 discriminator 1
+	.loc 1 308 6 discriminator 1
 	cmp	r3, #0
 	beq	.L15
-	.loc 1 333 5
+	.loc 1 310 5
 	bl	Error_Handler
 .L15:
-	.loc 1 338 19
+	.loc 1 315 19
 	ldr	r3, .L18+4
 	str	r3, [r7, #4]
-	.loc 1 339 16
+	.loc 1 316 16
 	movs	r3, #6
 	str	r3, [r7, #8]
-	.loc 1 340 24
+	.loc 1 317 24
 	movs	r3, #0
 	str	r3, [r7, #12]
-	.loc 1 341 22
+	.loc 1 318 22
 	movs	r3, #127
 	str	r3, [r7, #16]
-	.loc 1 342 24
+	.loc 1 319 24
 	movs	r3, #4
 	str	r3, [r7, #20]
-	.loc 1 343 18
+	.loc 1 320 18
 	movs	r3, #0
 	str	r3, [r7, #24]
-	.loc 1 344 7
+	.loc 1 321 7
 	adds	r3, r7, #4
 	mov	r1, r3
 	ldr	r0, .L18
 	bl	HAL_ADC_ConfigChannel
 	mov	r3, r0
-	.loc 1 344 6 discriminator 1
+	.loc 1 321 6 discriminator 1
 	cmp	r3, #0
 	beq	.L17
-	.loc 1 346 5
+	.loc 1 323 5
 	bl	Error_Handler
 .L17:
-	.loc 1 352 1
+	.loc 1 329 1
 	nop
 	adds	r7, r7, #48
 	.cfi_def_cfa_offset 8
@@ -911,7 +813,7 @@ MX_ADC1_Init:
 	.type	MX_DAC1_Init, %function
 MX_DAC1_Init:
 .LFB373:
-	.loc 1 360 1
+	.loc 1 337 1
 	.cfi_startproc
 	@ args = 0, pretend = 0, frame = 48
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -923,67 +825,67 @@ MX_DAC1_Init:
 	.cfi_def_cfa_offset 56
 	add	r7, sp, #0
 	.cfi_def_cfa_register 7
-	.loc 1 366 26
+	.loc 1 343 26
 	mov	r3, r7
 	movs	r2, #48
 	movs	r1, #0
 	mov	r0, r3
 	bl	memset
-	.loc 1 374 18
+	.loc 1 351 18
 	ldr	r3, .L24
 	ldr	r2, .L24+4
 	str	r2, [r3]
-	.loc 1 375 7
+	.loc 1 352 7
 	ldr	r0, .L24
 	bl	HAL_DAC_Init
 	mov	r3, r0
-	.loc 1 375 6 discriminator 1
+	.loc 1 352 6 discriminator 1
 	cmp	r3, #0
 	beq	.L21
-	.loc 1 377 5
+	.loc 1 354 5
 	bl	Error_Handler
 .L21:
-	.loc 1 382 29
+	.loc 1 359 29
 	movs	r3, #2
 	str	r3, [r7]
-	.loc 1 383 33
+	.loc 1 360 33
 	movs	r3, #0
 	strb	r3, [r7, #4]
-	.loc 1 384 28
+	.loc 1 361 28
 	movs	r3, #0
 	strb	r3, [r7, #5]
-	.loc 1 385 29
+	.loc 1 362 29
 	movs	r3, #0
 	str	r3, [r7, #8]
-	.loc 1 386 23
+	.loc 1 363 23
 	movs	r3, #30
 	str	r3, [r7, #12]
-	.loc 1 387 24
+	.loc 1 364 24
 	movs	r3, #0
 	str	r3, [r7, #16]
-	.loc 1 388 28
+	.loc 1 365 28
 	movs	r3, #0
 	str	r3, [r7, #20]
-	.loc 1 389 39
+	.loc 1 366 39
 	movs	r3, #4
 	str	r3, [r7, #24]
-	.loc 1 390 28
+	.loc 1 367 28
 	movs	r3, #0
 	str	r3, [r7, #28]
-	.loc 1 391 7
+	.loc 1 368 7
 	mov	r3, r7
 	movs	r2, #0
 	mov	r1, r3
 	ldr	r0, .L24
 	bl	HAL_DAC_ConfigChannel
 	mov	r3, r0
-	.loc 1 391 6 discriminator 1
+	.loc 1 368 6 discriminator 1
 	cmp	r3, #0
 	beq	.L23
-	.loc 1 393 5
+	.loc 1 370 5
 	bl	Error_Handler
 .L23:
-	.loc 1 399 1
+	.loc 1 376 1
 	nop
 	adds	r7, r7, #48
 	.cfi_def_cfa_offset 8
@@ -1007,7 +909,7 @@ MX_DAC1_Init:
 	.type	MX_TIM6_Init, %function
 MX_TIM6_Init:
 .LFB374:
-	.loc 1 407 1
+	.loc 1 384 1
 	.cfi_startproc
 	@ args = 0, pretend = 0, frame = 16
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -1019,61 +921,61 @@ MX_TIM6_Init:
 	.cfi_def_cfa_offset 24
 	add	r7, sp, #0
 	.cfi_def_cfa_register 7
-	.loc 1 413 27
+	.loc 1 390 27
 	adds	r3, r7, #4
 	movs	r2, #0
 	str	r2, [r3]
 	str	r2, [r3, #4]
 	str	r2, [r3, #8]
-	.loc 1 418 18
+	.loc 1 395 18
 	ldr	r3, .L30
 	ldr	r2, .L30+4
 	str	r2, [r3]
-	.loc 1 419 24
+	.loc 1 396 24
 	ldr	r3, .L30
 	movs	r2, #84
 	str	r2, [r3, #4]
-	.loc 1 420 26
+	.loc 1 397 26
 	ldr	r3, .L30
 	movs	r2, #0
 	str	r2, [r3, #8]
-	.loc 1 421 21
+	.loc 1 398 21
 	ldr	r3, .L30
 	movs	r2, #124
 	str	r2, [r3, #12]
-	.loc 1 422 32
+	.loc 1 399 32
 	ldr	r3, .L30
 	movs	r2, #0
 	str	r2, [r3, #24]
-	.loc 1 423 7
+	.loc 1 400 7
 	ldr	r0, .L30
 	bl	HAL_TIM_Base_Init
 	mov	r3, r0
-	.loc 1 423 6 discriminator 1
+	.loc 1 400 6 discriminator 1
 	cmp	r3, #0
 	beq	.L27
-	.loc 1 425 5
+	.loc 1 402 5
 	bl	Error_Handler
 .L27:
-	.loc 1 427 37
+	.loc 1 404 37
 	movs	r3, #32
 	str	r3, [r7, #4]
-	.loc 1 428 33
+	.loc 1 405 33
 	movs	r3, #0
 	str	r3, [r7, #12]
-	.loc 1 429 7
+	.loc 1 406 7
 	adds	r3, r7, #4
 	mov	r1, r3
 	ldr	r0, .L30
 	bl	HAL_TIMEx_MasterConfigSynchronization
 	mov	r3, r0
-	.loc 1 429 6 discriminator 1
+	.loc 1 406 6 discriminator 1
 	cmp	r3, #0
 	beq	.L29
-	.loc 1 431 5
+	.loc 1 408 5
 	bl	Error_Handler
 .L29:
-	.loc 1 437 1
+	.loc 1 414 1
 	nop
 	adds	r7, r7, #16
 	.cfi_def_cfa_offset 8
@@ -1097,7 +999,7 @@ MX_TIM6_Init:
 	.type	MX_DMA_Init, %function
 MX_DMA_Init:
 .LFB375:
-	.loc 1 443 1
+	.loc 1 420 1
 	.cfi_startproc
 	@ args = 0, pretend = 0, frame = 8
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -1110,58 +1012,58 @@ MX_DMA_Init:
 	add	r7, sp, #0
 	.cfi_def_cfa_register 7
 .LBB6:
-	.loc 1 446 98
+	.loc 1 423 98
 	ldr	r3, .L33
 	ldr	r3, [r3, #72]
 	ldr	r2, .L33
-	.loc 1 446 109
+	.loc 1 423 109
 	orr	r3, r3, #4
 	str	r3, [r2, #72]
-	.loc 1 446 205
+	.loc 1 423 205
 	ldr	r3, .L33
 	ldr	r3, [r3, #72]
-	.loc 1 446 216
+	.loc 1 423 216
 	and	r3, r3, #4
-	.loc 1 446 139
+	.loc 1 423 139
 	str	r3, [r7, #4]
-	.loc 1 446 238
+	.loc 1 423 238
 	ldr	r3, [r7, #4]
 .LBE6:
 .LBB7:
-	.loc 1 447 98
+	.loc 1 424 98
 	ldr	r3, .L33
 	ldr	r3, [r3, #72]
 	ldr	r2, .L33
-	.loc 1 447 109
+	.loc 1 424 109
 	orr	r3, r3, #1
 	str	r3, [r2, #72]
-	.loc 1 447 205
+	.loc 1 424 205
 	ldr	r3, .L33
 	ldr	r3, [r3, #72]
-	.loc 1 447 216
+	.loc 1 424 216
 	and	r3, r3, #1
-	.loc 1 447 139
+	.loc 1 424 139
 	str	r3, [r7]
-	.loc 1 447 238
+	.loc 1 424 238
 	ldr	r3, [r7]
 .LBE7:
-	.loc 1 451 3
+	.loc 1 428 3
 	movs	r2, #0
 	movs	r1, #0
 	movs	r0, #11
 	bl	HAL_NVIC_SetPriority
-	.loc 1 452 3
+	.loc 1 429 3
 	movs	r0, #11
 	bl	HAL_NVIC_EnableIRQ
-	.loc 1 454 3
+	.loc 1 431 3
 	movs	r2, #0
 	movs	r1, #0
 	movs	r0, #12
 	bl	HAL_NVIC_SetPriority
-	.loc 1 455 3
+	.loc 1 432 3
 	movs	r0, #12
 	bl	HAL_NVIC_EnableIRQ
-	.loc 1 457 1
+	.loc 1 434 1
 	nop
 	adds	r7, r7, #8
 	.cfi_def_cfa_offset 8
@@ -1184,7 +1086,7 @@ MX_DMA_Init:
 	.type	MX_GPIO_Init, %function
 MX_GPIO_Init:
 .LFB376:
-	.loc 1 465 1
+	.loc 1 442 1
 	.cfi_startproc
 	@ args = 0, pretend = 0, frame = 32
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -1196,7 +1098,7 @@ MX_GPIO_Init:
 	.cfi_def_cfa_offset 40
 	add	r7, sp, #0
 	.cfi_def_cfa_register 7
-	.loc 1 466 20
+	.loc 1 443 20
 	add	r3, r7, #12
 	movs	r2, #0
 	str	r2, [r3]
@@ -1205,104 +1107,104 @@ MX_GPIO_Init:
 	str	r2, [r3, #12]
 	str	r2, [r3, #16]
 .LBB8:
-	.loc 1 472 98
+	.loc 1 449 98
 	ldr	r3, .L36
 	ldr	r3, [r3, #76]
 	ldr	r2, .L36
-	.loc 1 472 109
+	.loc 1 449 109
 	orr	r3, r3, #1
 	str	r3, [r2, #76]
-	.loc 1 472 205
+	.loc 1 449 205
 	ldr	r3, .L36
 	ldr	r3, [r3, #76]
-	.loc 1 472 216
+	.loc 1 449 216
 	and	r3, r3, #1
-	.loc 1 472 139
+	.loc 1 449 139
 	str	r3, [r7, #8]
-	.loc 1 472 238
+	.loc 1 449 238
 	ldr	r3, [r7, #8]
 .LBE8:
 .LBB9:
-	.loc 1 473 98
+	.loc 1 450 98
 	ldr	r3, .L36
 	ldr	r3, [r3, #76]
 	ldr	r2, .L36
-	.loc 1 473 109
+	.loc 1 450 109
 	orr	r3, r3, #2
 	str	r3, [r2, #76]
-	.loc 1 473 205
+	.loc 1 450 205
 	ldr	r3, .L36
 	ldr	r3, [r3, #76]
-	.loc 1 473 216
+	.loc 1 450 216
 	and	r3, r3, #2
-	.loc 1 473 139
+	.loc 1 450 139
 	str	r3, [r7, #4]
-	.loc 1 473 238
+	.loc 1 450 238
 	ldr	r3, [r7, #4]
 .LBE9:
-	.loc 1 476 3
+	.loc 1 453 3
 	movs	r2, #0
 	mov	r1, #448
 	ldr	r0, .L36+4
 	bl	HAL_GPIO_WritePin
-	.loc 1 479 23
+	.loc 1 456 23
 	movs	r3, #12
 	str	r3, [r7, #12]
-	.loc 1 480 24
+	.loc 1 457 24
 	movs	r3, #2
 	str	r3, [r7, #16]
-	.loc 1 481 24
+	.loc 1 458 24
 	movs	r3, #0
 	str	r3, [r7, #20]
-	.loc 1 482 25
+	.loc 1 459 25
 	movs	r3, #0
 	str	r3, [r7, #24]
-	.loc 1 483 29
+	.loc 1 460 29
 	movs	r3, #7
 	str	r3, [r7, #28]
-	.loc 1 484 3
+	.loc 1 461 3
 	add	r3, r7, #12
 	mov	r1, r3
 	mov	r0, #1207959552
 	bl	HAL_GPIO_Init
-	.loc 1 487 23
+	.loc 1 464 23
 	movs	r3, #8
 	str	r3, [r7, #12]
-	.loc 1 488 24
+	.loc 1 465 24
 	movs	r3, #2
 	str	r3, [r7, #16]
-	.loc 1 489 24
+	.loc 1 466 24
 	movs	r3, #0
 	str	r3, [r7, #20]
-	.loc 1 490 25
+	.loc 1 467 25
 	movs	r3, #0
 	str	r3, [r7, #24]
-	.loc 1 491 29
+	.loc 1 468 29
 	movs	r3, #6
 	str	r3, [r7, #28]
-	.loc 1 492 3
+	.loc 1 469 3
 	add	r3, r7, #12
 	mov	r1, r3
 	ldr	r0, .L36+4
 	bl	HAL_GPIO_Init
-	.loc 1 495 23
+	.loc 1 472 23
 	mov	r3, #448
 	str	r3, [r7, #12]
-	.loc 1 496 24
+	.loc 1 473 24
 	movs	r3, #1
 	str	r3, [r7, #16]
-	.loc 1 497 24
+	.loc 1 474 24
 	movs	r3, #0
 	str	r3, [r7, #20]
-	.loc 1 498 25
+	.loc 1 475 25
 	movs	r3, #0
 	str	r3, [r7, #24]
-	.loc 1 499 3
+	.loc 1 476 3
 	add	r3, r7, #12
 	mov	r1, r3
 	ldr	r0, .L36+4
 	bl	HAL_GPIO_Init
-	.loc 1 504 1
+	.loc 1 481 1
 	nop
 	adds	r7, r7, #32
 	.cfi_def_cfa_offset 8
@@ -1327,7 +1229,7 @@ MX_GPIO_Init:
 	.type	shift_audio, %function
 shift_audio:
 .LFB377:
-	.loc 1 508 1
+	.loc 1 485 1
 	.cfi_startproc
 	@ args = 8, pretend = 0, frame = 48
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -1344,334 +1246,334 @@ shift_audio:
 	str	r1, [r7, #12]
 	str	r2, [r7, #8]
 	str	r3, [r7, #4]
-	.loc 1 510 24
+	.loc 1 487 24
 	ldrb	r3, [r7, #60]	@ zero_extendqisi2
 	lsls	r3, r3, #2
 	ldr	r2, [r7, #8]
 	add	r3, r3, r2
-	.loc 1 510 8
+	.loc 1 487 8
 	ldr	r3, [r3]	@ float
 	str	r3, [r7, #44]	@ float
-	.loc 1 511 27
+	.loc 1 488 27
 	ldrb	r3, [r7, #60]	@ zero_extendqisi2
 	lsls	r3, r3, #1
 	ldr	r2, [r7, #4]
 	add	r3, r3, r2
-	.loc 1 511 11
+	.loc 1 488 11
 	ldrh	r3, [r3]	@ movhi
 	strh	r3, [r7, #42]	@ movhi
 .LBB10:
-	.loc 1 514 15
+	.loc 1 491 15
 	movs	r3, #0
 	strh	r3, [r7, #40]	@ movhi
-	.loc 1 514 2
+	.loc 1 491 2
 	b	.L39
 .L46:
 .LBB11:
-	.loc 1 516 46
+	.loc 1 493 46
 	ldrh	r3, [r7, #40]
 	lsls	r3, r3, #2
 	ldr	r2, [r7, #20]
 	add	r3, r3, r2
 	ldr	r3, [r3]
-	.loc 1 516 58
+	.loc 1 493 58
 	asrs	r1, r3, #16
-	.loc 1 516 6
+	.loc 1 493 6
 	ldrb	r3, [r7, #60]	@ zero_extendqisi2
 	lsls	r3, r3, #10
 	ldr	r2, [r7, #12]
 	add	r3, r3, r2
-	.loc 1 516 17
+	.loc 1 493 17
 	ldrh	r2, [r7, #42]
-	.loc 1 516 31
+	.loc 1 493 31
 	sxth	r1, r1
-	.loc 1 516 29
+	.loc 1 493 29
 	strh	r1, [r3, r2, lsl #1]	@ movhi
-	.loc 1 519 22
+	.loc 1 496 22
 	ldrb	r3, [r7, #60]	@ zero_extendqisi2
 	lsls	r3, r3, #10
 	ldr	r2, [r7, #12]
 	add	r3, r3, r2
-	.loc 1 519 34
+	.loc 1 496 34
 	vldr.32	s15, [r7, #44]
 	vcvt.u32.f32	s15, s15
 	vmov	r2, s15	@ int
 	uxth	r2, r2
-	.loc 1 519 11
+	.loc 1 496 11
 	ldrh	r3, [r3, r2, lsl #1]	@ movhi
 	strh	r3, [r7, #32]	@ movhi
-	.loc 1 520 22
+	.loc 1 497 22
 	ldrb	r3, [r7, #60]	@ zero_extendqisi2
 	lsls	r3, r3, #10
 	ldr	r2, [r7, #12]
 	add	r2, r2, r3
-	.loc 1 520 35
+	.loc 1 497 35
 	vldr.32	s15, [r7, #44]
 	vcvt.u32.f32	s15, s15
 	vmov	r3, s15	@ int
 	uxth	r3, r3
-	.loc 1 520 56
+	.loc 1 497 56
 	adds	r3, r3, #1
-	.loc 1 520 60
+	.loc 1 497 60
 	rsbs	r1, r3, #0
 	ubfx	r3, r3, #0, #9
 	ubfx	r1, r1, #0, #9
 	it	pl
 	rsbpl	r3, r1, #0
-	.loc 1 520 11
+	.loc 1 497 11
 	ldrh	r3, [r2, r3, lsl #1]	@ movhi
 	strh	r3, [r7, #30]	@ movhi
-	.loc 1 522 28
+	.loc 1 499 28
 	vldr.32	s15, [r7, #44]
 	vcvt.u32.f32	s15, s15
 	vmov	r3, s15	@ int
 	uxth	r3, r3
 	vmov	s15, r3	@ int
-	.loc 1 522 26
+	.loc 1 499 26
 	vcvt.f32.s32	s15, s15
-	.loc 1 522 9
+	.loc 1 499 9
 	vldr.32	s14, [r7, #44]
 	vsub.f32	s15, s14, s15
 	vstr.32	s15, [r7, #36]
-	.loc 1 524 27
+	.loc 1 501 27
 	ldrsh	r3, [r7, #32]
 	vmov	s15, r3	@ int
 	vcvt.f32.s32	s14, s15
-	.loc 1 524 31
+	.loc 1 501 31
 	vmov.f32	s13, #1.0e+0
 	vldr.32	s15, [r7, #36]
 	vsub.f32	s15, s13, s15
-	.loc 1 524 27
+	.loc 1 501 27
 	vmul.f32	s14, s14, s15
-	.loc 1 524 46
+	.loc 1 501 46
 	ldrsh	r3, [r7, #30]
 	vmov	s15, r3	@ int
 	vcvt.f32.s32	s13, s15
 	vldr.32	s15, [r7, #36]
 	vmul.f32	s15, s13, s15
-	.loc 1 524 38
+	.loc 1 501 38
 	vadd.f32	s15, s14, s15
-	.loc 1 524 9
+	.loc 1 501 9
 	vcvt.s32.f32	s15, s15
 	vmov	r3, s15	@ int
 	strh	r3, [r7, #32]	@ movhi
-	.loc 1 528 14
+	.loc 1 505 14
 	ldrb	r3, [r7, #60]	@ zero_extendqisi2
 	lsls	r3, r3, #10
 	ldr	r2, [r7, #12]
 	add	r3, r3, r2
-	.loc 1 528 46
+	.loc 1 505 46
 	vldr.32	s15, [r7, #44]
 	vldr.32	s14, .L49
 	vadd.f32	s15, s15, s14
-	.loc 1 528 26
+	.loc 1 505 26
 	vcvt.u32.f32	s15, s15
 	vmov	r2, s15	@ int
 	uxth	r2, r2
-	.loc 1 528 52
+	.loc 1 505 52
 	ubfx	r2, r2, #0, #9
-	.loc 1 528 9
+	.loc 1 505 9
 	ldrh	r3, [r3, r2, lsl #1]	@ movhi
 	strh	r3, [r7, #30]	@ movhi
-	.loc 1 529 22
+	.loc 1 506 22
 	ldrb	r3, [r7, #60]	@ zero_extendqisi2
 	lsls	r3, r3, #10
 	ldr	r2, [r7, #12]
 	add	r2, r2, r3
-	.loc 1 529 35
+	.loc 1 506 35
 	vldr.32	s15, [r7, #44]
 	vcvt.u32.f32	s15, s15
 	vmov	r3, s15	@ int
 	uxth	r3, r3
-	.loc 1 529 61
+	.loc 1 506 61
 	addw	r3, r3, #257
-	.loc 1 529 65
+	.loc 1 506 65
 	rsbs	r1, r3, #0
 	ubfx	r3, r3, #0, #9
 	ubfx	r1, r1, #0, #9
 	it	pl
 	rsbpl	r3, r1, #0
-	.loc 1 529 11
+	.loc 1 506 11
 	ldrh	r3, [r2, r3, lsl #1]	@ movhi
 	strh	r3, [r7, #28]	@ movhi
-	.loc 1 531 27
+	.loc 1 508 27
 	ldrsh	r3, [r7, #30]
 	vmov	s15, r3	@ int
 	vcvt.f32.s32	s14, s15
-	.loc 1 531 31
+	.loc 1 508 31
 	vmov.f32	s13, #1.0e+0
 	vldr.32	s15, [r7, #36]
 	vsub.f32	s15, s13, s15
-	.loc 1 531 27
+	.loc 1 508 27
 	vmul.f32	s14, s14, s15
-	.loc 1 531 46
+	.loc 1 508 46
 	ldrsh	r3, [r7, #28]
 	vmov	s15, r3	@ int
 	vcvt.f32.s32	s13, s15
 	vldr.32	s15, [r7, #36]
 	vmul.f32	s15, s13, s15
-	.loc 1 531 38
+	.loc 1 508 38
 	vadd.f32	s15, s14, s15
-	.loc 1 531 9
+	.loc 1 508 9
 	vcvt.s32.f32	s15, s15
 	vmov	r3, s15	@ int
 	strh	r3, [r7, #30]	@ movhi
-	.loc 1 535 38
+	.loc 1 512 38
 	ldrh	r3, [r7, #42]
 	vmov	s15, r3	@ int
 	vcvt.f32.s32	s15, s15
 	vldr.32	s14, [r7, #44]
 	vsub.f32	s15, s14, s15
-	.loc 1 535 49
+	.loc 1 512 49
 	vldr.32	s14, .L49+4
 	vadd.f32	s15, s15, s14
-	.loc 1 535 19
+	.loc 1 512 19
 	vcvt.s32.f32	s15, s15
 	vmov	r3, s15	@ int
 	sxth	r3, r3
-	.loc 1 535 11
+	.loc 1 512 11
 	rsbs	r2, r3, #0
 	ubfx	r3, r3, #0, #9
 	ubfx	r2, r2, #0, #9
 	it	pl
 	rsbpl	r3, r2, #0
 	strh	r3, [r7, #34]	@ movhi
-	.loc 1 536 38
+	.loc 1 513 38
 	ldrh	r3, [r7, #42]
 	vmov	s15, r3	@ int
 	vcvt.f32.s32	s14, s15
 	vldr.32	s15, [r7, #44]
 	vsub.f32	s15, s14, s15
-	.loc 1 536 49
+	.loc 1 513 49
 	vldr.32	s14, .L49+4
 	vadd.f32	s15, s15, s14
-	.loc 1 536 19
+	.loc 1 513 19
 	vcvt.s32.f32	s15, s15
 	vmov	r3, s15	@ int
 	sxth	r3, r3
-	.loc 1 536 11
+	.loc 1 513 11
 	rsbs	r2, r3, #0
 	ubfx	r3, r3, #0, #9
 	ubfx	r2, r2, #0, #9
 	it	pl
 	rsbpl	r3, r2, #0
 	strh	r3, [r7, #26]	@ movhi
-	.loc 1 537 6
+	.loc 1 514 6
 	ldrsh	r2, [r7, #26]
 	ldrsh	r3, [r7, #34]
 	cmp	r2, r3
 	bge	.L40
-	.loc 1 538 10
+	.loc 1 515 10
 	ldrh	r3, [r7, #26]	@ movhi
 	strh	r3, [r7, #34]	@ movhi
 .L40:
-	.loc 1 540 10
+	.loc 1 517 10
 	ldrsh	r3, [r7, #34]
 	vmov	s15, r3	@ int
 	vcvt.f32.s32	s14, s15
-	.loc 1 540 8
+	.loc 1 517 8
 	vldr.32	s13, .L49
 	vdiv.f32	s15, s14, s13
 	vstr.32	s15, [r7, #36]
-	.loc 1 541 6
+	.loc 1 518 6
 	vldr.32	s15, [r7, #36]
 	vmov.f32	s14, #1.0e+0
 	vcmpe.f32	s15, s14
 	vmrs	APSR_nzcv, FPSCR
 	ble	.L41
-	.loc 1 542 9
+	.loc 1 519 9
 	mov	r3, #1065353216
 	str	r3, [r7, #36]	@ float
 .L41:
-	.loc 1 545 50
+	.loc 1 522 50
 	ldrsh	r3, [r7, #32]
 	vmov	s15, r3	@ int
 	vcvt.f32.s32	s14, s15
 	vldr.32	s15, [r7, #36]
 	vmul.f32	s14, s14, s15
-	.loc 1 545 65
+	.loc 1 522 65
 	ldrsh	r3, [r7, #30]
 	vmov	s15, r3	@ int
 	vcvt.f32.s32	s13, s15
-	.loc 1 545 69
+	.loc 1 522 69
 	vmov.f32	s12, #1.0e+0
 	vldr.32	s15, [r7, #36]
 	vsub.f32	s15, s12, s15
-	.loc 1 545 65
+	.loc 1 522 65
 	vmul.f32	s15, s13, s15
-	.loc 1 545 57
+	.loc 1 522 57
 	vadd.f32	s15, s14, s15
-	.loc 1 545 9
+	.loc 1 522 9
 	ldrb	r3, [r7, #60]	@ zero_extendqisi2
 	lsls	r3, r3, #10
 	ldr	r2, [r7, #56]
 	add	r3, r3, r2
-	.loc 1 545 20
+	.loc 1 522 20
 	ldrh	r2, [r7, #40]
-	.loc 1 545 34
+	.loc 1 522 34
 	vcvt.s32.f32	s15, s15
 	vmov	r1, s15	@ int
 	sxth	r1, r1
-	.loc 1 545 32
+	.loc 1 522 32
 	strh	r1, [r3, r2, lsl #1]	@ movhi
-	.loc 1 549 13
+	.loc 1 526 13
 	ldrh	r3, [r7, #42]	@ movhi
 	adds	r3, r3, #1
 	strh	r3, [r7, #42]	@ movhi
-	.loc 1 550 6
+	.loc 1 527 6
 	ldrh	r3, [r7, #42]
 	cmp	r3, #512
 	bcc	.L43
-	.loc 1 551 15
+	.loc 1 528 15
 	ldrh	r3, [r7, #42]	@ movhi
 	sub	r3, r3, #512
 	strh	r3, [r7, #42]	@ movhi
 .L43:
-	.loc 1 553 13
+	.loc 1 530 13
 	vldr.32	s14, [r7, #44]
 	vldr.32	s15, [r7, #16]
 	vadd.f32	s15, s14, s15
 	vstr.32	s15, [r7, #44]
-	.loc 1 554 6
+	.loc 1 531 6
 	vldr.32	s15, [r7, #44]
 	vldr.32	s14, .L49+4
 	vcmpe.f32	s15, s14
 	vmrs	APSR_nzcv, FPSCR
 	blt	.L44
-	.loc 1 555 15
+	.loc 1 532 15
 	vldr.32	s15, [r7, #44]
 	vldr.32	s14, .L49+4
 	vsub.f32	s15, s15, s14
 	vstr.32	s15, [r7, #44]
 .L44:
 .LBE11:
-	.loc 1 514 56 discriminator 2
+	.loc 1 491 56 discriminator 2
 	ldrh	r3, [r7, #40]
 	adds	r3, r3, #1
 	strh	r3, [r7, #40]	@ movhi
 .L39:
-	.loc 1 514 40 discriminator 1
+	.loc 1 491 40 discriminator 1
 	ldrh	r3, [r7, #40]
 	cmp	r3, #512
 	bcc	.L46
 .LBE10:
-	.loc 1 560 6
+	.loc 1 537 6
 	ldrb	r3, [r7, #60]	@ zero_extendqisi2
 	lsls	r3, r3, #1
 	ldr	r2, [r7, #4]
 	add	r3, r3, r2
-	.loc 1 560 18
+	.loc 1 537 18
 	ldrh	r2, [r7, #42]	@ movhi
 	strh	r2, [r3]	@ movhi
-	.loc 1 561 6
+	.loc 1 538 6
 	ldrb	r3, [r7, #60]	@ zero_extendqisi2
 	lsls	r3, r3, #2
 	ldr	r2, [r7, #8]
 	add	r3, r3, r2
-	.loc 1 561 18
+	.loc 1 538 18
 	ldr	r2, [r7, #44]	@ float
 	str	r2, [r3]	@ float
-	.loc 1 562 1
+	.loc 1 539 1
 	nop
 	adds	r7, r7, #52
 	.cfi_def_cfa_offset 4
@@ -1697,7 +1599,7 @@ shift_audio:
 	.type	processAudio, %function
 processAudio:
 .LFB378:
-	.loc 1 565 1
+	.loc 1 542 1
 	.cfi_startproc
 	@ args = 0, pretend = 0, frame = 4112
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -1711,22 +1613,22 @@ processAudio:
 	.cfi_def_cfa_offset 4128
 	add	r7, sp, #8
 	.cfi_def_cfa 7, 4120
-	.loc 1 566 3
+	.loc 1 543 3
 	movs	r2, #1
 	movs	r1, #128
 	ldr	r0, .L62
 	bl	HAL_GPIO_WritePin
 .LBB12:
-	.loc 1 571 17
+	.loc 1 547 17
 	movs	r3, #0
 	add	r2, r7, #4096
 	add	r2, r2, #14
 	strh	r3, [r2]	@ movhi
-	.loc 1 571 3
+	.loc 1 547 3
 	b	.L52
 .L53:
 .LBB13:
-	.loc 1 572 57
+	.loc 1 548 57
 	ldr	r3, .L62+4
 	ldr	r2, [r3]
 	add	r3, r7, #4096
@@ -1734,30 +1636,30 @@ processAudio:
 	ldrh	r3, [r3]
 	lsls	r3, r3, #1
 	add	r3, r3, r2
-	.loc 1 572 33
+	.loc 1 548 33
 	ldrh	r3, [r3]
-	.loc 1 572 61
+	.loc 1 548 61
 	sub	r3, r3, #2048
 	uxth	r3, r3
-	.loc 1 572 15
+	.loc 1 548 15
 	add	r2, r7, #4096
 	strh	r3, [r2]	@ movhi
-	.loc 1 573 35
+	.loc 1 549 35
 	add	r3, r7, #4096
 	ldrsh	r3, [r3]
-	.loc 1 573 29
+	.loc 1 549 29
 	add	r2, r7, #4096
 	add	r2, r2, #14
 	ldrh	r2, [r2]
-	.loc 1 573 35
+	.loc 1 549 35
 	lsls	r1, r3, #16
-	.loc 1 573 33
+	.loc 1 549 33
 	add	r3, r7, #4096
 	add	r3, r3, #16
 	sub	r3, r3, #2064
 	str	r1, [r3, r2, lsl #2]
 .LBE13:
-	.loc 1 571 34 discriminator 3
+	.loc 1 547 34 discriminator 3
 	add	r3, r7, #4096
 	add	r3, r3, #14
 	ldrh	r3, [r3]
@@ -1766,7 +1668,7 @@ processAudio:
 	add	r2, r2, #14
 	strh	r3, [r2]	@ movhi
 .L52:
-	.loc 1 571 26 discriminator 1
+	.loc 1 547 26 discriminator 1
 	add	r3, r7, #4096
 	add	r3, r3, #14
 	ldrh	r3, [r3]
@@ -1774,45 +1676,52 @@ processAudio:
 	bcc	.L53
 .LBE12:
 .LBB14:
-	.loc 1 577 16
+	.loc 1 552 16
 	movs	r3, #0
 	add	r2, r7, #4096
 	add	r2, r2, #13
 	strb	r3, [r2]
-	.loc 1 577 3
+	.loc 1 552 3
 	b	.L54
 .L55:
 .LBB15:
-	.loc 1 579 42
+	.loc 1 554 42
 	add	r3, r7, #4096
 	add	r3, r3, #13
 	ldrb	r3, [r3]	@ zero_extendqisi2
-	.loc 1 579 34
+	.loc 1 554 34
 	lsls	r3, r3, #4
 	ldr	r2, .L62+8
 	adds	r0, r3, r2
-	.loc 1 579 7
+	.loc 1 554 7
 	add	r2, r7, #16
 	subs	r2, r2, #16
 	add	r1, r7, #2048
 	mov	r3, #512
 	bl	arm_biquad_cascade_df1_q31
-	.loc 1 580 7
+	.loc 1 555 7
+	add	r3, r7, #4096
+	add	r3, r3, #13
+	ldrb	r3, [r3]	@ zero_extendqisi2
+	ldr	r2, .L62+12
+	lsls	r3, r3, #2
+	add	r3, r3, r2
+	vldr.32	s15, [r3]
 	add	r0, r7, #16
 	subs	r0, r0, #16
 	add	r3, r7, #4096
 	add	r3, r3, #13
 	ldrb	r3, [r3]	@ zero_extendqisi2
 	str	r3, [sp, #4]
-	ldr	r3, .L62+12
-	str	r3, [sp]
 	ldr	r3, .L62+16
-	ldr	r2, .L62+20
-	ldr	r1, .L62+24
-	vmov.f32	s0, #1.5e+0
+	str	r3, [sp]
+	ldr	r3, .L62+20
+	ldr	r2, .L62+24
+	ldr	r1, .L62+28
+	vmov.f32	s0, s15
 	bl	shift_audio
 .LBE15:
-	.loc 1 577 31 discriminator 3
+	.loc 1 552 31 discriminator 3
 	add	r3, r7, #4096
 	add	r3, r3, #13
 	ldrb	r3, [r3]	@ zero_extendqisi2
@@ -1821,50 +1730,50 @@ processAudio:
 	add	r2, r2, #13
 	strb	r3, [r2]
 .L54:
-	.loc 1 577 25 discriminator 1
+	.loc 1 552 25 discriminator 1
 	add	r3, r7, #4096
 	add	r3, r3, #13
 	ldrb	r3, [r3]	@ zero_extendqisi2
-	cmp	r3, #6
+	cmp	r3, #5
 	bls	.L55
 .LBE14:
 .LBB16:
-	.loc 1 584 17
+	.loc 1 558 17
 	movs	r3, #0
 	add	r2, r7, #4096
 	add	r2, r2, #10
 	strh	r3, [r2]	@ movhi
-	.loc 1 584 3
+	.loc 1 558 3
 	b	.L56
 .L61:
 .LBB17:
-	.loc 1 585 15
+	.loc 1 559 15
 	movs	r3, #0
 	add	r2, r7, #4096
 	add	r2, r2, #4
 	str	r3, [r2]
 .LBB18:
-	.loc 1 586 20
+	.loc 1 560 20
 	movs	r3, #0
 	add	r2, r7, #4096
 	add	r2, r2, #3
 	strb	r3, [r2]
-	.loc 1 586 7
+	.loc 1 560 7
 	b	.L57
 .L58:
-	.loc 1 587 43
+	.loc 1 561 43
 	add	r3, r7, #4096
 	add	r3, r3, #3
 	ldrb	r2, [r3]	@ zero_extendqisi2
 	add	r3, r7, #4096
 	add	r3, r3, #10
 	ldrh	r3, [r3]
-	ldr	r1, .L62+12
+	ldr	r1, .L62+16
 	lsls	r2, r2, #9
 	add	r3, r3, r2
 	ldrsh	r3, [r1, r3, lsl #1]
 	mov	r2, r3
-	.loc 1 587 24
+	.loc 1 561 24
 	add	r3, r7, #4096
 	add	r3, r3, #4
 	ldr	r3, [r3]
@@ -1872,7 +1781,7 @@ processAudio:
 	add	r2, r7, #4096
 	add	r2, r2, #4
 	str	r3, [r2]
-	.loc 1 586 35 discriminator 3
+	.loc 1 560 35 discriminator 3
 	add	r3, r7, #4096
 	add	r3, r3, #3
 	ldrb	r3, [r3]	@ zero_extendqisi2
@@ -1881,14 +1790,25 @@ processAudio:
 	add	r2, r2, #3
 	strb	r3, [r2]
 .L57:
-	.loc 1 586 29 discriminator 1
+	.loc 1 560 29 discriminator 1
 	add	r3, r7, #4096
 	add	r3, r3, #3
 	ldrb	r3, [r3]	@ zero_extendqisi2
-	cmp	r3, #6
+	cmp	r3, #5
 	bls	.L58
 .LBE18:
-	.loc 1 595 20
+	.loc 1 564 20
+	add	r3, r7, #4096
+	add	r3, r3, #4
+	ldr	r3, [r3]
+	ldr	r2, .L62+32
+	smull	r1, r2, r2, r3
+	asrs	r3, r3, #31
+	subs	r3, r2, r3
+	add	r2, r7, #4096
+	add	r2, r2, #4
+	str	r3, [r2]
+	.loc 1 566 20
 	add	r3, r7, #4096
 	add	r3, r3, #4
 	ldr	r3, [r3]
@@ -1896,47 +1816,47 @@ processAudio:
 	add	r2, r7, #4096
 	add	r2, r2, #4
 	str	r3, [r2]
-	.loc 1 596 10
+	.loc 1 567 10
 	add	r3, r7, #4096
 	add	r3, r3, #4
 	ldr	r3, [r3]
 	cmp	r3, #4096
 	blt	.L59
-	.loc 1 596 45 discriminator 1
+	.loc 1 567 45 discriminator 1
 	movw	r3, #4095
 	add	r2, r7, #4096
 	add	r2, r2, #4
 	str	r3, [r2]
 .L59:
-	.loc 1 597 10
+	.loc 1 568 10
 	add	r3, r7, #4096
 	add	r3, r3, #4
 	ldr	r3, [r3]
 	cmp	r3, #0
 	bge	.L60
-	.loc 1 597 42 discriminator 1
+	.loc 1 568 42 discriminator 1
 	movs	r3, #0
 	add	r2, r7, #4096
 	add	r2, r2, #4
 	str	r3, [r2]
 .L60:
-	.loc 1 599 22
-	ldr	r3, .L62+28
+	.loc 1 570 22
+	ldr	r3, .L62+36
 	ldr	r2, [r3]
 	add	r3, r7, #4096
 	add	r3, r3, #10
 	ldrh	r3, [r3]
 	lsls	r3, r3, #1
 	add	r3, r3, r2
-	.loc 1 599 28
+	.loc 1 570 28
 	add	r2, r7, #4096
 	add	r2, r2, #4
 	ldr	r2, [r2]
 	uxth	r2, r2
-	.loc 1 599 26
+	.loc 1 570 26
 	strh	r2, [r3]	@ movhi
 .LBE17:
-	.loc 1 584 34 discriminator 2
+	.loc 1 558 34 discriminator 2
 	add	r3, r7, #4096
 	add	r3, r3, #10
 	ldrh	r3, [r3]
@@ -1945,19 +1865,19 @@ processAudio:
 	add	r2, r2, #10
 	strh	r3, [r2]	@ movhi
 .L56:
-	.loc 1 584 26 discriminator 1
+	.loc 1 558 26 discriminator 1
 	add	r3, r7, #4096
 	add	r3, r3, #10
 	ldrh	r3, [r3]
 	cmp	r3, #512
 	bcc	.L61
 .LBE16:
-	.loc 1 602 3
+	.loc 1 573 3
 	movs	r2, #0
 	movs	r1, #128
 	ldr	r0, .L62
 	bl	HAL_GPIO_WritePin
-	.loc 1 603 1
+	.loc 1 574 1
 	nop
 	add	r7, r7, #4096
 	adds	r7, r7, #16
@@ -1972,10 +1892,12 @@ processAudio:
 	.word	1207960576
 	.word	process_ptr_adc
 	.word	filters
+	.word	band_shifts
 	.word	shift_outputs
 	.word	shift_wptrs
 	.word	shift_rptrs
 	.word	shift_buffers
+	.word	715827883
 	.word	process_ptr_dac
 	.cfi_endproc
 .LFE378:
@@ -1989,7 +1911,7 @@ processAudio:
 	.type	HAL_ADC_ConvHalfCpltCallback, %function
 HAL_ADC_ConvHalfCpltCallback:
 .LFB379:
-	.loc 1 635 60
+	.loc 1 606 60
 	.cfi_startproc
 	@ args = 0, pretend = 0, frame = 8
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -2002,17 +1924,17 @@ HAL_ADC_ConvHalfCpltCallback:
 	add	r7, sp, #0
 	.cfi_def_cfa_register 7
 	str	r0, [r7, #4]
-	.loc 1 636 21
+	.loc 1 607 21
 	ldr	r3, .L65
 	ldr	r2, .L65+4
 	str	r2, [r3]
-	.loc 1 637 21
+	.loc 1 608 21
 	ldr	r3, .L65+8
 	ldr	r2, .L65+12
 	str	r2, [r3]
-	.loc 1 638 5
+	.loc 1 609 5
 	bl	processAudio
-	.loc 1 639 1
+	.loc 1 610 1
 	nop
 	adds	r7, r7, #8
 	.cfi_def_cfa_offset 8
@@ -2039,7 +1961,7 @@ HAL_ADC_ConvHalfCpltCallback:
 	.type	HAL_ADC_ConvCpltCallback, %function
 HAL_ADC_ConvCpltCallback:
 .LFB380:
-	.loc 1 641 56
+	.loc 1 612 56
 	.cfi_startproc
 	@ args = 0, pretend = 0, frame = 8
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -2052,17 +1974,17 @@ HAL_ADC_ConvCpltCallback:
 	add	r7, sp, #0
 	.cfi_def_cfa_register 7
 	str	r0, [r7, #4]
-	.loc 1 642 21
+	.loc 1 613 21
 	ldr	r3, .L68
 	ldr	r2, .L68+4
 	str	r2, [r3]
-	.loc 1 643 21
+	.loc 1 614 21
 	ldr	r3, .L68+8
 	ldr	r2, .L68+12
 	str	r2, [r3]
-	.loc 1 644 5
+	.loc 1 615 5
 	bl	processAudio
-	.loc 1 645 1
+	.loc 1 616 1
 	nop
 	adds	r7, r7, #8
 	.cfi_def_cfa_offset 8
@@ -2089,7 +2011,7 @@ HAL_ADC_ConvCpltCallback:
 	.type	Error_Handler, %function
 Error_Handler:
 .LFB381:
-	.loc 1 653 1
+	.loc 1 624 1
 	.cfi_startproc
 	@ args = 0, pretend = 0, frame = 0
 	@ frame_needed = 1, uses_anonymous_args = 0
@@ -2114,7 +2036,7 @@ Error_Handler:
 .L71:
 .LBE20:
 .LBE19:
-	.loc 1 657 9
+	.loc 1 628 9
 	nop
 	b	.L71
 	.cfi_endproc
@@ -2134,23 +2056,23 @@ Error_Handler:
 	.file 12 "../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_adc_ex.h"
 	.file 13 "../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dac.h"
 	.file 14 "../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h"
-	.file 15 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
+	.file 15 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Drivers/CMSIS/DSP/Include/arm_math.h"
 	.file 16 "../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h"
 	.file 17 "../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h"
 	.file 18 "../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h"
 	.file 19 "../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h"
 	.section	.debug_info,"",%progbits
 .Ldebug_info0:
-	.4byte	0x2122
+	.4byte	0x20cd
 	.2byte	0x5
 	.byte	0x1
 	.byte	0x4
 	.4byte	.Ldebug_abbrev0
 	.uleb128 0x22
-	.4byte	.LASF18159
+	.4byte	.LASF18154
 	.byte	0x1d
-	.4byte	.LASF18160
-	.4byte	.LASF18161
+	.4byte	.LASF18155
+	.4byte	.LASF18156
 	.4byte	.LLRL0
 	.4byte	0
 	.4byte	.Ldebug_line0
@@ -2826,7 +2748,7 @@ Error_Handler:
 	.2byte	0x13a
 	.byte	0x9
 	.4byte	0x67c
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"CR\000"
 	.2byte	0x13c
 	.4byte	0x2f3
@@ -2915,17 +2837,17 @@ Error_Handler:
 	.byte	0x15
 	.4byte	0x2f3
 	.byte	0x30
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"SR\000"
 	.2byte	0x149
 	.4byte	0x2f3
 	.byte	0x34
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"CCR\000"
 	.2byte	0x14a
 	.4byte	0x2f3
 	.byte	0x38
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"MCR\000"
 	.2byte	0x14b
 	.4byte	0x2f3
@@ -3008,7 +2930,7 @@ Error_Handler:
 	.2byte	0x167
 	.byte	0x9
 	.4byte	0x6df
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"CCR\000"
 	.2byte	0x169
 	.4byte	0x2f3
@@ -3047,7 +2969,7 @@ Error_Handler:
 	.2byte	0x16f
 	.byte	0x9
 	.4byte	0x711
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"ISR\000"
 	.2byte	0x171
 	.4byte	0x2f3
@@ -3072,7 +2994,7 @@ Error_Handler:
 	.2byte	0x179
 	.byte	0x9
 	.4byte	0x735
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"CCR\000"
 	.2byte	0x17b
 	.4byte	0x2f3
@@ -3090,12 +3012,12 @@ Error_Handler:
 	.2byte	0x17e
 	.byte	0x9
 	.4byte	0x765
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"CSR\000"
 	.2byte	0x180
 	.4byte	0x2f3
 	.byte	0
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"CFR\000"
 	.2byte	0x181
 	.4byte	0x2f3
@@ -3188,12 +3110,12 @@ Error_Handler:
 	.byte	0x15
 	.4byte	0x2f3
 	.byte	0xc
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"IDR\000"
 	.2byte	0x1d6
 	.4byte	0x2f3
 	.byte	0x10
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"ODR\000"
 	.2byte	0x1d7
 	.4byte	0x2f3
@@ -3212,12 +3134,12 @@ Error_Handler:
 	.byte	0x15
 	.4byte	0x2f3
 	.byte	0x1c
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"AFR\000"
 	.2byte	0x1da
 	.4byte	0x68c
 	.byte	0x20
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"BRR\000"
 	.2byte	0x1db
 	.4byte	0x2f3
@@ -3235,7 +3157,7 @@ Error_Handler:
 	.2byte	0x23f
 	.byte	0x9
 	.4byte	0xa9e
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"CR\000"
 	.2byte	0x241
 	.4byte	0x2f3
@@ -3492,7 +3414,7 @@ Error_Handler:
 	.byte	0x15
 	.4byte	0x2f3
 	.byte	0x90
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"CSR\000"
 	.2byte	0x266
 	.4byte	0x2f3
@@ -3524,12 +3446,12 @@ Error_Handler:
 	.2byte	0x2f3
 	.byte	0x9
 	.4byte	0xc43
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"CR1\000"
 	.2byte	0x2f5
 	.4byte	0x2f3
 	.byte	0
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"CR2\000"
 	.2byte	0x2f6
 	.4byte	0x2f3
@@ -3548,12 +3470,12 @@ Error_Handler:
 	.byte	0x15
 	.4byte	0x2f3
 	.byte	0xc
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"SR\000"
 	.2byte	0x2f9
 	.4byte	0x2f3
 	.byte	0x10
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"EGR\000"
 	.2byte	0x2fa
 	.4byte	0x2f3
@@ -3579,22 +3501,22 @@ Error_Handler:
 	.byte	0x15
 	.4byte	0x2f3
 	.byte	0x20
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"CNT\000"
 	.2byte	0x2fe
 	.4byte	0x2f3
 	.byte	0x24
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"PSC\000"
 	.2byte	0x2ff
 	.4byte	0x2f3
 	.byte	0x28
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"ARR\000"
 	.2byte	0x300
 	.4byte	0x2f3
 	.byte	0x2c
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"RCR\000"
 	.2byte	0x301
 	.4byte	0x2f3
@@ -3662,7 +3584,7 @@ Error_Handler:
 	.byte	0x15
 	.4byte	0x2f3
 	.byte	0x54
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"ECR\000"
 	.2byte	0x30b
 	.4byte	0x2f3
@@ -3674,17 +3596,17 @@ Error_Handler:
 	.byte	0x15
 	.4byte	0x2f3
 	.byte	0x5c
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"AF1\000"
 	.2byte	0x30d
 	.4byte	0x2f3
 	.byte	0x60
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"AF2\000"
 	.2byte	0x30e
 	.4byte	0x2f3
 	.byte	0x64
-	.uleb128 0x8
+	.uleb128 0x7
 	.ascii	"OR\000"
 	.2byte	0x30f
 	.4byte	0x2f3
@@ -4129,7 +4051,7 @@ Error_Handler:
 	.uleb128 0x13
 	.4byte	0xf42
 	.uleb128 0x27
-	.4byte	.LASF18162
+	.4byte	.LASF18157
 	.byte	0x60
 	.byte	0xa
 	.byte	0x71
@@ -5244,7 +5166,7 @@ Error_Handler:
 	.4byte	0x17b6
 	.uleb128 0x5
 	.4byte	0x2db
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18070
 	.byte	0x30
 	.byte	0x13
@@ -5252,7 +5174,7 @@ Error_Handler:
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	hadc1
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18071
 	.byte	0x31
 	.byte	0x13
@@ -5260,7 +5182,7 @@ Error_Handler:
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	hdma_adc1
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18072
 	.byte	0x33
 	.byte	0x13
@@ -5268,7 +5190,7 @@ Error_Handler:
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	hdac1
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18073
 	.byte	0x34
 	.byte	0x13
@@ -5276,7 +5198,7 @@ Error_Handler:
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	hdma_dac1_ch1
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18074
 	.byte	0x36
 	.byte	0x13
@@ -5291,7 +5213,7 @@ Error_Handler:
 	.4byte	0x2a4
 	.2byte	0x3ff
 	.byte	0
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18075
 	.byte	0x39
 	.byte	0xa
@@ -5299,7 +5221,7 @@ Error_Handler:
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	adc_buffer
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18076
 	.byte	0x3a
 	.byte	0xa
@@ -5307,7 +5229,7 @@ Error_Handler:
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	dac_buffer
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18077
 	.byte	0x3b
 	.byte	0xb
@@ -5317,7 +5239,7 @@ Error_Handler:
 	.4byte	process_ptr_adc
 	.uleb128 0x5
 	.4byte	0x2cf
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18078
 	.byte	0x3c
 	.byte	0xb
@@ -5330,12 +5252,12 @@ Error_Handler:
 	.4byte	0x1893
 	.uleb128 0xf
 	.4byte	0x2a4
-	.byte	0x6
+	.byte	0x5
 	.uleb128 0x1c
 	.4byte	0x2a4
 	.2byte	0x1ff
 	.byte	0
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18079
 	.byte	0x3e
 	.byte	0x9
@@ -5348,9 +5270,9 @@ Error_Handler:
 	.4byte	0x18b4
 	.uleb128 0xf
 	.4byte	0x2a4
-	.byte	0x6
+	.byte	0x5
 	.byte	0
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18080
 	.byte	0x3f
 	.byte	0x7
@@ -5363,9 +5285,9 @@ Error_Handler:
 	.4byte	0x18d5
 	.uleb128 0xf
 	.4byte	0x2a4
-	.byte	0x6
+	.byte	0x5
 	.byte	0
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18081
 	.byte	0x40
 	.byte	0xa
@@ -5373,7 +5295,7 @@ Error_Handler:
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	shift_wptrs
-	.uleb128 0x7
+	.uleb128 0x8
 	.4byte	.LASF18082
 	.byte	0x41
 	.byte	0x9
@@ -5381,189 +5303,149 @@ Error_Handler:
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	shift_outputs
+	.uleb128 0x8
+	.4byte	.LASF18083
+	.byte	0x42
+	.byte	0x7
+	.4byte	0x18a4
+	.uleb128 0x5
+	.byte	0x3
+	.4byte	band_shifts
 	.uleb128 0xb
 	.4byte	0x17b6
-	.4byte	0x1907
+	.4byte	0x1918
 	.uleb128 0xf
 	.4byte	0x2a4
-	.byte	0x6
+	.byte	0x5
 	.byte	0
-	.uleb128 0x7
-	.4byte	.LASF18083
-	.byte	0x44
+	.uleb128 0x8
+	.4byte	.LASF18084
+	.byte	0x45
 	.byte	0x1e
-	.4byte	0x18f7
+	.4byte	0x1908
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	filters
 	.uleb128 0xb
 	.4byte	0x1764
-	.4byte	0x1928
+	.4byte	0x1939
 	.uleb128 0xf
 	.4byte	0x2a4
 	.byte	0x13
 	.byte	0
 	.uleb128 0x15
-	.4byte	0x1918
-	.uleb128 0x7
-	.4byte	.LASF18084
-	.byte	0x46
+	.4byte	0x1929
+	.uleb128 0x8
+	.4byte	.LASF18085
+	.byte	0x47
 	.byte	0xd
-	.4byte	0x1928
+	.4byte	0x1939
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f1_coeffs
 	.uleb128 0xb
 	.4byte	0x1757
-	.4byte	0x194e
+	.4byte	0x195f
 	.uleb128 0xf
 	.4byte	0x2a4
 	.byte	0xf
 	.byte	0
-	.uleb128 0x7
-	.4byte	.LASF18085
-	.byte	0x4c
+	.uleb128 0x8
+	.4byte	.LASF18086
+	.byte	0x4d
 	.byte	0x7
-	.4byte	0x193e
+	.4byte	0x194f
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f1_state
-	.uleb128 0x7
-	.4byte	.LASF18086
-	.byte	0x4e
+	.uleb128 0x8
+	.4byte	.LASF18087
+	.byte	0x4f
 	.byte	0xd
-	.4byte	0x1928
+	.4byte	0x1939
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f2_coeffs
-	.uleb128 0x7
-	.4byte	.LASF18087
-	.byte	0x54
+	.uleb128 0x8
+	.4byte	.LASF18088
+	.byte	0x55
 	.byte	0x7
-	.4byte	0x193e
+	.4byte	0x194f
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f2_state
-	.uleb128 0x7
-	.4byte	.LASF18088
-	.byte	0x56
+	.uleb128 0x8
+	.4byte	.LASF18089
+	.byte	0x57
 	.byte	0xd
-	.4byte	0x1928
+	.4byte	0x1939
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f3_coeffs
-	.uleb128 0x7
-	.4byte	.LASF18089
-	.byte	0x5c
+	.uleb128 0x8
+	.4byte	.LASF18090
+	.byte	0x5d
 	.byte	0x7
-	.4byte	0x193e
+	.4byte	0x194f
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f3_state
-	.uleb128 0x7
-	.4byte	.LASF18090
-	.byte	0x5e
+	.uleb128 0x8
+	.4byte	.LASF18091
+	.byte	0x5f
 	.byte	0xd
-	.4byte	0x1928
+	.4byte	0x1939
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f4_coeffs
-	.uleb128 0x7
-	.4byte	.LASF18091
-	.byte	0x64
+	.uleb128 0x8
+	.4byte	.LASF18092
+	.byte	0x65
 	.byte	0x7
-	.4byte	0x193e
+	.4byte	0x194f
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f4_state
-	.uleb128 0x7
-	.4byte	.LASF18092
-	.byte	0x66
+	.uleb128 0x8
+	.4byte	.LASF18093
+	.byte	0x67
 	.byte	0xd
-	.4byte	0x1928
+	.4byte	0x1939
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f5_coeffs
-	.uleb128 0x7
-	.4byte	.LASF18093
-	.byte	0x6c
+	.uleb128 0x8
+	.4byte	.LASF18094
+	.byte	0x6d
 	.byte	0x7
-	.4byte	0x193e
+	.4byte	0x194f
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f5_state
-	.uleb128 0x7
-	.4byte	.LASF18094
-	.byte	0x6e
+	.uleb128 0x8
+	.4byte	.LASF18095
+	.byte	0x6f
 	.byte	0xd
-	.4byte	0x1928
+	.4byte	0x1939
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f6_coeffs
-	.uleb128 0x7
-	.4byte	.LASF18095
-	.byte	0x74
+	.uleb128 0x8
+	.4byte	.LASF18096
+	.byte	0x75
 	.byte	0x7
-	.4byte	0x193e
+	.4byte	0x194f
 	.uleb128 0x5
 	.byte	0x3
 	.4byte	f6_state
-	.uleb128 0x7
-	.4byte	.LASF18096
-	.byte	0x76
-	.byte	0xd
-	.4byte	0x1928
-	.uleb128 0x5
-	.byte	0x3
-	.4byte	f7_coeffs
-	.uleb128 0x7
-	.4byte	.LASF18097
-	.byte	0x7c
-	.byte	0x7
-	.4byte	0x193e
-	.uleb128 0x5
-	.byte	0x3
-	.4byte	f7_state
-	.uleb128 0x7
-	.4byte	.LASF18098
-	.byte	0x7e
-	.byte	0xd
-	.4byte	0x1928
-	.uleb128 0x5
-	.byte	0x3
-	.4byte	f8_coeffs
-	.uleb128 0x7
-	.4byte	.LASF18099
-	.byte	0x84
-	.byte	0x7
-	.4byte	0x193e
-	.uleb128 0x5
-	.byte	0x3
-	.4byte	f8_state
-	.uleb128 0x7
-	.4byte	.LASF18100
-	.byte	0x86
-	.byte	0xd
-	.4byte	0x1928
-	.uleb128 0x5
-	.byte	0x3
-	.4byte	f9_coeffs
-	.uleb128 0x7
-	.4byte	.LASF18101
-	.byte	0x8c
-	.byte	0x7
-	.4byte	0x193e
-	.uleb128 0x5
-	.byte	0x3
-	.4byte	f9_state
 	.uleb128 0x18
-	.4byte	.LASF18102
+	.4byte	.LASF18097
 	.byte	0xf
 	.2byte	0x5af
 	.byte	0x8
-	.4byte	0x1a91
+	.4byte	0x1a3c
 	.uleb128 0x4
-	.4byte	0x1a91
+	.4byte	0x1a3c
 	.uleb128 0x4
 	.4byte	0x176e
 	.uleb128 0x4
@@ -5574,48 +5456,48 @@ Error_Handler:
 	.uleb128 0x5
 	.4byte	0x17c3
 	.uleb128 0x18
-	.4byte	.LASF18103
+	.4byte	.LASF18098
 	.byte	0x9
 	.2byte	0x11d
 	.byte	0x6
-	.4byte	0x1aae
+	.4byte	0x1a59
 	.uleb128 0x4
-	.4byte	0x1aae
+	.4byte	0x1a59
 	.uleb128 0x4
-	.4byte	0x1ab3
+	.4byte	0x1a5e
 	.byte	0
 	.uleb128 0x5
 	.4byte	0x85b
 	.uleb128 0x5
 	.4byte	0xe6f
 	.uleb128 0x18
-	.4byte	.LASF18104
+	.4byte	.LASF18099
 	.byte	0x9
 	.2byte	0x12b
 	.byte	0x6
-	.4byte	0x1ad5
+	.4byte	0x1a80
 	.uleb128 0x4
-	.4byte	0x1aae
+	.4byte	0x1a59
 	.uleb128 0x4
 	.4byte	0x2cf
 	.uleb128 0x4
 	.4byte	0xe94
 	.byte	0
 	.uleb128 0x18
-	.4byte	.LASF18105
+	.4byte	.LASF18100
 	.byte	0x10
 	.2byte	0x10f
 	.byte	0x6
-	.4byte	0x1ae8
+	.4byte	0x1a93
 	.uleb128 0x4
 	.4byte	0x218
 	.byte	0
 	.uleb128 0x18
-	.4byte	.LASF18106
+	.4byte	.LASF18101
 	.byte	0x10
 	.2byte	0x10e
 	.byte	0x6
-	.4byte	0x1b05
+	.4byte	0x1ab0
 	.uleb128 0x4
 	.4byte	0x218
 	.uleb128 0x4
@@ -5624,39 +5506,39 @@ Error_Handler:
 	.4byte	0x2e7
 	.byte	0
 	.uleb128 0xd
-	.4byte	.LASF18107
+	.4byte	.LASF18102
 	.byte	0x11
 	.2byte	0x800
 	.4byte	0xcb1
-	.4byte	0x1b20
+	.4byte	0x1acb
 	.uleb128 0x4
-	.4byte	0x1b20
+	.4byte	0x1acb
 	.uleb128 0x4
-	.4byte	0x1b25
+	.4byte	0x1ad0
 	.byte	0
 	.uleb128 0x5
 	.4byte	0x1735
 	.uleb128 0x5
 	.4byte	0x1589
 	.uleb128 0xd
-	.4byte	.LASF18108
+	.4byte	.LASF18103
 	.byte	0xe
 	.2byte	0x92c
 	.4byte	0xcb1
-	.4byte	0x1b40
+	.4byte	0x1aeb
 	.uleb128 0x4
-	.4byte	0x1b20
+	.4byte	0x1acb
 	.byte	0
 	.uleb128 0xd
-	.4byte	.LASF18109
+	.4byte	.LASF18104
 	.byte	0xd
 	.2byte	0x250
 	.4byte	0xcb1
-	.4byte	0x1b60
+	.4byte	0x1b0b
 	.uleb128 0x4
-	.4byte	0x1b60
+	.4byte	0x1b0b
 	.uleb128 0x4
-	.4byte	0x1b65
+	.4byte	0x1b10
 	.uleb128 0x4
 	.4byte	0x2e7
 	.byte	0
@@ -5665,111 +5547,111 @@ Error_Handler:
 	.uleb128 0x5
 	.4byte	0x14e4
 	.uleb128 0xd
-	.4byte	.LASF18110
+	.4byte	.LASF18105
 	.byte	0xd
 	.2byte	0x226
 	.4byte	0xcb1
-	.4byte	0x1b80
+	.4byte	0x1b2b
 	.uleb128 0x4
-	.4byte	0x1b60
+	.4byte	0x1b0b
 	.byte	0
 	.uleb128 0xd
-	.4byte	.LASF18111
+	.4byte	.LASF18106
 	.byte	0xb
 	.2byte	0x8db
 	.4byte	0xcb1
-	.4byte	0x1b9b
+	.4byte	0x1b46
 	.uleb128 0x4
-	.4byte	0x1b9b
+	.4byte	0x1b46
 	.uleb128 0x4
-	.4byte	0x1ba0
+	.4byte	0x1b4b
 	.byte	0
 	.uleb128 0x5
 	.4byte	0x130c
 	.uleb128 0x5
 	.4byte	0x125c
 	.uleb128 0xd
-	.4byte	.LASF18112
+	.4byte	.LASF18107
 	.byte	0xc
 	.2byte	0x605
 	.4byte	0xcb1
-	.4byte	0x1bc0
+	.4byte	0x1b6b
 	.uleb128 0x4
-	.4byte	0x1b9b
+	.4byte	0x1b46
 	.uleb128 0x4
-	.4byte	0x1bc0
+	.4byte	0x1b6b
 	.byte	0
 	.uleb128 0x5
 	.4byte	0x135b
 	.uleb128 0xd
-	.4byte	.LASF18113
+	.4byte	.LASF18108
 	.byte	0xb
 	.2byte	0x8a2
 	.4byte	0xcb1
-	.4byte	0x1bdb
+	.4byte	0x1b86
 	.uleb128 0x4
-	.4byte	0x1b9b
+	.4byte	0x1b46
 	.byte	0
 	.uleb128 0xd
-	.4byte	.LASF18114
+	.4byte	.LASF18109
 	.byte	0x8
 	.2byte	0xd1f
 	.4byte	0xcb1
-	.4byte	0x1bf6
+	.4byte	0x1ba1
 	.uleb128 0x4
-	.4byte	0x1bf6
+	.4byte	0x1ba1
 	.uleb128 0x4
 	.4byte	0x2e7
 	.byte	0
 	.uleb128 0x5
 	.4byte	0xe19
 	.uleb128 0xd
-	.4byte	.LASF18115
+	.4byte	.LASF18110
 	.byte	0x8
 	.2byte	0xd1e
 	.4byte	0xcb1
-	.4byte	0x1c11
+	.4byte	0x1bbc
 	.uleb128 0x4
-	.4byte	0x1c11
+	.4byte	0x1bbc
 	.byte	0
 	.uleb128 0x5
 	.4byte	0xdc3
 	.uleb128 0xd
-	.4byte	.LASF18116
+	.4byte	.LASF18111
 	.byte	0x12
 	.2byte	0x2e6
 	.4byte	0xcb1
-	.4byte	0x1c2c
+	.4byte	0x1bd7
 	.uleb128 0x4
 	.4byte	0x2e7
 	.byte	0
 	.uleb128 0xd
-	.4byte	.LASF18117
+	.4byte	.LASF18112
 	.byte	0xb
 	.2byte	0x8c2
 	.4byte	0xcb1
-	.4byte	0x1c4c
+	.4byte	0x1bf7
 	.uleb128 0x4
-	.4byte	0x1b9b
+	.4byte	0x1b46
 	.uleb128 0x4
-	.4byte	0x1c4c
+	.4byte	0x1bf7
 	.uleb128 0x4
 	.4byte	0x2e7
 	.byte	0
 	.uleb128 0x5
 	.4byte	0x2e7
 	.uleb128 0xd
-	.4byte	.LASF18118
+	.4byte	.LASF18113
 	.byte	0xd
 	.2byte	0x235
 	.4byte	0xcb1
-	.4byte	0x1c7b
+	.4byte	0x1c26
 	.uleb128 0x4
-	.4byte	0x1b60
+	.4byte	0x1b0b
 	.uleb128 0x4
 	.4byte	0x2e7
 	.uleb128 0x4
-	.4byte	0x1c7b
+	.4byte	0x1c26
 	.uleb128 0x4
 	.4byte	0x2e7
 	.uleb128 0x4
@@ -5778,33 +5660,33 @@ Error_Handler:
 	.uleb128 0x5
 	.4byte	0x2f8
 	.uleb128 0xd
-	.4byte	.LASF18119
+	.4byte	.LASF18114
 	.byte	0xe
 	.2byte	0x931
 	.4byte	0xcb1
-	.4byte	0x1c96
+	.4byte	0x1c41
 	.uleb128 0x4
-	.4byte	0x1b20
+	.4byte	0x1acb
 	.byte	0
 	.uleb128 0xd
-	.4byte	.LASF18120
+	.4byte	.LASF18115
 	.byte	0xc
 	.2byte	0x5d3
 	.4byte	0xcb1
-	.4byte	0x1cb1
+	.4byte	0x1c5c
 	.uleb128 0x4
-	.4byte	0x1b9b
+	.4byte	0x1b46
 	.uleb128 0x4
 	.4byte	0x2e7
 	.byte	0
 	.uleb128 0x18
-	.4byte	.LASF18121
+	.4byte	.LASF18116
 	.byte	0xf
 	.2byte	0x5ca
 	.byte	0x8
-	.4byte	0x1cd8
+	.4byte	0x1c83
 	.uleb128 0x4
-	.4byte	0x1cd8
+	.4byte	0x1c83
 	.uleb128 0x4
 	.4byte	0x2b7
 	.uleb128 0x4
@@ -5817,86 +5699,86 @@ Error_Handler:
 	.uleb128 0x5
 	.4byte	0x17b6
 	.uleb128 0x2a
-	.4byte	.LASF18163
+	.4byte	.LASF18158
 	.byte	0x13
 	.2byte	0x20d
 	.byte	0x13
 	.4byte	0xcb1
 	.uleb128 0x1e
-	.4byte	.LASF18122
-	.2byte	0x28c
+	.4byte	.LASF18117
+	.2byte	0x26f
 	.4byte	.LFB381
 	.4byte	.LFE381-.LFB381
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x1d11
+	.4byte	0x1cbc
 	.uleb128 0x2b
-	.4byte	0x211c
+	.4byte	0x20c7
 	.4byte	.LBB19
 	.4byte	.LBE19-.LBB19
 	.byte	0x1
-	.2byte	0x290
+	.2byte	0x273
 	.byte	0x3
 	.byte	0
 	.uleb128 0x1f
-	.4byte	.LASF18123
-	.2byte	0x281
+	.4byte	.LASF18118
+	.2byte	0x264
 	.4byte	.LFB380
 	.4byte	.LFE380-.LFB380
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x1d36
+	.4byte	0x1ce1
 	.uleb128 0x16
-	.4byte	.LASF18125
-	.2byte	0x281
+	.4byte	.LASF18120
+	.2byte	0x264
 	.byte	0x32
-	.4byte	0x1b9b
+	.4byte	0x1b46
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -12
 	.byte	0
 	.uleb128 0x1f
-	.4byte	.LASF18124
-	.2byte	0x27b
+	.4byte	.LASF18119
+	.2byte	0x25e
 	.4byte	.LFB379
 	.4byte	.LFE379-.LFB379
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x1d5b
+	.4byte	0x1d06
 	.uleb128 0x16
-	.4byte	.LASF18125
-	.2byte	0x27b
+	.4byte	.LASF18120
+	.2byte	0x25e
 	.byte	0x36
-	.4byte	0x1b9b
+	.4byte	0x1b46
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -12
 	.byte	0
 	.uleb128 0x2c
-	.4byte	.LASF18164
+	.4byte	.LASF18159
 	.byte	0x1
-	.2byte	0x234
+	.2byte	0x21d
 	.byte	0x6
 	.4byte	.LFB378
 	.4byte	.LFE378-.LFB378
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x1e33
+	.4byte	0x1dde
 	.uleb128 0xa
-	.4byte	.LASF18126
-	.2byte	0x238
+	.4byte	.LASF18121
+	.2byte	0x221
 	.byte	0x9
-	.4byte	0x1e33
+	.4byte	0x1dde
 	.uleb128 0x3
 	.byte	0x91
 	.sleb128 -2072
 	.uleb128 0x19
 	.4byte	.LBB12
 	.4byte	.LBE12-.LBB12
-	.4byte	0x1db6
+	.4byte	0x1d61
 	.uleb128 0x1d
 	.ascii	"i\000"
-	.2byte	0x23b
+	.2byte	0x223
 	.byte	0x11
 	.4byte	0x2cf
 	.uleb128 0x2
@@ -5906,8 +5788,8 @@ Error_Handler:
 	.4byte	.LBB13
 	.4byte	.LBE13-.LBB13
 	.uleb128 0xa
-	.4byte	.LASF18127
-	.2byte	0x23c
+	.4byte	.LASF18122
+	.2byte	0x224
 	.byte	0xf
 	.4byte	0x2c3
 	.uleb128 0x2
@@ -5918,10 +5800,10 @@ Error_Handler:
 	.uleb128 0x19
 	.4byte	.LBB14
 	.4byte	.LBE14-.LBB14
-	.4byte	0x1deb
+	.4byte	0x1d96
 	.uleb128 0x1d
 	.ascii	"i\000"
-	.2byte	0x241
+	.2byte	0x228
 	.byte	0x10
 	.4byte	0x2b7
 	.uleb128 0x2
@@ -5931,10 +5813,10 @@ Error_Handler:
 	.4byte	.LBB15
 	.4byte	.LBE15-.LBB15
 	.uleb128 0xa
-	.4byte	.LASF18128
-	.2byte	0x242
+	.4byte	.LASF18123
+	.2byte	0x229
 	.byte	0xd
-	.4byte	0x1e33
+	.4byte	0x1dde
 	.uleb128 0x3
 	.byte	0x91
 	.sleb128 -4120
@@ -5945,7 +5827,7 @@ Error_Handler:
 	.4byte	.LBE16-.LBB16
 	.uleb128 0x1d
 	.ascii	"i\000"
-	.2byte	0x248
+	.2byte	0x22e
 	.byte	0x11
 	.4byte	0x2cf
 	.uleb128 0x2
@@ -5955,8 +5837,8 @@ Error_Handler:
 	.4byte	.LBB17
 	.4byte	.LBE17-.LBB17
 	.uleb128 0xa
-	.4byte	.LASF18129
-	.2byte	0x249
+	.4byte	.LASF18124
+	.2byte	0x22f
 	.byte	0xf
 	.4byte	0x2db
 	.uleb128 0x2
@@ -5967,7 +5849,7 @@ Error_Handler:
 	.4byte	.LBE18-.LBB18
 	.uleb128 0x1d
 	.ascii	"j\000"
-	.2byte	0x24a
+	.2byte	0x230
 	.byte	0x14
 	.4byte	0x2b7
 	.uleb128 0x2
@@ -5979,30 +5861,30 @@ Error_Handler:
 	.byte	0
 	.uleb128 0xb
 	.4byte	0x1757
-	.4byte	0x1e44
+	.4byte	0x1def
 	.uleb128 0x1c
 	.4byte	0x2a4
 	.2byte	0x1ff
 	.byte	0
 	.uleb128 0x1e
-	.4byte	.LASF18130
-	.2byte	0x1fb
+	.4byte	.LASF18125
+	.2byte	0x1e4
 	.4byte	.LFB377
 	.4byte	.LFE377-.LFB377
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x1f5f
+	.4byte	0x1f0a
 	.uleb128 0x16
-	.4byte	.LASF18131
-	.2byte	0x1fb
+	.4byte	.LASF18126
+	.2byte	0x1e4
 	.byte	0x1b
 	.4byte	0x17c8
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -36
 	.uleb128 0x16
-	.4byte	.LASF18132
-	.2byte	0x1fb
+	.4byte	.LASF18127
+	.2byte	0x1e4
 	.byte	0x28
 	.4byte	0x1749
 	.uleb128 0x2
@@ -6011,55 +5893,55 @@ Error_Handler:
 	.uleb128 0x2d
 	.ascii	"buf\000"
 	.byte	0x1
-	.2byte	0x1fb
+	.2byte	0x1e4
 	.byte	0x37
-	.4byte	0x1f70
+	.4byte	0x1f1b
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -44
 	.uleb128 0x16
-	.4byte	.LASF18133
-	.2byte	0x1fb
+	.4byte	.LASF18128
+	.2byte	0x1e4
 	.byte	0x4b
-	.4byte	0x1f75
+	.4byte	0x1f20
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -48
 	.uleb128 0x16
-	.4byte	.LASF18134
-	.2byte	0x1fb
+	.4byte	.LASF18129
+	.2byte	0x1e4
 	.byte	0x5b
 	.4byte	0x1866
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -52
 	.uleb128 0x16
-	.4byte	.LASF18135
-	.2byte	0x1fb
+	.4byte	.LASF18130
+	.2byte	0x1e4
 	.byte	0x69
-	.4byte	0x1f70
+	.4byte	0x1f1b
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 0
 	.uleb128 0x16
-	.4byte	.LASF18136
-	.2byte	0x1fb
+	.4byte	.LASF18131
+	.2byte	0x1e4
 	.byte	0x81
 	.4byte	0x2b7
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 4
 	.uleb128 0xa
-	.4byte	.LASF18137
-	.2byte	0x1fe
+	.4byte	.LASF18132
+	.2byte	0x1e7
 	.byte	0x8
 	.4byte	0x1749
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -12
 	.uleb128 0xa
-	.4byte	.LASF18138
-	.2byte	0x1ff
+	.4byte	.LASF18133
+	.2byte	0x1e8
 	.byte	0xb
 	.4byte	0x2cf
 	.uleb128 0x2
@@ -6069,8 +5951,8 @@ Error_Handler:
 	.4byte	.LBB10
 	.4byte	.LBE10-.LBB10
 	.uleb128 0xa
-	.4byte	.LASF18139
-	.2byte	0x202
+	.4byte	.LASF18134
+	.2byte	0x1eb
 	.byte	0xf
 	.4byte	0x2cf
 	.uleb128 0x2
@@ -6080,48 +5962,48 @@ Error_Handler:
 	.4byte	.LBB11
 	.4byte	.LBE11-.LBB11
 	.uleb128 0xa
-	.4byte	.LASF18140
-	.2byte	0x207
+	.4byte	.LASF18135
+	.2byte	0x1f0
 	.byte	0xb
 	.4byte	0x2c3
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -24
 	.uleb128 0xa
-	.4byte	.LASF18141
-	.2byte	0x208
+	.4byte	.LASF18136
+	.2byte	0x1f1
 	.byte	0xb
 	.4byte	0x2c3
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -26
 	.uleb128 0xa
-	.4byte	.LASF18142
-	.2byte	0x20a
+	.4byte	.LASF18137
+	.2byte	0x1f3
 	.byte	0x9
 	.4byte	0x1749
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -20
 	.uleb128 0xa
-	.4byte	.LASF18143
-	.2byte	0x211
+	.4byte	.LASF18138
+	.2byte	0x1fa
 	.byte	0xb
 	.4byte	0x2c3
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -28
 	.uleb128 0xa
-	.4byte	.LASF18144
-	.2byte	0x217
+	.4byte	.LASF18139
+	.2byte	0x200
 	.byte	0xb
 	.4byte	0x2c3
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -22
 	.uleb128 0xa
-	.4byte	.LASF18145
-	.2byte	0x218
+	.4byte	.LASF18140
+	.2byte	0x201
 	.byte	0xb
 	.4byte	0x2c3
 	.uleb128 0x2
@@ -6132,26 +6014,26 @@ Error_Handler:
 	.byte	0
 	.uleb128 0xb
 	.4byte	0x2c3
-	.4byte	0x1f70
+	.4byte	0x1f1b
 	.uleb128 0x1c
 	.4byte	0x2a4
 	.2byte	0x1ff
 	.byte	0
 	.uleb128 0x5
-	.4byte	0x1f5f
+	.4byte	0x1f0a
 	.uleb128 0x5
 	.4byte	0x1749
 	.uleb128 0x1a
-	.4byte	.LASF18148
-	.2byte	0x1d0
+	.4byte	.LASF18143
+	.2byte	0x1b9
 	.4byte	.LFB376
 	.4byte	.LFE376-.LFB376
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x1fd5
+	.4byte	0x1f80
 	.uleb128 0xa
-	.4byte	.LASF18146
-	.2byte	0x1d2
+	.4byte	.LASF18141
+	.2byte	0x1bb
 	.byte	0x14
 	.4byte	0xe6f
 	.uleb128 0x2
@@ -6160,10 +6042,10 @@ Error_Handler:
 	.uleb128 0x19
 	.4byte	.LBB8
 	.4byte	.LBE8-.LBB8
-	.4byte	0x1fbb
+	.4byte	0x1f66
 	.uleb128 0xa
-	.4byte	.LASF18147
-	.2byte	0x1d8
+	.4byte	.LASF18142
+	.2byte	0x1c1
 	.byte	0x1a
 	.4byte	0x2f3
 	.uleb128 0x2
@@ -6174,8 +6056,8 @@ Error_Handler:
 	.4byte	.LBB9
 	.4byte	.LBE9-.LBB9
 	.uleb128 0xa
-	.4byte	.LASF18147
-	.2byte	0x1d9
+	.4byte	.LASF18142
+	.2byte	0x1c2
 	.byte	0x1a
 	.4byte	0x2f3
 	.uleb128 0x2
@@ -6184,20 +6066,20 @@ Error_Handler:
 	.byte	0
 	.byte	0
 	.uleb128 0x1a
-	.4byte	.LASF18149
-	.2byte	0x1ba
+	.4byte	.LASF18144
+	.2byte	0x1a3
 	.4byte	.LFB375
 	.4byte	.LFE375-.LFB375
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x2021
+	.4byte	0x1fcc
 	.uleb128 0x19
 	.4byte	.LBB6
 	.4byte	.LBE6-.LBB6
-	.4byte	0x2007
+	.4byte	0x1fb2
 	.uleb128 0xa
-	.4byte	.LASF18147
-	.2byte	0x1be
+	.4byte	.LASF18142
+	.2byte	0x1a7
 	.byte	0x1a
 	.4byte	0x2f3
 	.uleb128 0x2
@@ -6208,8 +6090,8 @@ Error_Handler:
 	.4byte	.LBB7
 	.4byte	.LBE7-.LBB7
 	.uleb128 0xa
-	.4byte	.LASF18147
-	.2byte	0x1bf
+	.4byte	.LASF18142
+	.2byte	0x1a8
 	.byte	0x1a
 	.4byte	0x2f3
 	.uleb128 0x2
@@ -6218,16 +6100,16 @@ Error_Handler:
 	.byte	0
 	.byte	0
 	.uleb128 0x1a
-	.4byte	.LASF18150
-	.2byte	0x196
+	.4byte	.LASF18145
+	.2byte	0x17f
 	.4byte	.LFB374
 	.4byte	.LFE374-.LFB374
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x2046
+	.4byte	0x1ff1
 	.uleb128 0xa
-	.4byte	.LASF18151
-	.2byte	0x19d
+	.4byte	.LASF18146
+	.2byte	0x186
 	.byte	0x1b
 	.4byte	0x157c
 	.uleb128 0x2
@@ -6235,16 +6117,16 @@ Error_Handler:
 	.sleb128 -20
 	.byte	0
 	.uleb128 0x1a
-	.4byte	.LASF18152
-	.2byte	0x167
+	.4byte	.LASF18147
+	.2byte	0x150
 	.4byte	.LFB373
 	.4byte	.LFE373-.LFB373
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x206b
+	.4byte	0x2016
 	.uleb128 0xa
-	.4byte	.LASF18153
-	.2byte	0x16e
+	.4byte	.LASF18148
+	.2byte	0x157
 	.byte	0x1a
 	.4byte	0x14d8
 	.uleb128 0x2
@@ -6252,24 +6134,24 @@ Error_Handler:
 	.sleb128 -56
 	.byte	0
 	.uleb128 0x1a
-	.4byte	.LASF18154
-	.2byte	0x123
+	.4byte	.LASF18149
+	.2byte	0x10c
 	.4byte	.LFB372
 	.4byte	.LFE372-.LFB372
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x209f
+	.4byte	0x204a
 	.uleb128 0xa
-	.4byte	.LASF18155
-	.2byte	0x12a
+	.4byte	.LASF18150
+	.2byte	0x113
 	.byte	0x18
 	.4byte	0x134e
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -20
 	.uleb128 0xa
-	.4byte	.LASF18153
-	.2byte	0x12b
+	.4byte	.LASF18148
+	.2byte	0x114
 	.byte	0x1a
 	.4byte	0x124f
 	.uleb128 0x2
@@ -6277,48 +6159,48 @@ Error_Handler:
 	.sleb128 -52
 	.byte	0
 	.uleb128 0x2e
-	.4byte	.LASF18156
+	.4byte	.LASF18151
 	.byte	0x1
-	.byte	0xf4
+	.byte	0xdd
 	.byte	0x6
 	.4byte	.LFB371
 	.4byte	.LFE371-.LFB371
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x20d1
+	.4byte	0x207c
 	.uleb128 0x20
-	.4byte	.LASF18157
-	.byte	0xf6
+	.4byte	.LASF18152
+	.byte	0xdf
 	.4byte	0xdc3
 	.uleb128 0x2
 	.byte	0x91
 	.sleb128 -64
 	.uleb128 0x20
-	.4byte	.LASF18158
-	.byte	0xf7
+	.4byte	.LASF18153
+	.byte	0xe0
 	.4byte	0xe19
 	.uleb128 0x3
 	.byte	0x91
 	.sleb128 -84
 	.byte	0
 	.uleb128 0x2f
-	.4byte	.LASF18165
+	.4byte	.LASF18160
 	.byte	0x1
-	.byte	0xa4
+	.byte	0x8d
 	.byte	0x5
 	.4byte	0x29d
 	.4byte	.LFB370
 	.4byte	.LFE370-.LFB370
 	.uleb128 0x1
 	.byte	0x9c
-	.4byte	0x211c
+	.4byte	0x20c7
 	.uleb128 0x19
 	.4byte	.LBB4
 	.4byte	.LBE4-.LBB4
-	.4byte	0x2105
+	.4byte	0x20b0
 	.uleb128 0x21
 	.ascii	"i\000"
-	.byte	0xc3
+	.byte	0xac
 	.byte	0x10
 	.4byte	0x2b7
 	.uleb128 0x2
@@ -6330,7 +6212,7 @@ Error_Handler:
 	.4byte	.LBE5-.LBB5
 	.uleb128 0x21
 	.ascii	"i\000"
-	.byte	0xc8
+	.byte	0xb1
 	.byte	0x11
 	.4byte	0x2e7
 	.uleb128 0x2
@@ -6339,7 +6221,7 @@ Error_Handler:
 	.byte	0
 	.byte	0
 	.uleb128 0x30
-	.4byte	.LASF18166
+	.4byte	.LASF18161
 	.byte	0x2
 	.byte	0xcf
 	.byte	0x33
@@ -6423,6 +6305,25 @@ Error_Handler:
 	.byte	0
 	.byte	0
 	.uleb128 0x7
+	.uleb128 0xd
+	.byte	0
+	.uleb128 0x3
+	.uleb128 0x8
+	.uleb128 0x3a
+	.uleb128 0x21
+	.sleb128 3
+	.uleb128 0x3b
+	.uleb128 0x5
+	.uleb128 0x39
+	.uleb128 0x21
+	.sleb128 21
+	.uleb128 0x49
+	.uleb128 0x13
+	.uleb128 0x38
+	.uleb128 0xb
+	.byte	0
+	.byte	0
+	.uleb128 0x8
 	.uleb128 0x34
 	.byte	0
 	.uleb128 0x3
@@ -6440,25 +6341,6 @@ Error_Handler:
 	.uleb128 0x19
 	.uleb128 0x2
 	.uleb128 0x18
-	.byte	0
-	.byte	0
-	.uleb128 0x8
-	.uleb128 0xd
-	.byte	0
-	.uleb128 0x3
-	.uleb128 0x8
-	.uleb128 0x3a
-	.uleb128 0x21
-	.sleb128 3
-	.uleb128 0x3b
-	.uleb128 0x5
-	.uleb128 0x39
-	.uleb128 0x21
-	.sleb128 21
-	.uleb128 0x49
-	.uleb128 0x13
-	.uleb128 0x38
-	.uleb128 0xb
 	.byte	0
 	.byte	0
 	.uleb128 0x9
@@ -61948,7 +61830,7 @@ Error_Handler:
 	.ascii	"FLASH_PAGE_SIZE 0x800U\000"
 .LASF4931:
 	.ascii	"GPIO_MODER_MODER5 GPIO_MODER_MODE5\000"
-.LASF18108:
+.LASF18103:
 	.ascii	"HAL_TIM_Base_Init\000"
 .LASF13853:
 	.ascii	"__HAL_RCC_TIM15_IS_CLK_DISABLED() (READ_BIT(RCC->AP"
@@ -61982,8 +61864,6 @@ Error_Handler:
 	.ascii	"ADC_SQR2_SQ5_Msk (0x1FUL << ADC_SQR2_SQ5_Pos)\000"
 .LASF5599:
 	.ascii	"GPIO_LCKR_LCK9_Pos (9U)\000"
-.LASF14570:
-	.ascii	"GPIO_AF11_TIM8 ((uint8_t)0x0B)\000"
 .LASF1638:
 	.ascii	"ADC_IER_ADRDYIE_Pos (0U)\000"
 .LASF10693:
@@ -63302,7 +63182,7 @@ Error_Handler:
 	.ascii	"LL_ADC_AWD_CH_VOPAMP3_ADC2_REG_INJ ((LL_ADC_CHANNEL"
 	.ascii	"_VOPAMP3_ADC2 & ADC_CHANNEL_ID_MASK) | ADC_CFGR_JAW"
 	.ascii	"D1EN | ADC_CFGR_AWD1EN | ADC_CFGR_AWD1SGL)\000"
-.LASF18133:
+.LASF18128:
 	.ascii	"rptr\000"
 .LASF2313:
 	.ascii	"ADC_CALFACT_CALFACT_D_1 (0x02UL << ADC_CALFACT_CALF"
@@ -63545,6 +63425,8 @@ Error_Handler:
 	.ascii	"DMA_REQUEST_I2C1_TX 17U\000"
 .LASF12389:
 	.ascii	"__CAN2_CLK_DISABLE __HAL_RCC_CAN2_CLK_DISABLE\000"
+.LASF18083:
+	.ascii	"band_shifts\000"
 .LASF15102:
 	.ascii	"LL_ADC_CLOCK_ASYNC_DIV8 (ADC_CCR_PRESC_2)\000"
 .LASF2207:
@@ -63612,9 +63494,8 @@ Error_Handler:
 	.ascii	"GPIO_IDR_IDR_12 GPIO_IDR_ID12\000"
 .LASF5311:
 	.ascii	"GPIO_IDR_ID9_Pos (9U)\000"
-.LASF14060:
-	.ascii	"__HAL_RCC_USART1_CLK_SLEEP_DISABLE() CLEAR_BIT(RCC-"
-	.ascii	">APB2SMENR, RCC_APB2SMENR_USART1SMEN)\000"
+.LASF1694:
+	.ascii	"ADC_CR_DEEPPWD ADC_CR_DEEPPWD_Msk\000"
 .LASF3949:
 	.ascii	"EXTI_IMR2_IM34_Msk (0x1UL << EXTI_IMR2_IM34_Pos)\000"
 .LASF16576:
@@ -63985,8 +63866,6 @@ Error_Handler:
 	.ascii	"SYSCFG_VREFBUF_HIGH_IMPEDANCE_DISABLE 0x00000000U\000"
 .LASF13436:
 	.ascii	"_BSD_PTRDIFF_T_ \000"
-.LASF16042:
-	.ascii	"EXTI_LINE_16 (EXTI_CONFIG | EXTI_REG1 | 0x10u)\000"
 .LASF13610:
 	.ascii	"RCC_RTCCLKSOURCE_HSE_DIV32 RCC_BDCR_RTCSEL\000"
 .LASF11541:
@@ -64205,8 +64084,8 @@ Error_Handler:
 .LASF13106:
 	.ascii	"__TIM16_IS_CLK_ENABLED __HAL_RCC_TIM16_IS_CLK_ENABL"
 	.ascii	"ED\000"
-.LASF9069:
-	.ascii	"SYSCFG_EXTICR1_EXTI3_PE (0x00004000U)\000"
+.LASF2613:
+	.ascii	"CRS_ISR_SYNCERR_Msk (0x1UL << CRS_ISR_SYNCERR_Pos)\000"
 .LASF6105:
 	.ascii	"OPAMP_CSR_USERTRIM OPAMP_CSR_USERTRIM_Msk\000"
 .LASF11248:
@@ -64510,7 +64389,7 @@ Error_Handler:
 	.ascii	"HAL_EnableDBGStopMode HAL_DBGMCU_EnableDBGStopMode\000"
 .LASF3895:
 	.ascii	"EXTI_PR1_PIF6_Msk (0x1UL << EXTI_PR1_PIF6_Pos)\000"
-.LASF18113:
+.LASF18108:
 	.ascii	"HAL_ADC_Init\000"
 .LASF2748:
 	.ascii	"DAC_DHR12L2_DACC2DHR_Msk (0xFFFUL << DAC_DHR12L2_DA"
@@ -64572,8 +64451,6 @@ Error_Handler:
 	.ascii	"__TA_FBIT__ 63\000"
 .LASF7834:
 	.ascii	"RTC_TR_ST_0 (0x1UL << RTC_TR_ST_Pos)\000"
-.LASF3083:
-	.ascii	"DMA_IFCR_CHTIF2_Msk (0x1UL << DMA_IFCR_CHTIF2_Pos)\000"
 .LASF2509:
 	.ascii	"CORDIC_CSR_NRES CORDIC_CSR_NRES_Msk\000"
 .LASF9497:
@@ -64763,6 +64640,9 @@ Error_Handler:
 	.ascii	"SPI_CR1_CPHA_Msk (0x1UL << SPI_CR1_CPHA_Pos)\000"
 .LASF11933:
 	.ascii	"ETH_MMCTIMR 0x00000110U\000"
+.LASF10907:
+	.ascii	"USB_COUNT7_RX_NUM_BLOCK_0 (0x01UL << USB_COUNT7_RX_"
+	.ascii	"NUM_BLOCK_Pos)\000"
 .LASF2408:
 	.ascii	"ADC_CCR_MDMA ADC_CCR_MDMA_Msk\000"
 .LASF14878:
@@ -64854,7 +64734,7 @@ Error_Handler:
 	.ascii	"__INT64_MAX__ 0x7fffffffffffffffLL\000"
 .LASF5568:
 	.ascii	"GPIO_BSRR_BR_12 GPIO_BSRR_BR12\000"
-.LASF18124:
+.LASF18119:
 	.ascii	"HAL_ADC_ConvHalfCpltCallback\000"
 .LASF495:
 	.ascii	"USE_HAL_RNG_REGISTER_CALLBACKS 0U\000"
@@ -65092,7 +64972,7 @@ Error_Handler:
 	.ascii	"GPIO_AF1_TIM2 ((uint8_t)0x01)\000"
 .LASF4833:
 	.ascii	"FMAC_RDATA_RDATA_Pos (0U)\000"
-.LASF18146:
+.LASF18141:
 	.ascii	"GPIO_InitStruct\000"
 .LASF14274:
 	.ascii	"RCC_I2C1CLKSOURCE_SYSCLK RCC_CCIPR_I2C1SEL_0\000"
@@ -65191,7 +65071,7 @@ Error_Handler:
 .LASF13425:
 	.ascii	"HAL_HRTIM_WaveformCounterStop_IT HAL_HRTIM_Waveform"
 	.ascii	"CountStop_IT\000"
-.LASF18165:
+.LASF18160:
 	.ascii	"main\000"
 .LASF14062:
 	.ascii	"__HAL_RCC_TIM16_CLK_SLEEP_DISABLE() CLEAR_BIT(RCC->"
@@ -65222,8 +65102,8 @@ Error_Handler:
 	.ascii	"FLASH_OPTR_BOR_LEV_Pos (8U)\000"
 .LASF11837:
 	.ascii	"TIM_DMABase_SR TIM_DMABASE_SR\000"
-.LASF18097:
-	.ascii	"f7_state\000"
+.LASF3083:
+	.ascii	"DMA_IFCR_CHTIF2_Msk (0x1UL << DMA_IFCR_CHTIF2_Pos)\000"
 .LASF2247:
 	.ascii	"ADC_AWD2CR_AWD2CH_11 (0x00800UL << ADC_AWD2CR_AWD2C"
 	.ascii	"H_Pos)\000"
@@ -65237,7 +65117,7 @@ Error_Handler:
 	.ascii	"TIM_TIM4_TI2_COMP4 TIM_TISEL_TI2SEL_2\000"
 .LASF8343:
 	.ascii	"TAMP_CR2_TAMP1NOERASE TAMP_CR2_TAMP1NOERASE_Msk\000"
-.LASF18144:
+.LASF18139:
 	.ascii	"dist1\000"
 .LASF7034:
 	.ascii	"RCC_CFGR_MCOSEL_2 (0x4UL << RCC_CFGR_MCOSEL_Pos)\000"
@@ -65407,9 +65287,8 @@ Error_Handler:
 	.ascii	"TIM_DIER_CC3DE_Msk (0x1UL << TIM_DIER_CC3DE_Pos)\000"
 .LASF17007:
 	.ascii	"TIM_TIM8_TI1_GPIO 0x00000000U\000"
-.LASF13787:
-	.ascii	"__HAL_RCC_GPIOD_IS_CLK_DISABLED() (READ_BIT(RCC->AH"
-	.ascii	"B2ENR, RCC_AHB2ENR_GPIODEN) == 0U)\000"
+.LASF16094:
+	.ascii	"EXTI_PIN_MASK 0x0000001FU\000"
 .LASF12854:
 	.ascii	"__SPI5_RELEASE_RESET __HAL_RCC_SPI5_RELEASE_RESET\000"
 .LASF14173:
@@ -65667,7 +65546,7 @@ Error_Handler:
 	.ascii	"__ARM_FP16_ARGS\000"
 .LASF4715:
 	.ascii	"FLASH_PCROP1SR_PCROP1_STRT_Pos (0U)\000"
-.LASF18164:
+.LASF18159:
 	.ascii	"processAudio\000"
 .LASF8926:
 	.ascii	"SPI_SR_FRLVL_Pos (9U)\000"
@@ -66178,7 +66057,7 @@ Error_Handler:
 	.ascii	"U)\000"
 .LASF4505:
 	.ascii	"FDCAN_TXEFS_EFFL FDCAN_TXEFS_EFFL_Msk\000"
-.LASF18105:
+.LASF18100:
 	.ascii	"HAL_NVIC_EnableIRQ\000"
 .LASF6951:
 	.ascii	"RCC_CR_PLLRDY_Pos (25U)\000"
@@ -66316,7 +66195,7 @@ Error_Handler:
 	.ascii	"__TIM8_RELEASE_RESET __HAL_RCC_TIM8_RELEASE_RESET\000"
 .LASF13170:
 	.ascii	"RCC_MCOSOURCE_HSI RCC_MCO1SOURCE_HSI\000"
-.LASF18142:
+.LASF18137:
 	.ascii	"frac\000"
 .LASF11527:
 	.ascii	"COMP_EXTI_LINE_COMP2_EVENT COMP_EXTI_LINE_COMP2\000"
@@ -67960,7 +67839,7 @@ Error_Handler:
 .LASF13124:
 	.ascii	"__USART2_IS_CLK_ENABLED __HAL_RCC_USART2_IS_CLK_ENA"
 	.ascii	"BLED\000"
-.LASF18137:
+.LASF18132:
 	.ascii	"temp_rptr\000"
 .LASF14072:
 	.ascii	"__HAL_RCC_CRC_IS_CLK_SLEEP_ENABLED() (READ_BIT(RCC-"
@@ -68181,7 +68060,7 @@ Error_Handler:
 .LASF11228:
 	.ascii	"UCPD_SR_RXHRSTDET_Msk (0x1UL << UCPD_SR_RXHRSTDET_P"
 	.ascii	"os)\000"
-.LASF18125:
+.LASF18120:
 	.ascii	"hadc\000"
 .LASF7996:
 	.ascii	"RTC_CR_REFCKON_Pos (4U)\000"
@@ -68522,7 +68401,7 @@ Error_Handler:
 	.ascii	"GPIO_OTYPER_OT_3 GPIO_OTYPER_OT3\000"
 .LASF8438:
 	.ascii	"TAMP_MISR_TAMP1MF_Pos (0U)\000"
-.LASF18104:
+.LASF18099:
 	.ascii	"HAL_GPIO_WritePin\000"
 .LASF11586:
 	.ascii	"TYPEERASEDATA_WORD FLASH_TYPEERASEDATA_WORD\000"
@@ -69156,7 +69035,7 @@ Error_Handler:
 	.ascii	" ADC_CHANNEL_SMPx_BITOFFSET_POS))\000"
 .LASF14950:
 	.ascii	"ADC_CHANNEL_2_NUMBER (ADC_CFGR_AWD1CH_1)\000"
-.LASF18107:
+.LASF18102:
 	.ascii	"HAL_TIMEx_MasterConfigSynchronization\000"
 .LASF8302:
 	.ascii	"RTC_SCR_CITSF_Pos (5U)\000"
@@ -69741,8 +69620,9 @@ Error_Handler:
 	.ascii	"EXTI_RTSR1_RT20_Msk (0x1UL << EXTI_RTSR1_RT20_Pos)\000"
 .LASF7122:
 	.ascii	"RCC_CIER_HSERDYIE RCC_CIER_HSERDYIE_Msk\000"
-.LASF10550:
-	.ascii	"USART_ICR_TCCF USART_ICR_TCCF_Msk\000"
+.LASF11240:
+	.ascii	"UCPD_SR_TYPECEVT1_Msk (0x1UL << UCPD_SR_TYPECEVT1_P"
+	.ascii	"os)\000"
 .LASF13524:
 	.ascii	"RCC_PLLM_DIV2 0x00000002U\000"
 .LASF4595:
@@ -70359,7 +70239,7 @@ Error_Handler:
 .LASF11168:
 	.ascii	"UCPD_IMR_HRSTDISCIE_Msk (0x1UL << UCPD_IMR_HRSTDISC"
 	.ascii	"IE_Pos)\000"
-.LASF18157:
+.LASF18152:
 	.ascii	"RCC_OscInitStruct\000"
 .LASF13487:
 	.ascii	"HAL_IS_BIT_CLR(REG,BIT) (((REG) & (BIT)) == 0U)\000"
@@ -72089,7 +71969,7 @@ Error_Handler:
 	.ascii	"EXTI_EMR1_EM28_Msk (0x1UL << EXTI_EMR1_EM28_Pos)\000"
 .LASF11118:
 	.ascii	"UCPD_CR_RXMODE_Pos (4U)\000"
-.LASF18093:
+.LASF18094:
 	.ascii	"f5_state\000"
 .LASF11973:
 	.ascii	"HAL_DCMI_EnableCROP HAL_DCMI_EnableCrop\000"
@@ -72154,9 +72034,8 @@ Error_Handler:
 	.ascii	"FDCAN_TOCC_TOP FDCAN_TOCC_TOP_Msk\000"
 .LASF597:
 	.ascii	"__INT16 \"h\"\000"
-.LASF18161:
-	.ascii	"/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/Mi"
-	.ascii	"croControllerCode/SafeSpeakerRev1/Debug\000"
+.LASF9069:
+	.ascii	"SYSCFG_EXTICR1_EXTI3_PE (0x00004000U)\000"
 .LASF4614:
 	.ascii	"FLASH_CR_PNB FLASH_CR_PNB_Msk\000"
 .LASF13521:
@@ -73286,7 +73165,7 @@ Error_Handler:
 	.ascii	"TIM_SR_SBIF_Msk (0x1UL << TIM_SR_SBIF_Pos)\000"
 .LASF1235:
 	.ascii	"CoreDebug_DHCSR_S_RESET_ST_Pos 25U\000"
-.LASF18154:
+.LASF18149:
 	.ascii	"MX_ADC1_Init\000"
 .LASF4415:
 	.ascii	"FDCAN_RXGFC_LSE FDCAN_RXGFC_LSE_Msk\000"
@@ -73695,7 +73574,7 @@ Error_Handler:
 	.ascii	"ATA__) << ((__ADC_RESOLUTION_CURRENT__) >> (ADC_CFG"
 	.ascii	"R_RES_BITOFFSET_POS - 1UL))) >> ((__ADC_RESOLUTION_"
 	.ascii	"TARGET__) >> (ADC_CFGR_RES_BITOFFSET_POS - 1UL)) )\000"
-.LASF18150:
+.LASF18145:
 	.ascii	"MX_TIM6_Init\000"
 .LASF10963:
 	.ascii	"USB_COUNT3_RX_0_COUNT3_RX_0 (0x000003FFU)\000"
@@ -73721,7 +73600,7 @@ Error_Handler:
 .LASF7667:
 	.ascii	"RCC_CCIPR_LPTIM1SEL_0 (0x1UL << RCC_CCIPR_LPTIM1SEL"
 	.ascii	"_Pos)\000"
-.LASF18130:
+.LASF18125:
 	.ascii	"shift_audio\000"
 .LASF2529:
 	.ascii	"CRC_DR_DR_Msk (0xFFFFFFFFUL << CRC_DR_DR_Pos)\000"
@@ -74566,7 +74445,7 @@ Error_Handler:
 	.ascii	"ADC_SMPR2_SMP11_2 (0x4UL << ADC_SMPR2_SMP11_Pos)\000"
 .LASF10351:
 	.ascii	"USART_CR3_CTSE_Pos (9U)\000"
-.LASF18103:
+.LASF18098:
 	.ascii	"HAL_GPIO_Init\000"
 .LASF10383:
 	.ascii	"USART_CR3_WUFIE_Pos (22U)\000"
@@ -74721,6 +74600,9 @@ Error_Handler:
 	.ascii	"RTCEN)\000"
 .LASF11836:
 	.ascii	"TIM_DMABase_DIER TIM_DMABASE_DIER\000"
+.LASF18156:
+	.ascii	"/Users/naray/Desktop/isc/safespeaker/safespeaker-in"
+	.ascii	"jection/SafeSpeakerRev1/Debug\000"
 .LASF2166:
 	.ascii	"ADC_OFR2_OFFSETPOS ADC_OFR2_OFFSETPOS_Msk\000"
 .LASF875:
@@ -74986,7 +74868,7 @@ Error_Handler:
 	.ascii	"TIM_TIM15_TI2_COMP2 TIM_TISEL_TI2SEL_0\000"
 .LASF645:
 	.ascii	"INT_LEAST16_MIN (-__INT_LEAST16_MAX__ - 1)\000"
-.LASF18102:
+.LASF18097:
 	.ascii	"arm_biquad_cascade_df1_q31\000"
 .LASF2150:
 	.ascii	"ADC_OFR1_OFFSET1_CH_Pos (26U)\000"
@@ -76407,7 +76289,7 @@ Error_Handler:
 	.ascii	"DMAMUX_RGSR_OF0_Msk (0x1UL << DMAMUX_RGSR_OF0_Pos)\000"
 .LASF6725:
 	.ascii	"PWR_PDCRD_PD0_Msk (0x1UL << PWR_PDCRD_PD0_Pos)\000"
-.LASF18118:
+.LASF18113:
 	.ascii	"HAL_DAC_Start_DMA\000"
 .LASF3041:
 	.ascii	"DMA_ISR_GIF5_Msk (0x1UL << DMA_ISR_GIF5_Pos)\000"
@@ -77131,7 +77013,7 @@ Error_Handler:
 	.ascii	"PWR_PUCRE_PE10 PWR_PUCRE_PE10_Msk\000"
 .LASF9014:
 	.ascii	"SYSCFG_CFGR1_I2C_PB9_FMP_Pos (19U)\000"
-.LASF18158:
+.LASF18153:
 	.ascii	"RCC_ClkInitStruct\000"
 .LASF13278:
 	.ascii	"__HAL_RTC_ENABLE_IT __HAL_RTC_EXTI_ENABLE_IT\000"
@@ -77421,7 +77303,7 @@ Error_Handler:
 .LASF3364:
 	.ascii	"DMAMUX_IPHW_CFGR2_NUM_DMA_EXT_REQ4_Msk (0x1UL << DM"
 	.ascii	"AMUX_IPHW_CFGR2_NUM_DMA_EXT_REQ4_Pos)\000"
-.LASF18116:
+.LASF18111:
 	.ascii	"HAL_PWREx_ControlVoltageScaling\000"
 .LASF944:
 	.ascii	"SCnSCB_ICTR_INTLINESNUM_Pos 0U\000"
@@ -78743,7 +78625,7 @@ Error_Handler:
 .LASF7145:
 	.ascii	"RCC_CIFR_PLLRDYF_Msk (0x1UL << RCC_CIFR_PLLRDYF_Pos"
 	.ascii	")\000"
-.LASF18147:
+.LASF18142:
 	.ascii	"tmpreg\000"
 .LASF1079:
 	.ascii	"TPI_FFCR_TrigIn_Msk (0x1UL << TPI_FFCR_TrigIn_Pos)\000"
@@ -78876,7 +78758,7 @@ Error_Handler:
 	.ascii	"ARITY_RISING\000"
 .LASF12762:
 	.ascii	"__USART2_CLK_ENABLE __HAL_RCC_USART2_CLK_ENABLE\000"
-.LASF18089:
+.LASF18090:
 	.ascii	"f3_state\000"
 .LASF3286:
 	.ascii	"DMAMUX_CFR_CSOF7_Msk (0x1UL << DMAMUX_CFR_CSOF7_Pos"
@@ -78948,7 +78830,7 @@ Error_Handler:
 .LASF11886:
 	.ascii	"TIM_DMABurstLength_18Transfers TIM_DMABURSTLENGTH_1"
 	.ascii	"8TRANSFERS\000"
-.LASF18119:
+.LASF18114:
 	.ascii	"HAL_TIM_Base_Start\000"
 .LASF15309:
 	.ascii	"LL_ADC_INJ_SEQ_SCAN_ENABLE_2RANKS ( ADC_JSQR_JL_0)\000"
@@ -79337,7 +79219,7 @@ Error_Handler:
 	.ascii	"FLT_DIG __FLT_DIG__\000"
 .LASF16601:
 	.ascii	"TIM_CCDMAREQUEST_UPDATE TIM_CR2_CCDS\000"
-.LASF18121:
+.LASF18116:
 	.ascii	"arm_biquad_cascade_df1_init_q31\000"
 .LASF11417:
 	.ascii	"IS_TIM_COMMUTATION_EVENT_INSTANCE(INSTANCE) (((INST"
@@ -79373,8 +79255,8 @@ Error_Handler:
 	.ascii	"RCC_MCOSOURCE_NONE RCC_MCO1SOURCE_NOCLOCK\000"
 .LASF2633:
 	.ascii	"CRS_ICR_ERRC_Pos (2U)\000"
-.LASF3360:
-	.ascii	"DMAMUX_IPHW_CFGR2_NUM_DMA_EXT_REQ3_Pos (3U)\000"
+.LASF14570:
+	.ascii	"GPIO_AF11_TIM8 ((uint8_t)0x0B)\000"
 .LASF3498:
 	.ascii	"EXTI_IMR1_IM9_Pos (9U)\000"
 .LASF16756:
@@ -79977,7 +79859,7 @@ Error_Handler:
 	.ascii	"__INT_LEAST64_TYPE__ long long int\000"
 .LASF8150:
 	.ascii	"RTC_ALRMAR_MNT_Msk (0x7UL << RTC_ALRMAR_MNT_Pos)\000"
-.LASF18122:
+.LASF18117:
 	.ascii	"Error_Handler\000"
 .LASF9395:
 	.ascii	"TIM_DIER_TIE TIM_DIER_TIE_Msk\000"
@@ -80238,7 +80120,7 @@ Error_Handler:
 	.ascii	"do { __HAL_RCC_LSECSS_EXTI_ENABLE_RISING_EDGE(); __"
 	.ascii	"HAL_RCC_LSECSS_EXTI_ENABLE_FALLING_EDGE(); } while("
 	.ascii	"0)\000"
-.LASF18131:
+.LASF18126:
 	.ascii	"chunk\000"
 .LASF1697:
 	.ascii	"ADC_CR_ADCALDIF ADC_CR_ADCALDIF_Msk\000"
@@ -80762,7 +80644,7 @@ Error_Handler:
 	.ascii	"HAL_PWREx_PVMConfig HAL_PWREx_ConfigPVM\000"
 .LASF12171:
 	.ascii	"__HAL_FREEZE_TIM1_DBGMCU __HAL_DBGMCU_FREEZE_TIM1\000"
-.LASF18155:
+.LASF18150:
 	.ascii	"multimode\000"
 .LASF17240:
 	.ascii	"_BEGIN_STD_C \000"
@@ -81309,8 +81191,8 @@ Error_Handler:
 	.ascii	"FDCAN_TXBCR_CR_Pos (0U)\000"
 .LASF1758:
 	.ascii	"ADC_CFGR_JAWD1EN_Pos (24U)\000"
-.LASF1694:
-	.ascii	"ADC_CR_DEEPPWD ADC_CR_DEEPPWD_Msk\000"
+.LASF10550:
+	.ascii	"USART_ICR_TCCF USART_ICR_TCCF_Msk\000"
 .LASF14301:
 	.ascii	"RCC_ADC12CLKSOURCE_NONE 0x00000000U\000"
 .LASF14921:
@@ -81823,8 +81705,6 @@ Error_Handler:
 	.ascii	"__IEEE_LITTLE_ENDIAN \000"
 .LASF3840:
 	.ascii	"EXTI_SWIER1_SWI12_Pos (12U)\000"
-.LASF18100:
-	.ascii	"f9_coeffs\000"
 .LASF17601:
 	.ascii	"DBL_MIN\000"
 .LASF3069:
@@ -82066,9 +81946,6 @@ Error_Handler:
 .LASF10056:
 	.ascii	"LPTIM_ICR_DOWNCF_Msk (0x1UL << LPTIM_ICR_DOWNCF_Pos"
 	.ascii	")\000"
-.LASF927:
-	.ascii	"SCB_CFSR_UNDEFINSTR_Msk (1UL << SCB_CFSR_UNDEFINSTR"
-	.ascii	"_Pos)\000"
 .LASF7181:
 	.ascii	"RCC_AHB1RSTR_DMA1RST_Msk (0x1UL << RCC_AHB1RSTR_DMA"
 	.ascii	"1RST_Pos)\000"
@@ -82378,8 +82255,9 @@ Error_Handler:
 	.ascii	"N1)\000"
 .LASF10497:
 	.ascii	"USART_ISR_CMF_Pos (17U)\000"
-.LASF18098:
-	.ascii	"f8_coeffs\000"
+.LASF13787:
+	.ascii	"__HAL_RCC_GPIOD_IS_CLK_DISABLED() (READ_BIT(RCC->AH"
+	.ascii	"B2ENR, RCC_AHB2ENR_GPIODEN) == 0U)\000"
 .LASF6949:
 	.ascii	"RCC_CR_PLLON_Msk (0x1UL << RCC_CR_PLLON_Pos)\000"
 .LASF7553:
@@ -82467,7 +82345,7 @@ Error_Handler:
 	.ascii	"TIM_DTR2_DTPE TIM_DTR2_DTPE_Msk\000"
 .LASF4820:
 	.ascii	"FMAC_SR_X1FULL FMAC_SR_X1FULL_Msk\000"
-.LASF18139:
+.LASF18134:
 	.ascii	"audio_ptr\000"
 .LASF4127:
 	.ascii	"FDCAN_CCCR_PXHD FDCAN_CCCR_PXHD_Msk\000"
@@ -82927,8 +82805,8 @@ Error_Handler:
 	.ascii	"TIM_SR_CC3OF_Pos (11U)\000"
 .LASF12472:
 	.ascii	"__GPIOA_CLK_ENABLE __HAL_RCC_GPIOA_CLK_ENABLE\000"
-.LASF18096:
-	.ascii	"f7_coeffs\000"
+.LASF16042:
+	.ascii	"EXTI_LINE_16 (EXTI_CONFIG | EXTI_REG1 | 0x10u)\000"
 .LASF425:
 	.ascii	"__ARM_ARCH_ISA_THUMB 2\000"
 .LASF14559:
@@ -82936,7 +82814,7 @@ Error_Handler:
 .LASF929:
 	.ascii	"SCB_HFSR_DEBUGEVT_Msk (1UL << SCB_HFSR_DEBUGEVT_Pos"
 	.ascii	")\000"
-.LASF18128:
+.LASF18123:
 	.ascii	"temp_filter_output\000"
 .LASF10530:
 	.ascii	"USART_ICR_PECF_Pos (0U)\000"
@@ -83206,7 +83084,7 @@ Error_Handler:
 	.ascii	"GPIO_PIN_12 ((uint16_t)0x1000)\000"
 .LASF10602:
 	.ascii	"VREFBUF_CCR_TRIM_Pos (0U)\000"
-.LASF18111:
+.LASF18106:
 	.ascii	"HAL_ADC_ConfigChannel\000"
 .LASF126:
 	.ascii	"__INT_FAST8_MAX__ 0x7fffffff\000"
@@ -83287,7 +83165,7 @@ Error_Handler:
 	.ascii	"TIM_BDTR_DTG_4 (0x10UL << TIM_BDTR_DTG_Pos)\000"
 .LASF7084:
 	.ascii	"RCC_PLLCFGR_PLLP_Pos (17U)\000"
-.LASF18127:
+.LASF18122:
 	.ascii	"centered_sample\000"
 .LASF17323:
 	.ascii	"__offsetof(type,field) offsetof(type, field)\000"
@@ -83353,8 +83231,8 @@ Error_Handler:
 	.ascii	"ADC_CSR_AWD1_SLV ADC_CSR_AWD1_SLV_Msk\000"
 .LASF9873:
 	.ascii	"TIM1_AF1_BKCMP4E TIM1_AF1_BKCMP4E_Msk\000"
-.LASF18099:
-	.ascii	"f8_state\000"
+.LASF3360:
+	.ascii	"DMAMUX_IPHW_CFGR2_NUM_DMA_EXT_REQ3_Pos (3U)\000"
 .LASF8652:
 	.ascii	"SAI_xSLOTR_FBOFF SAI_xSLOTR_FBOFF_Msk\000"
 .LASF5876:
@@ -83511,7 +83389,7 @@ Error_Handler:
 	.ascii	"EXTI_EMR1_EM23_Msk (0x1UL << EXTI_EMR1_EM23_Pos)\000"
 .LASF10130:
 	.ascii	"LPTIM_CFGR_ENC_Pos (24U)\000"
-.LASF18094:
+.LASF18095:
 	.ascii	"f6_coeffs\000"
 .LASF16753:
 	.ascii	"TIM_TRIGGERPOLARITY_RISING TIM_INPUTCHANNELPOLARITY"
@@ -84105,7 +83983,7 @@ Error_Handler:
 .LASF4366:
 	.ascii	"FDCAN_ILS_RXFIFO0_Msk (0x1UL << FDCAN_ILS_RXFIFO0_P"
 	.ascii	"os)\000"
-.LASF18092:
+.LASF18093:
 	.ascii	"f5_coeffs\000"
 .LASF10968:
 	.ascii	"USB_COUNT3_RX_0_NUM_BLOCK_0_3 (0x00002000U)\000"
@@ -84535,7 +84413,7 @@ Error_Handler:
 .LASF3040:
 	.ascii	"DMA_ISR_GIF5_Pos (16U)\000"
 .LASF17660:
-	.ascii	"NUM_FILTER_BANDS 7\000"
+	.ascii	"NUM_FILTER_BANDS 6\000"
 .LASF1880:
 	.ascii	"ADC_SMPR2_SMP10_2 (0x4UL << ADC_SMPR2_SMP10_Pos)\000"
 .LASF5094:
@@ -85171,7 +85049,7 @@ Error_Handler:
 	.ascii	"LUE\000"
 .LASF10745:
 	.ascii	"USB_COUNT2_TX_COUNT2_TX_Pos (0U)\000"
-.LASF18088:
+.LASF18089:
 	.ascii	"f3_coeffs\000"
 .LASF7959:
 	.ascii	"RTC_CR_BKP RTC_CR_BKP_Msk\000"
@@ -85706,7 +85584,7 @@ Error_Handler:
 	.ascii	"TIM1_AF2_OCRSEL_2 (0x4UL << TIM1_AF2_OCRSEL_Pos)\000"
 .LASF6195:
 	.ascii	"PWR_CR2_PVME3_Pos (6U)\000"
-.LASF18149:
+.LASF18144:
 	.ascii	"MX_DMA_Init\000"
 .LASF515:
 	.ascii	"TICK_INT_PRIORITY (0UL)\000"
@@ -87647,7 +87525,7 @@ Error_Handler:
 	.ascii	"PWR_PUCRF_PF1_Msk (0x1UL << PWR_PUCRF_PF1_Pos)\000"
 .LASF10271:
 	.ascii	"USART_CR2_LBDL USART_CR2_LBDL_Msk\000"
-.LASF18086:
+.LASF18087:
 	.ascii	"f2_coeffs\000"
 .LASF16984:
 	.ascii	"TIM_TIM3_TI1_COMP1 TIM_TISEL_TI1SEL_0\000"
@@ -87969,7 +87847,7 @@ Error_Handler:
 .LASF10399:
 	.ascii	"USART_CR3_RXFTIE_Msk (0x1UL << USART_CR3_RXFTIE_Pos"
 	.ascii	")\000"
-.LASF18112:
+.LASF18107:
 	.ascii	"HAL_ADCEx_MultiModeConfigChannel\000"
 .LASF14568:
 	.ascii	"GPIO_AF11_FDCAN1 ((uint8_t)0x0B)\000"
@@ -88065,7 +87943,7 @@ Error_Handler:
 .LASF3811:
 	.ascii	"EXTI_SWIER1_SWI2_Msk (0x1UL << EXTI_SWIER1_SWI2_Pos"
 	.ascii	")\000"
-.LASF18114:
+.LASF18109:
 	.ascii	"HAL_RCC_ClockConfig\000"
 .LASF16692:
 	.ascii	"TIM_TRGO_OC3REF (TIM_CR2_MMS_2 | TIM_CR2_MMS_1)\000"
@@ -88211,7 +88089,7 @@ Error_Handler:
 	.ascii	"_VALUE__) == 8U))\000"
 .LASF16341:
 	.ascii	"PWR_WAKEUP_PIN5 PWR_CR3_EWUP5\000"
-.LASF18084:
+.LASF18085:
 	.ascii	"f1_coeffs\000"
 .LASF8642:
 	.ascii	"SAI_xFRCR_FSDEF_Msk (0x1UL << SAI_xFRCR_FSDEF_Pos)\000"
@@ -88805,7 +88683,7 @@ Error_Handler:
 	.ascii	"PLLM\000"
 .LASF9611:
 	.ascii	"TIM_CCMR2_OC4FE_Pos (10U)\000"
-.LASF18159:
+.LASF18154:
 	.ascii	"GNU C11 14.3.1 20250623 -mcpu=cortex-m4 -mfpu=fpv4-"
 	.ascii	"sp-d16 -mfloat-abi=hard -mthumb -march=armv7e-m+fp "
 	.ascii	"-g3 -O0 -std=gnu11 -ffunction-sections -fdata-secti"
@@ -88838,8 +88716,6 @@ Error_Handler:
 	.ascii	"P_POLARITY_SHIFT) | PWR_CR3_EWUP1)\000"
 .LASF8489:
 	.ascii	"TAMP_BKP3R_Pos (0U)\000"
-.LASF18101:
-	.ascii	"f9_state\000"
 .LASF16644:
 	.ascii	"TIM_CLOCKSOURCE_ITR11 TIM_TS_ITR11\000"
 .LASF11041:
@@ -88854,7 +88730,7 @@ Error_Handler:
 	.ascii	"RTC_CR_ALRBE_Msk (0x1UL << RTC_CR_ALRBE_Pos)\000"
 .LASF8863:
 	.ascii	"SPI_CR2_TXDMAEN_Msk (0x1UL << SPI_CR2_TXDMAEN_Pos)\000"
-.LASF18095:
+.LASF18096:
 	.ascii	"f6_state\000"
 .LASF7320:
 	.ascii	"RCC_APB2RSTR_SAI1RST RCC_APB2RSTR_SAI1RST_Msk\000"
@@ -89071,7 +88947,7 @@ Error_Handler:
 	.ascii	"IS_TIM_BREAKINPUT(__BREAKINPUT__) (((__BREAKINPUT__"
 	.ascii	") == TIM_BREAKINPUT_BRK) || ((__BREAKINPUT__) == TI"
 	.ascii	"M_BREAKINPUT_BRK2))\000"
-.LASF18152:
+.LASF18147:
 	.ascii	"MX_DAC1_Init\000"
 .LASF3836:
 	.ascii	"EXTI_SWIER1_SWI10 EXTI_SWIER1_SWI10_Msk\000"
@@ -89402,7 +89278,7 @@ Error_Handler:
 .LASF11684:
 	.ascii	"__HAL_HRTIM_SetClockPrescaler __HAL_HRTIM_SETCLOCKP"
 	.ascii	"RESCALER\000"
-.LASF18148:
+.LASF18143:
 	.ascii	"MX_GPIO_Init\000"
 .LASF4286:
 	.ascii	"FDCAN_IR_PEA FDCAN_IR_PEA_Msk\000"
@@ -90588,7 +90464,7 @@ Error_Handler:
 	.ascii	"SIG_ATOMIC_MAX (__STDINT_EXP(INT_MAX))\000"
 .LASF6303:
 	.ascii	"PWR_SR1_WUF3 PWR_SR1_WUF3_Msk\000"
-.LASF18145:
+.LASF18140:
 	.ascii	"dist2\000"
 .LASF7953:
 	.ascii	"RTC_CR_POL RTC_CR_POL_Msk\000"
@@ -90650,7 +90526,7 @@ Error_Handler:
 	.ascii	"MAMP1_0)\000"
 .LASF11489:
 	.ascii	"AWD1_EVENT ADC_AWD1_EVENT\000"
-.LASF18138:
+.LASF18133:
 	.ascii	"temp_wptr\000"
 .LASF11930:
 	.ascii	"ETH_MMCRIR 0x00000104U\000"
@@ -90666,7 +90542,7 @@ Error_Handler:
 .LASF16007:
 	.ascii	"DAC_TRIANGLEAMPLITUDE_2047 (DAC_CR_MAMP1_3 | DAC_CR"
 	.ascii	"_MAMP1_1 )\000"
-.LASF18115:
+.LASF18110:
 	.ascii	"HAL_RCC_OscConfig\000"
 .LASF17137:
 	.ascii	"__HAL_DBGMCU_FREEZE_TIM4() SET_BIT(DBGMCU->APB1FZR1"
@@ -90702,7 +90578,7 @@ Error_Handler:
 	.ascii	"TAMP_SR_ITAMP6F TAMP_SR_ITAMP6F_Msk\000"
 .LASF12325:
 	.ascii	"HAL_RCC_CCSCallback HAL_RCC_CSSCallback\000"
-.LASF18126:
+.LASF18121:
 	.ascii	"input_audio_chunk_mono\000"
 .LASF2508:
 	.ascii	"CORDIC_CSR_NRES_Msk (0x1UL << CORDIC_CSR_NRES_Pos)\000"
@@ -90865,7 +90741,7 @@ Error_Handler:
 	.ascii	"RCC_APB2RSTR_TIM15RST RCC_APB2RSTR_TIM15RST_Msk\000"
 .LASF848:
 	.ascii	"SCB_CCR_DIV_0_TRP_Pos 4U\000"
-.LASF18136:
+.LASF18131:
 	.ascii	"mod_index\000"
 .LASF16762:
 	.ascii	"TIM_DMABURSTLENGTH_1TRANSFER 0x00000000U\000"
@@ -92242,7 +92118,7 @@ Error_Handler:
 	.ascii	"__INT_WIDTH__ 32\000"
 .LASF9619:
 	.ascii	"TIM_CCMR2_OC4M TIM_CCMR2_OC4M_Msk\000"
-.LASF18109:
+.LASF18104:
 	.ascii	"HAL_DAC_ConfigChannel\000"
 .LASF16416:
 	.ascii	"PWR_FLAG_PVMO4 0x004FU\000"
@@ -92767,8 +92643,6 @@ Error_Handler:
 	.ascii	"FDCAN_CCCR_CSR_Msk (0x1UL << FDCAN_CCCR_CSR_Pos)\000"
 .LASF8384:
 	.ascii	"TAMP_FLTCR_TAMPFLT_1 (0x00000010UL)\000"
-.LASF16094:
-	.ascii	"EXTI_PIN_MASK 0x0000001FU\000"
 .LASF11826:
 	.ascii	"SPI_TIMODE_ENABLED SPI_TIMODE_ENABLE\000"
 .LASF8426:
@@ -93869,7 +93743,7 @@ Error_Handler:
 	.ascii	"INGFALLING) )\000"
 .LASF5119:
 	.ascii	"GPIO_OSPEEDER_OSPEEDR3_1 GPIO_OSPEEDR_OSPEED3_1\000"
-.LASF18083:
+.LASF18084:
 	.ascii	"filters\000"
 .LASF3463:
 	.ascii	"DMAMUX_IPHW_CFGR1_NUM_DMA_REQGEN5_Msk (0x1UL << DMA"
@@ -94179,6 +94053,9 @@ Error_Handler:
 	.ascii	"IS_PWR_BATTERY_CHARGING(CHARGING) (((CHARGING) == P"
 	.ascii	"WR_BATTERY_CHARGING_DISABLE) || ((CHARGING) == PWR_"
 	.ascii	"BATTERY_CHARGING_ENABLE))\000"
+.LASF14060:
+	.ascii	"__HAL_RCC_USART1_CLK_SLEEP_DISABLE() CLEAR_BIT(RCC-"
+	.ascii	">APB2SMENR, RCC_APB2SMENR_USART1SMEN)\000"
 .LASF8867:
 	.ascii	"SPI_CR2_SSOE SPI_CR2_SSOE_Msk\000"
 .LASF12011:
@@ -94222,7 +94099,7 @@ Error_Handler:
 	.ascii	"DMA_CNDTR_NDT_Pos (0U)\000"
 .LASF17945:
 	.ascii	"XferErrorCallback\000"
-.LASF18120:
+.LASF18115:
 	.ascii	"HAL_ADCEx_Calibration_Start\000"
 .LASF10509:
 	.ascii	"USART_ISR_TEACK_Pos (21U)\000"
@@ -94551,7 +94428,7 @@ Error_Handler:
 	.ascii	"LL_ADC_AWD_CHANNEL_11_REG_INJ ((LL_ADC_CHANNEL_11 &"
 	.ascii	" ADC_CHANNEL_ID_MASK) | ADC_CFGR_JAWD1EN | ADC_CFGR"
 	.ascii	"_AWD1EN | ADC_CFGR_AWD1SGL)\000"
-.LASF18110:
+.LASF18105:
 	.ascii	"HAL_DAC_Init\000"
 .LASF10641:
 	.ascii	"USB_EP_RX_VALID ((uint16_t)0x3000U)\000"
@@ -94950,7 +94827,7 @@ Error_Handler:
 	.ascii	"DAC_CCR_OTRIM2_Msk (0x1FUL << DAC_CCR_OTRIM2_Pos)\000"
 .LASF4923:
 	.ascii	"GPIO_MODER_MODER2_0 GPIO_MODER_MODE2_0\000"
-.LASF18123:
+.LASF18118:
 	.ascii	"HAL_ADC_ConvCpltCallback\000"
 .LASF13802:
 	.ascii	"__HAL_RCC_WWDG_IS_CLK_ENABLED() (READ_BIT(RCC->APB1"
@@ -95798,7 +95675,7 @@ Error_Handler:
 	.ascii	"RTC_TR_PM RTC_TR_PM_Msk\000"
 .LASF11126:
 	.ascii	"UCPD_CR_PHYCCSEL UCPD_CR_PHYCCSEL_Msk\000"
-.LASF18090:
+.LASF18091:
 	.ascii	"f4_coeffs\000"
 .LASF17542:
 	.ascii	"M_SQRTPI 1.77245385090551602792981\000"
@@ -95863,7 +95740,7 @@ Error_Handler:
 .LASF15579:
 	.ascii	"ADC_EXTERNALTRIG_T4_CC4 (LL_ADC_REG_TRIG_EXT_TIM4_C"
 	.ascii	"H4)\000"
-.LASF18129:
+.LASF18124:
 	.ascii	"mixed_sample\000"
 .LASF762:
 	.ascii	"IPSR_ISR_Pos 0U\000"
@@ -96558,7 +96435,7 @@ Error_Handler:
 .LASF15566:
 	.ascii	"ADC_EXTERNALTRIG_T1_TRGO2 (LL_ADC_REG_TRIG_EXT_TIM1"
 	.ascii	"_TRGO2)\000"
-.LASF18106:
+.LASF18101:
 	.ascii	"HAL_NVIC_SetPriority\000"
 .LASF7829:
 	.ascii	"RTC_TR_MNU_2 (0x4UL << RTC_TR_MNU_Pos)\000"
@@ -97078,7 +96955,7 @@ Error_Handler:
 	.ascii	"DMAMUX_CFR_CSOF5_Pos (5U)\000"
 .LASF10322:
 	.ascii	"USART_CR2_ADD_Msk (0xFFUL << USART_CR2_ADD_Pos)\000"
-.LASF18091:
+.LASF18092:
 	.ascii	"f4_state\000"
 .LASF4086:
 	.ascii	"FDCAN_TEST_RX_Pos (7U)\000"
@@ -97204,7 +97081,7 @@ Error_Handler:
 	.ascii	"ABLE\000"
 .LASF13591:
 	.ascii	"RCC_SYSCLKSOURCE_STATUS_HSE RCC_CFGR_SWS_HSE\000"
-.LASF18135:
+.LASF18130:
 	.ascii	"output\000"
 .LASF9758:
 	.ascii	"TIM_CCR1_CCR1_Pos (0U)\000"
@@ -97560,7 +97437,7 @@ Error_Handler:
 	.ascii	"EXTI_RTSR1_RT4 EXTI_RTSR1_RT4_Msk\000"
 .LASF6334:
 	.ascii	"PWR_SCR_CSBF_Pos (8U)\000"
-.LASF18162:
+.LASF18157:
 	.ascii	"__DMA_HandleTypeDef\000"
 .LASF475:
 	.ascii	"HAL_PWR_MODULE_ENABLED \000"
@@ -97829,7 +97706,7 @@ Error_Handler:
 	.ascii	"FDCAN_TXFQS_TFFL FDCAN_TXFQS_TFFL_Msk\000"
 .LASF14328:
 	.ascii	"RCC_CRS_FREQERRORDIR_UP 0x00000000U\000"
-.LASF18151:
+.LASF18146:
 	.ascii	"sMasterConfig\000"
 .LASF804:
 	.ascii	"SCB_ICSR_PENDSVSET_Pos 28U\000"
@@ -98284,7 +98161,7 @@ Error_Handler:
 	.ascii	"SYSTICK_CLKSOURCE_HCLK_DIV8 0x00000000U\000"
 .LASF12066:
 	.ascii	"HAL_TIM_DMAError TIM_DMAError\000"
-.LASF18132:
+.LASF18127:
 	.ascii	"shift\000"
 .LASF10642:
 	.ascii	"USB_EPRX_DTOG1 ((uint16_t)0x1000U)\000"
@@ -98684,9 +98561,6 @@ Error_Handler:
 	.ascii	"_SAMPLE_DISABLE\000"
 .LASF3314:
 	.ascii	"DMAMUX_RGxCR_GPOL_Pos (17U)\000"
-.LASF11240:
-	.ascii	"UCPD_SR_TYPECEVT1_Msk (0x1UL << UCPD_SR_TYPECEVT1_P"
-	.ascii	"os)\000"
 .LASF14453:
 	.ascii	"GPIO_MODE_EVT_FALLING (MODE_INPUT | EXTI_EVT | TRIG"
 	.ascii	"GER_FALLING)\000"
@@ -98963,7 +98837,7 @@ Error_Handler:
 	.ascii	"__CHAR_BIT__ 8\000"
 .LASF3747:
 	.ascii	"EXTI_FTSR1_FT5_Pos (5U)\000"
-.LASF18156:
+.LASF18151:
 	.ascii	"SystemClock_Config\000"
 .LASF11872:
 	.ascii	"TIM_DMABurstLength_4Transfers TIM_DMABURSTLENGTH_4T"
@@ -99016,9 +98890,9 @@ Error_Handler:
 	.ascii	"CH_Pos)\000"
 .LASF9360:
 	.ascii	"TIM_SMCR_ETPS TIM_SMCR_ETPS_Msk\000"
-.LASF10907:
-	.ascii	"USB_COUNT7_RX_NUM_BLOCK_0 (0x01UL << USB_COUNT7_RX_"
-	.ascii	"NUM_BLOCK_Pos)\000"
+.LASF927:
+	.ascii	"SCB_CFSR_UNDEFINSTR_Msk (1UL << SCB_CFSR_UNDEFINSTR"
+	.ascii	"_Pos)\000"
 .LASF12429:
 	.ascii	"__DMA1_CLK_DISABLE __HAL_RCC_DMA1_CLK_DISABLE\000"
 .LASF13028:
@@ -99209,7 +99083,7 @@ Error_Handler:
 .LASF7442:
 	.ascii	"RCC_APB2ENR_SYSCFGEN_Msk (0x1UL << RCC_APB2ENR_SYSC"
 	.ascii	"FGEN_Pos)\000"
-.LASF18160:
+.LASF18155:
 	.ascii	"../Core/Src/main.c\000"
 .LASF11880:
 	.ascii	"TIM_DMABurstLength_12Transfers TIM_DMABURSTLENGTH_1"
@@ -99404,11 +99278,11 @@ Error_Handler:
 	.ascii	"TIM_DMABURSTLENGTH_19TRANSFERS 0x00001200U\000"
 .LASF9245:
 	.ascii	"TIM_CR1_UDIS TIM_CR1_UDIS_Msk\000"
-.LASF18140:
+.LASF18135:
 	.ascii	"read1\000"
-.LASF18141:
+.LASF18136:
 	.ascii	"read2\000"
-.LASF18143:
+.LASF18138:
 	.ascii	"read3\000"
 .LASF8748:
 	.ascii	"SAI_PDMCR_MICNBR_Pos (4U)\000"
@@ -101142,7 +101016,7 @@ Error_Handler:
 	.ascii	", RCC_APB1RSTR1_I2C1RST)\000"
 .LASF7207:
 	.ascii	"RCC_AHB2RSTR_GPIOCRST_Pos (2U)\000"
-.LASF18163:
+.LASF18158:
 	.ascii	"HAL_Init\000"
 .LASF15389:
 	.ascii	"LL_ADC_AWD_CHANNEL_17_REG_INJ ((LL_ADC_CHANNEL_17 &"
@@ -101664,8 +101538,6 @@ Error_Handler:
 	.ascii	"FLT_EVAL_METHOD __FLT_EVAL_METHOD__\000"
 .LASF17678:
 	.ascii	"EXTI1_IRQn\000"
-.LASF2613:
-	.ascii	"CRS_ISR_SYNCERR_Msk (0x1UL << CRS_ISR_SYNCERR_Pos)\000"
 .LASF7006:
 	.ascii	"RCC_CFGR_HPRE_DIV512 (0x000000F0U)\000"
 .LASF1587:
@@ -101757,7 +101629,7 @@ Error_Handler:
 .LASF11271:
 	.ascii	"UCPD_ICR_HRSTSENTCF_Msk (0x1UL << UCPD_ICR_HRSTSENT"
 	.ascii	"CF_Pos)\000"
-.LASF18134:
+.LASF18129:
 	.ascii	"wptr\000"
 .LASF13214:
 	.ascii	"CIR_BYTE2_ADDRESS RCC_CIR_BYTE2_ADDRESS\000"
@@ -101869,7 +101741,7 @@ Error_Handler:
 	.ascii	"EXTI_IMR1_IM28_Pos (28U)\000"
 .LASF2996:
 	.ascii	"DMA_ISR_TCIF1_Msk (0x1UL << DMA_ISR_TCIF1_Pos)\000"
-.LASF18153:
+.LASF18148:
 	.ascii	"sConfig\000"
 .LASF17116:
 	.ascii	"SYSCFG_CCMSRAMWRP_PAGE26 SYSCFG_SWPR_PAGE26\000"
@@ -102455,7 +102327,7 @@ Error_Handler:
 	.ascii	"OB_BOOT_ENTRY_FORCED_FLASH OB_BOOT_LOCK_ENABLE\000"
 .LASF6570:
 	.ascii	"PWR_PUCRC_PC4 PWR_PUCRC_PC4_Msk\000"
-.LASF18166:
+.LASF18161:
 	.ascii	"__disable_irq\000"
 .LASF1326:
 	.ascii	"EXC_RETURN_THREAD_PSP (0xFFFFFFFDUL)\000"
@@ -103127,7 +102999,7 @@ Error_Handler:
 	.ascii	"MPU_HFNMI_PRIVDEF_NONE 0x00000000U\000"
 .LASF17936:
 	.ascii	"HAL_DMA_STATE_TIMEOUT\000"
-.LASF18085:
+.LASF18086:
 	.ascii	"f1_state\000"
 .LASF11577:
 	.ascii	"WRPSTATE_DISABLE OB_WRPSTATE_DISABLE\000"
@@ -103860,7 +103732,7 @@ Error_Handler:
 	.ascii	"ADC_CFGR_EXTSEL_3 (0x8UL << ADC_CFGR_EXTSEL_Pos)\000"
 .LASF15522:
 	.ascii	"HAL_ADC_STATE_ERROR_INTERNAL (0x00000010UL)\000"
-.LASF18087:
+.LASF18088:
 	.ascii	"f2_state\000"
 .LASF6715:
 	.ascii	"PWR_PDCRD_PD3_Pos (3U)\000"
@@ -103938,7 +103810,7 @@ Error_Handler:
 	.ascii	"__RNG_RELEASE_RESET __HAL_RCC_RNG_RELEASE_RESET\000"
 .LASF10053:
 	.ascii	"LPTIM_ICR_UPCF_Msk (0x1UL << LPTIM_ICR_UPCF_Pos)\000"
-.LASF18117:
+.LASF18112:
 	.ascii	"HAL_ADC_Start_DMA\000"
 .LASF3748:
 	.ascii	"EXTI_FTSR1_FT5_Msk (0x1UL << EXTI_FTSR1_FT5_Pos)\000"

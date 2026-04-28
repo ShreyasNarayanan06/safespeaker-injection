@@ -1,5 +1,5 @@
 # 0 "../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c"
-# 1 "/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/MicroControllerCode/SafeSpeakerRev1/Debug//"
+# 1 "/Users/naray/Desktop/isc/safespeaker/safespeaker-injection/SafeSpeakerRev1/Debug//"
 # 0 "<built-in>"
 #define __STDC__ 1
 # 0 "<built-in>"

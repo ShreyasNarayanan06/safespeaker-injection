@@ -56388,8 +56388,8 @@ SystemCoreClockUpdate:
 .LASF13105:
 	.ascii	"__TIM16_IS_CLK_ENABLED __HAL_RCC_TIM16_IS_CLK_ENABL"
 	.ascii	"ED\000"
-.LASF9009:
-	.ascii	"SYSCFG_EXTICR1_EXTI3_PE (0x00004000U)\000"
+.LASF2553:
+	.ascii	"CRS_ISR_SYNCERR_Msk (0x1UL << CRS_ISR_SYNCERR_Pos)\000"
 .LASF6045:
 	.ascii	"OPAMP_CSR_USERTRIM OPAMP_CSR_USERTRIM_Msk\000"
 .LASF11188:
@@ -63916,9 +63916,8 @@ SystemCoreClockUpdate:
 	.ascii	"FDCAN_TOCC_TOP FDCAN_TOCC_TOP_Msk\000"
 .LASF537:
 	.ascii	"__INT16 \"h\"\000"
-.LASF17269:
-	.ascii	"/Users/naray/Desktop/isc/safespeaker/SafeSpeaker/Mi"
-	.ascii	"croControllerCode/SafeSpeakerRev1/Debug\000"
+.LASF9009:
+	.ascii	"SYSCFG_EXTICR1_EXTI3_PE (0x00004000U)\000"
 .LASF4554:
 	.ascii	"FLASH_CR_PNB FLASH_CR_PNB_Msk\000"
 .LASF13520:
@@ -66370,6 +66369,9 @@ SystemCoreClockUpdate:
 	.ascii	"RTCEN)\000"
 .LASF11835:
 	.ascii	"TIM_DMABase_DIER TIM_DMABASE_DIER\000"
+.LASF17269:
+	.ascii	"/Users/naray/Desktop/isc/safespeaker/safespeaker-in"
+	.ascii	"jection/SafeSpeakerRev1/Debug\000"
 .LASF8994:
 	.ascii	"SYSCFG_EXTICR1_EXTI1_PD (0x00000030U)\000"
 .LASF2106:
@@ -92153,8 +92155,6 @@ SystemCoreClockUpdate:
 	.ascii	" (1UL)) && ((NUMBER) <= (8UL)))\000"
 .LASF5633:
 	.ascii	"GPIO_AFRH_AFSEL8_3 (0x8UL << GPIO_AFRH_AFSEL8_Pos)\000"
-.LASF2553:
-	.ascii	"CRS_ISR_SYNCERR_Msk (0x1UL << CRS_ISR_SYNCERR_Pos)\000"
 .LASF6946:
 	.ascii	"RCC_CFGR_HPRE_DIV512 (0x000000F0U)\000"
 .LASF1527:
